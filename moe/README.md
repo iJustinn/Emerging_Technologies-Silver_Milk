@@ -1,67 +1,105 @@
 # Silver-Milk Final MoE Architecture and Orchestration Package (Team Lab 10)
 
-**Version:** 1.0-design. **Ratified:** 2026-11-24. **Tag:** `moe_design-v1.0-team`. **Status:** designed, not built (built and tested in Lab 11).
+**Version:** 1.1-design (2026-12-01, D-80; branch `lab-10-moe-work-agent`, commit `fc0ee85`, PR #9). **Status:** designed, not built or run. It is built and tested in Lab 11.
+
+**Supersedes:** 1.0-design, ratified 2026-11-24 with tag `moe_design-v1.0-team`. 1.0 is kept unchanged in `records_v1_0/`.
+
+**Why 1.1:** the instructor's announcement of 2026-11-25 set the structure the MoE must have:
+- no Python in ChatGPT
+- the MoE master instructions in a ChatGPT work agent's Instructions field, within 8,000 characters
+- the seven agents' instructions stored as source files ("harnesses")
+- the agent runs each expert in turn, brings its output back, and integrates all seven at the end
+- ChatGPT writes the instructions
+
+Our 1.0 used a local script, Python checks and a separate synthesizer run. The team agreed to restructure; the 1.0 decisions are kept and only the mechanism changes.
 
 ## What the team had to produce → where
 | Memo item | File |
 |---|---|
 | 1. Architecture/routing diagram (intake, seven specialists, evidence/governance check, synthesis, human review, logs, fallback) | `architecture_diagram.svg`; spec §1 |
-| 2. Orchestrator rules: which experts run, what context they receive and return, missing/failed/abstaining experts | `MoE_Architecture_Spec.md` §2 (O-1 to O-13); `expert_contract.json` |
-| 3. Conflict-resolution and synthesis rules that keep disagreement visible | spec §3 (checks and flags F-1 to F-11), §4 (conflict rows, narrow synthesizer, action-to-stage map); `synthesizer_instructions.md` |
-| 4. Management-facing output and human authority | spec §5 (brief, dispositions, fallback, logs), §6 (who may decide what) |
-| 5. Three-case system test plan with acceptance criteria | `system_test_plan.md` |
-| AI as architecture critic | `critique/` (packet, raw ChatGPT reply, `disposition.md`) |
-| Dry run on one contemporary case | `dry_run/` (robotics case and pack, 14 runs, brief, synthesizer reply and check, `dry_run_report.md`) |
+| 2. Orchestrator rules: which experts run, what context they receive and return, missing/failed/abstaining experts | **`work_agent/master_instructions.md`** (the work agent's instructions) and `work_agent/sources/00_moe_rules.md`; rationale in `MoE_Architecture_Spec.md` §2 |
+| 3. Conflict-resolution and synthesis rules that keep disagreement visible | `00_moe_rules.md` (checks, conflict rows, flags, support check); spec §3, §4 |
+| 4. Management-facing output and human authority | `00_moe_rules.md` (brief template, dispositions, fallback, run log); spec §5, §6 |
+| 5. Three-case system test plan with acceptance criteria | `system_test_plan.md` (same cases and criteria as 1.0, observation methods updated) |
+| The seven experts as source files | `work_agent/sources/01_…` to `07_…_harness_*.md` (unedited team agents in their tested packet layout; package only) |
+| ChatGPT/Codex writes the instructions | `work_agent/codex_builder_brief.md` → Codex → `master_instructions.md`, `00_moe_rules.md`, `codex_notes.md` |
+| AI as architecture critic | `critique/` (on 0.9; packet, raw ChatGPT reply, `disposition.md`) |
+| Dry run on one contemporary case | `dry_run/` (robotics, on the 0.9 script-driven design; evidence for the experts and the rules, **not** a test of 1.1) |
 | Post-class integration work list | `integration_work_list.md` |
-| Version before critique and dry run | `records_v0_9/` |
+| Earlier versions | `records_v0_9/`, `records_v1_0/` |
 | I-01 evidence from Labs 3–9 | `evidence/cross_lab_label_table.md` |
 
-## Team decision (confirmed as written by Justin Zhong in session, including the operator-drafted rules; D-70 to D-79)
+## Team decision
 
-**Routing:**
-- All seven team specialists always run, in three fixed waves, driven by a local script.
-- Wave 1: Creation, Innovation, Promethean, Diffusion, Landscape.
-- Wave 2: Adoption, reading Diffusion's stage and timing, Promethean's class and weight, and Landscape's stance and execution gates, verbatim.
-- Wave 3: Org Adoption, reading Adoption's action and gates.
-- No language model routes.
+**Ratification:** D-70 to D-79 were ratified in session on 2026-11-24. D-80 records the 1.1 restructure, which the team agreed after the instructor's directive, as reported by Justin Zhong.
 
-**Shared evidence:** a dated source pack curated at intake, checked and classed by the evidence keeper, frozen for all seven.
+**Orchestration (1.1):**
+- **One ChatGPT work agent, no Python.**
+  - Its Instructions field holds the master instructions (6,856 of 8,000 characters).
+  - Its eight sources are `00_moe_rules.md` and the seven expert harnesses.
+- **All seven experts always run**, one at a time, in a fixed order:
+  - 01 Creation, 02 Innovation, 03 Promethean, 04 Diffusion, 05 Landscape (intake and pack only)
+  - 06 Adoption, reading Diffusion's stage and timing, Promethean's class and weight, and Landscape's stance and gates, verbatim
+  - 07 Org Adoption, reading Adoption's action and gates and Landscape's gates
+- **No model chooses the routing.**
+- **After each expert**, the agent prints the full JSON and one check line.
+  - **Hard failure:** one retry; a second failure marks the expert FAILED and fires F-1.
+  - **Before 06 and 07:** it prints the exact upstream block each will receive.
+
+**Shared evidence:** a dated source pack, curated at intake, checked and classed by the evidence keeper, and frozen for all seven.
 
 **The one recommendation:** the Adoption Agent's action. The system may only qualify it:
-- when Org Adoption is not ready for the stage the action executes, the headline reads `PREPARE ONLY` and the owner must decide (F-10)
-- every action that starts work (Adopt, Bounded experiment, Proof of concept) goes to the owner (F-11)
+- `PREPARE ONLY` when Org Adoption is not ready for the stage the action executes (F-10)
+- every action that starts work goes to the owner (F-11)
 - conflicts are shown side by side and never averaged
 - vendor selection is always the owner's
 
-**The synthesizer:** one narrow ChatGPT run. It writes only the tradeoff prose and conflict explanations, each sentence backed by an exact quoted expert passage that a script checks.
+**Synthesis:** inside the same agent, after 07.
+- **Free prose allowed:** only TRADEOFFS (at most 120 words) and one sentence per conflict row.
+- **Support:** each sentence carries an exact quoted expert passage, which the agent checks.
+- **On a failed check:** F-7 fires and the prose is attached as unchecked.
 
-**Human authority:**
-- The named decision owner reviews whenever any of eleven flags fires.
-- Only a no-start brief (Monitor, Defer, Reject for now, Withheld) with no flags is issued "Accepted by rule", and it can be reopened.
-- **What the synthesizer may decide:** nothing beyond its own prose. It cannot change the action, resolve a conflict, add evidence or state an overall confidence.
-- **What the human may override:** everything: the action, the conditions, starting despite PREPARE ONLY, and vendor choice. The reason goes in the disposition, never as an edit to an expert's output.
+**Human authority (unchanged):**
+- **Review when flagged:** the named owner reviews whenever any of eleven flags fires, and the agent stops and asks.
+- **Accepted by rule:** only a no-start brief with no flag is issued this way, and the owner can reopen it.
+- **The agent decides** nothing beyond its quote-backed prose.
+- **The owner may override** everything: the action, the conditions, starting despite PREPARE ONLY, and vendor choice. The reason goes in the disposition, never into an expert's output.
 
-## Best evidence
-- **Dry run on robotics** (14 ChatGPT runs, GPT-6.2 Sol, Light):
-  - All seven experts produced valid output.
-  - The upstream reads worked as designed.
-  - The system proposed *Proof of concept*, while Org Adoption said *Not ready* for that stage (no budget, no owner). This is the conflict that led to `PREPARE ONLY` + F-10.
-- **An accidental same-packet rerun of Wave 1** showed two pack-bound or routed labels flipping (Innovation ENTREPRENEURSHIP, Promethean WEIGHT). That is now limitation W-1, test AC-C4, and the reopening of D-18.
-- **The ChatGPT critic** returned 17 findings. The team accepted 16 (CR-4 through the narrowed synthesizer, CR-15 in part), deferred fixtures to Lab 11, and rejected CR-1.
-- **The synthesizer** passed every mechanical check but credited three experts with requests they never made. That is why it was narrowed.
+## What changed from 1.0, and what it costs (spec §7, `work_agent/codex_notes.md`)
+- **Script → master self-check.** The master agent now does by reading what scripts did in 1.0:
+  - upstream copying
+  - schema and lab checks
+  - COUNTS recount
+  - F-9 from the intake
+  - the support check
+
+  Every check line, upstream block and quote is printed, and the test lead re-checks them on the archived transcript (W-9).
+- **Dropped:** SHA-256 fields, run-file naming and the runner (W-12).
+- **New limits:**
+  - **W-8:** no physical isolation between experts in one conversation
+  - **W-9:** the agent checks its own work
+  - **W-10:** context length of a full run
+  - **W-11:** platform assumptions not yet confirmed (the 8,000-character limit, full reading of the sources, Python off)
+- **Test plan:** the cases and criteria are unchanged. Eight criteria now have a changed observation method (marked ⚠), and AC-R3 was added.
+
+## Best evidence (from the Lab 10 dry run on the 0.9 design)
+- All seven experts produced valid output, and the upstream reads worked as designed.
+- **The central conflict:** the system proposed *Proof of concept*, while Org Adoption said *Not ready* for that stage (no budget, no owner). That conflict is the source of `PREPARE ONLY` + F-10.
+- **An accidental same-packet rerun** flipped Innovation ENTREPRENEURSHIP and Promethean WEIGHT (W-1, AC-C4).
+- **The ChatGPT critic** returned 17 findings, of which 16 were accepted and CR-1 rejected.
+- **The synthesizer** passed every check but credited three experts with requests they never made, which led to the narrowed synthesis kept in 1.1.
+
+This evidence comes from the script-driven design. It supports the experts and the rules, but **1.1 itself has not been run** (W-6).
 
 ## Dissent and limits
-- **No member dissent was raised in session.** Recorded alternatives, not dissent: the critic's CR-1 ("the owner should always decide"; the team rejected it because flags now cover what matters: F-11 sends every action that starts work to the owner, F-10 every readiness block, F-5 Adopt or Severe, F-6 vendor choice) and its simplest alternative (drop the synthesizer).
-- **Limits** (spec §7):
-  - W-1: rerun instability
-  - W-2: review-when-flagged has been measured on one case only
-  - W-3: first GPT-6.2 Sol runs of the older agents
-  - W-4: project textbook access
-  - W-5: no comparison across cases inside one run
-  - W-6: **1.0-design changed after the dry run and has not been re-run**
-  - W-7: the robotics pack is pending Karuna Srivastava's check
+- **No member dissent was recorded** on 1.0 or on the 1.1 restructure.
+- **Recorded alternatives:**
+  - the critic's CR-1 ("the owner should always decide")
+  - its "drop the synthesizer" alternative
 - **Biggest unresolved conflict:** prepare versus start, when the action is sound but the organization is not ready.
-- **Criterion most likely to fail:** AC-C4 (rerun stability).
+- **Criteria most likely to fail:**
+  - AC-C4 (rerun stability)
+  - in 1.1, also AC-E3 (self-checked quotes) and AC-R3 (one-conversation isolation)
 
 ## Roles (D-67)
 - Justin Zhong: operator and submitter
@@ -70,25 +108,26 @@
 - Dian Li: skeptic
 - Nini Huang: test-plan owner and PR reviewer
 
-All five present.
-
 ## AI use
-- **Justin Zhong** coordinated the work and supplied every answer recorded as a team decision.
-- **Claude Code** assisted with:
-  - reading and inventorying the seven agents and the records
-  - drafting the 0.9 and 1.0 specification, contract, synthesizer instructions, test plan, work list and records
-  - drafting the robotics case
-  - running the ChatGPT sessions through browser automation
-  - writing the dry-run helper scripts
-  - checking the outputs
+- **Justin Zhong** coordinated the work and supplied every team decision, including the agreement to restructure (D-80).
+- **Codex** (OpenAI, GPT-6.2-Astra, in a local session) wrote the 1.1 agent instructions:
+  - `master_instructions.md`
+  - `00_moe_rules.md`
+  - `codex_notes.md`
 
-  A Claude Code research subagent retrieved and summarized the 12 robotics source cards; they are pending the evidence keeper's check.
-- **ChatGPT** (Work mode, GPT-6.2 Sol, Light, project MASY-1800) generated the architecture critique, all 12 expert replies and the synthesizer reply. All are saved unedited.
-- **Operator error:** the operator launched five unplanned duplicate expert runs (D-68). They are kept and used as evidence.
+  It worked from a builder brief and the 1.0 records. It made no ChatGPT or network calls.
+- **Claude Code:**
+  - for 1.1:
+    - assembled the seven harness files
+    - wrote the builder brief
+    - drove the Codex session
+    - checked Codex's output (length, coverage, harness identity)
+    - updated the spec, diagram, test plan, work list, READMEs and records
+  - for 1.0: as recorded in `records_v1_0/README.md`
+- **ChatGPT** (Work mode, GPT-6.2 Sol, Light, project MASY-1800) generated the 0.9 critique, the 12 dry-run expert replies and the synthesizer reply. All are saved unedited.
 
 ## Handoff to Lab 11
-- A version-identified design.
-- A machine-readable contract for the seven experts.
-- Three named cases with a frozen-before-run test plan.
-- 12 work items (`integration_work_list.md`).
-- Open issues: I-18, I-30, I-32, I-34, I-37, I-38, I-39.
+- **Ready to load:** a version-identified work agent, one instructions text plus eight source files.
+- **Test material:** three named cases with a test plan frozen before any run.
+- **10 work items** (`integration_work_list.md`), starting with setting up the agent (W-L1) and a smoke run (W-L4).
+- **Open issues:** I-18, I-30, I-32, I-39, I-40 to I-44.

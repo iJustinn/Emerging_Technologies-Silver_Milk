@@ -1,29 +1,38 @@
-# Integration work list for Team Lab 11 (from 1.0-design)
+# Integration work list for Team Lab 11 (from 1.1-design)
 
-The memo's post-class rule: "prepare the integration work list … do not begin an unlimited hidden coding sprint." Nothing below is built in Lab 10. The Lab 10 dry-run helpers (`moe_labels.py`, `moe_upstream.py`, `moe_brief.py`, `moe_synth_check.py`) were written to run the approved dry run against 0.9-design. They are a starting point, **not** the 1.0 orchestrator.
+The memo's post-class rule: "prepare the integration work list … do not begin an unlimited hidden coding sprint." Nothing below is built in Lab 10.
+
+**1.1 changes the work.**
+- **No orchestrator script, runner or Python check layer is built** (instructor directive, D-80).
+- **What Lab 11 does instead:** it sets up one ChatGPT work agent from the files in `work_agent/`, runs it, and checks the transcripts.
+- **The 1.0 list** is kept in `records_v1_0/integration_work_list.md`.
+- **The dry-run helpers** (`moe_labels.py`, `moe_upstream.py`, `moe_brief.py`, `moe_synth_check.py`) belong to the 0.9 dry run only. They are not part of 1.1.
 
 Owners are named only where the team already assigned the role. Everything else is assigned at the start of Lab 11.
 
 | ID | Item | Spec rule / AC | Before or in Lab 11 | Owner |
 |---|---|---|---|---|
-| W-L1 | Assemble the case A and case B intakes and packs from existing, already-checked material only; fix the Pack IDs | Test plan §1 | Before (posting window) | Nini Huang (test-plan owner) with the evidence keeper |
-| W-L2 | Check robotics pack cards S1–S12 against their pages; confirm or correct each Source class | O-2, W-7 | Before | Karuna Srivastava (evidence keeper) |
-| W-L3 | Orchestrator script: three waves, hard/soft checks at each handoff, verbatim upstream lines from the attempt used, rerun of downstream experts if an attempt is replaced, run record | O-4 to O-13 | In | Lab 11 integrator |
-| W-L4 | Runner: write every launch to the log before the next one; check the project chat list for the Run ID before any relaunch; configurable upload wait; 5-minute reply timeout; abort on a model/effort label mismatch; `launch.sh` and `collect.sh` hard-code Ego Lite task space 21, which will not exist in Lab 11 (create or list a space first) | O-9, DR-10, I-16, I-24 | In | Lab 11 integrator |
-| W-L5 | Brief builder: action-to-stage map and F-10 with `PREPARE ONLY` (start actions only; D-79 values); F-11; all §4.2 rows; `asked_by` computed from abstention lists; flags F-1 to F-11 (F-9 from the intake); no overall confidence | §3, §4.2, §4.5, §5.1 | In | Lab 11 integrator |
-| W-L6 | **Rerun-stability check (AC-C4)** on case A. Then the team decides whether to version Promethean (WEIGHT) and/or Innovation (ENTREPRENEURSHIP), since D-18 is reopened | W-1, DR-1, D-77 | In | Team decision |
-| W-L7 | Support check for the 1.0 synthesizer schema: verbatim passage match, no new dates, numbers or URLs, rows answered, action echo | S-2, AC-E3 | In | Lab 11 integrator |
-| W-L8 | Offline fixtures: AC-F1 (routed Diffusion FAILED), AC-F2, AC-F3 (passage altered so a condition is reversed), AC-H4 (dry-run outputs), AC-H5 (ready, unflagged Bounded experiment), CR-15 (vendor claim plus an irrelevant independent cite) | Test plan | In | Test lead |
-| W-L9 | Scripts for G-3 (pack discipline per label), G-4 (external `unverified` behind a headline), G-5 (supporting passage and class for decisive headlines), G-6 (lane) | §3, DR-11 | In | Lab 11 integrator |
-| W-L10 | `team_tools/check_org_adoption_lab08.py`: match the stage case-insensitively. This is a tool fix, not an agent change; the agent is unchanged | DR-4(d) | In | Lab 11 integrator |
-| W-L11 | `records/moe_runs/` and the disposition ledger | §5.4 | In | Evidence keeper |
-| W-L12 | Re-confirm the MASY-1800 project settings (sources, instructions, memory) before the frozen runs | Runtime, I-13 | In | Operator |
-| W-L13 | Team question: should F-9 (missing sponsor, owner, environment or budget) also fire for no-start actions (Monitor, Defer, Reject for now)? 1.0 keeps the 0.9 scope, beyond preparation only | §3 F-9 | Start of Lab 11 | Team decision |
+| W-L1 | **Set up the work agent.** Paste `work_agent/master_instructions.md` into the Instructions field and check that it fits the 8,000-character limit. Upload the eight source files `00_moe_rules.md` and `01_…` to `07_…_harness_*.md`. Turn off Python, code interpreter and data analysis. Record the mode, model and effort. Confirm the three W-11 assumptions (limit, full reading of the sources, Python off) | §2.1, W-11 | Start of Lab 11 | Operator (Justin Zhong) |
+| W-L2 | Assemble the case A and case B intakes and packs from existing, already-checked material only; fix the Pack IDs | Test plan §1 | Before (posting window) | Nini Huang (test-plan owner) with the evidence keeper |
+| W-L3 | Check robotics pack cards S1–S12 against their pages; confirm or correct each Source class | O-2, W-7 | Before | Karuna Srivastava (evidence keeper) |
+| W-L4 | **Smoke run** on case C. Confirm that the agent opens each harness, prints each JSON and check line, prints the upstream blocks before 06 and 07, and stops for the owner. Log any instruction defect as an integration issue before the frozen runs | W-6, W-10, AC-R3 | In, first | Operator |
+| W-L5 | **Rerun-stability check (AC-C4)** on case A, in a second conversation. Then the team decides whether to version Promethean (WEIGHT) and/or Innovation (ENTREPRENEURSHIP), since D-18 is reopened | W-1, DR-1, D-77 | In | Team decision |
+| W-L6 | Fixtures in the master's TEST modes: SUPPORT CHECK ONLY for AC-F3 (passage altered to reverse a condition); INTEGRATE ONLY for AC-H4 (dry-run outputs), AC-H5 (ready, unflagged Bounded experiment) and CR-15 (vendor claim plus an irrelevant independent cite); injected failure for AC-F1 and AC-F2 | Test plan | In | Test lead |
+| W-L7 | **Transcript re-check** of every frozen run: schema fields and COUNTS on the selected outputs, each upstream line against its source, each support passage found verbatim. This replaces the 1.0 support-check and validator scripts (W-9) | AC-E1, AC-E3, AC-R1 | In | Test lead |
+| W-L8 | `records/moe_runs/` (one archived transcript per Run ID) and the disposition ledger | §5.4 | In | Evidence keeper |
+| W-L9 | Team question: should F-9 (missing sponsor, owner, environment or budget) also fire for no-start actions (Monitor, Defer, Reject for now)? 1.1 keeps the 0.9 scope, beyond preparation only | §3 F-9 | Start of Lab 11 | Team decision |
+| W-L10 | Version rule: any change to `master_instructions.md` or `00_moe_rules.md` after the freeze is a new version (1.1.x) with a retest. The seven harnesses are never edited; an expert change means a new agent version and a rebuilt harness | Test plan §3 | In | Operator |
 
 **Lab 11 run load (estimate):**
-- **Planned runs:** 3 cases × (7 experts + 1 synthesizer) = 24; + 4 AC-C4 reruns on case A (Promethean, Diffusion, Landscape, Innovation); + 1 AC-F4 Org Adoption run = **29 ChatGPT runs**, plus up to one relaunch each.
-- **Dry-run timings** (GPT-6.2 Sol, Light): replies took 10–47 s per expert ("Worked for"); launch and collection add about 20–40 s per run.
-- **Waves:** they serialize two steps per case.
-- **Implication:** two cases in class (memo minimum) is realistic only if the runner (W-L4) works first time; the third case and the AC-C4 reruns fit the posting window as "already-defined frozen runs".
+- **One work-agent conversation per case:** 3 cases = 3 conversations.
+- **Plus:** 1 second conversation on case A for AC-C4, 1 AC-F4 run, 2 failed-expert runs (AC-F1, AC-F2), and up to 4 "integrate only" fixture requests.
+- **Size of one run:** a case runs seven experts in sequence in one conversation. The dry run took 10–47 s per expert reply, so a run is likely several minutes plus integration.
+- **Implication:** two cases in class (the memo minimum) is realistic if the smoke run (W-L4) passes first time. The third case and the AC-C4 rerun fit the posting window as "already-defined frozen runs".
 
-**Open issues carried into Lab 11:** I-18 (Defer may resolve to Monitor), I-30 (PR reviews not recorded), I-32 (comparison across cases, done by hand), and W-1 to W-7 in the spec.
+**Open issues carried into Lab 11:**
+- I-18 (Defer may resolve to Monitor)
+- I-30 (PR reviews not recorded)
+- I-32 (comparison across cases, done by hand)
+- I-39 (F-9 scope)
+- new for 1.1: I-40 to I-44
+- W-1 to W-12 in the spec
