@@ -1,6 +1,6 @@
 # Silver-Milk Final MoE Architecture and Orchestration Package (Team Lab 10)
 
-**Version:** 1.1-design (2026-12-01, D-80). **Status:** designed, not built or run. It is built and tested in Lab 11.
+**Version:** 1.1-design (2026-12-01, D-80; branch `lab-10-moe-work-agent`, commit `fc0ee85`, PR #9). **Status:** designed, not built or run. It is built and tested in Lab 11.
 
 **Supersedes:** 1.0-design, ratified 2026-11-24 with tag `moe_design-v1.0-team`. 1.0 is kept unchanged in `records_v1_0/`.
 
