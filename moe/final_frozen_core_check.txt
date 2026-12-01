@@ -9,3 +9,7 @@ c5c3038c16e4c72a  agents/team_creation_agent
 9e76d75deb4774f1  agents/team_landscape_agent
 ad4e19f73ece60e5  agents/team_organizational_adoption_agent
 4c33eee30c6548c1  agents/team_promethean_classification_agent
+
+Lab 10 1.1-design frozen-core check, 2026-12-01 14:23 EST, after building the seven harnesses in moe/work_agent/sources/ (agents unedited):
+FROZEN CORE INTACT
+Agent instruction SHA-256: identical to the 1.0 list above.
