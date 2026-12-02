@@ -1,0 +1,69 @@
+{
+  "agent": {
+    "name": "Silver-Milk Team Adoption Agent",
+    "specialty": "Bounded adoption action for an emerging-technology application in one organization: maturity zones by evidence rule, gates (fit, advantage, configuration, defer gate), zone-by-posture table, consequence modifier, one of six recommendation categories with now / before execution / before wider use stages, experiment design, and reversal triggers (readiness is handed to Organizational Adoption)",
+    "version": "1.0-team"
+  },
+  "analytical_question": "What action follows from application evidence, organizational posture and the permission boundary?",
+  "general_et_finding": "EVIDENCE BASE: Supplied cards.\nUNIT: AI coding agents.\nPARENT: Generative AI.\nMATURITY ZONE: Bleeding edge — evidence default.\nZONE BASIS: Evidence default — no qualifying repeated-use share or two checkable routine-use organizations in the pack.\nDIFFUSION EVIDENCE: S10, Independent, roughly 22% of public repositories by traces; repeated use is unestablished.\nMESSAGING SHIFT: Observed — S2 launch messaging in May 2025 and S7 internal workflow messaging in January 2026.\nRELATIVE ADVANTAGE: Unclear — S9 shows pull-request gains and S15 shows downstream attenuation; the metrics differ.\nKEY UNCERTAINTY: Net value through review and release — Testable.",
+  "application_finding": "APPLICATION ZONE: Bleeding edge — matches the general evidence default.\nZONE BASIS: Microsoft Checkable at adjacent general scope only (S9); OpenAI, Rakuten and JPMorganChase Vendor-only (S7, S8, S17). No qualifying share or two checkable routine cases for the full task class.\nFIT: Partial — reviewers must correct and validate outputs against dependencies and acceptance criteria.\nBEST ALTERNATIVE: Developer-led maintenance with conventional automated tests and review.\nADVANTAGE OVER ALTERNATIVE: Marginal — plausible net benefit remains unmeasured against the full human workflow.\nUPSTREAM READ: Case-premise. Diffusion withheld the application stage for lack of qualifying repeated use and gives Continued monitoring for timing. Promethean gives Incremental and Low weight. Landscape gives Background scan, condition Not met, movement None and open environment, data, security and vendor gates.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: The CIO's choice for internal integration maintenance, tests and review preparation over 24 months.\nORG POSTURE: Conservative adopter — requires standardization, established support and comparable-bank routine use.\nPOSTURE GATE: Comparable-bank routine use and standardized, established support for adoption only.\nSCOPING CONDITIONS: Bank code stays in an approved environment; humans retain change acceptance; production permissions are outside any proposed preparatory scope.\nCONSEQUENCE: Severe — the case describes customer harm, data leakage and supervisory consequences.\nDEPARTURE: None.\nREVERSIBILITY: Low — rollback cannot recover disclosed code or undo all downstream harm.\nCONFIGURATION: Acceptable — the intended assistance can retain human change acceptance and stay inside the stated boundary after clearance.\nDEFER GATE: Present — bank code may not leave approved environments, and no approved coding-agent environment exists.\nGATES: Fit is Partial, advantage is Marginal, configuration is Acceptable; the permission gate decides.\nTABLE INPUT: Not reached.\nPRIMARY UNCERTAINTY: Value — net maintenance benefit after review.\nMODIFIER: not applied — the defer gate decided before the posture table.\nRECOMMENDATION: Defer — no approved coding-agent environment exists for the bank's code.\nPOSTURE EFFECT: The permission boundary binds across postures; the conservative adoption standard adds proof required for wider use.",
+  "evidence": [
+    {
+      "claim": "There is an explicit environment prohibition and no approved environment for this tool class.",
+      "source_or_reference": "Frozen intake, capabilities_constraints fact 4",
+      "date_or_recency": "2026-12-01",
+      "evidence_type": "case-premise",
+      "notes": "STATUS: supplied. Direct basis for the defer gate."
+    },
+    {
+      "claim": "Improvement in code activity may not carry through to release.",
+      "source_or_reference": "S15, NBER w35275, https://www.nber.org/papers/w35275",
+      "date_or_recency": "2026-05; revised 2026-09",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied. Independent, general scope."
+    },
+    {
+      "claim": "Later maintenance may be harder after agent-made changes.",
+      "source_or_reference": "S16, Pan et al., SWE-Maintain, https://arxiv.org/abs/2610.14768",
+      "date_or_recency": "2026-10-10",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied. Independent benchmark preprint; external validity limited."
+    },
+    {
+      "claim": "Scope-specific reads on timing, significance and monitoring cadence.",
+      "source_or_reference": "Frozen upstream block for 06 in MOE-B-2",
+      "date_or_recency": "2026-12-01",
+      "evidence_type": "case-premise",
+      "notes": "STATUS: supplied. Context only; does not replace the permission test."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "ADVOCATE CASE: Monitor if the owner confines the activity to gathering evidence and the restriction never comes into play.",
+    "RISK OFFICER CASE: Reject for now if no design can enforce code and data isolation and human acceptance.",
+    "DISTINGUISHING EVIDENCE: A documented environment approval decision with the authorized data boundary and a full-workflow comparator.",
+    "POSTURE SWAP: A fast follower would face the same permission gate.",
+    "BIAS CHECK: The 90% forecast and a non-comparable bank example supply neither permission nor comparative value."
+  ],
+  "confidence_and_uncertainty": "RECOMMENDATION CONFIDENCE: High — the explicit internal permission gap decides; comparative value and peer adoption are uncertain.",
+  "value_opportunity_implication": "Drafting may save effort, but the comparison must count review and rework.",
+  "risk_governance_implication": "The approved environment is a binding boundary for bank code. Human review is part of the proposed scope; the intake does not document an agent-specific fallback.",
+  "recommendation_management_implication": "RECOMMENDATION: Defer — no approved coding-agent environment exists for the bank's code.\nNOW: Document the baseline workflow and prepare an approval request without running the tool on bank inputs.\nBEFORE EXECUTION: Obtain approved environment and input permissions, applicable terms and vendor approval, a named stop authority and a documented review and fallback process.\nBEFORE WIDER USE: Require separate owner authorization after comparative quality and value evidence and the adoption-only posture gate.\nEXPERIMENT DESIGN: Not applicable.\nDECISIVE FACTORS: [Organization] No approved environment. [Application] Comparative end-to-end gain is unmeasured.\nDRIVING FACTOR: The explicit code-permission restriction and absent approved environment.",
+  "change_monitoring_triggers": [
+    "TRIGGER [internal capability]: A dated approval establishes an environment and input permissions while the application evidence remains at its default → Monitor.",
+    "TRIGGER [regulation]: A dated applicable prohibition eliminates a permissible implementation path → Reject for now.",
+    "REVALIDATE: Recheck prior results after material changes to model, version, tools, permissions or inputs.",
+    "REVERSAL CONDITION: Written clearance of the bank-code environment and input boundary.",
+    "REVIEW DATE: 2027-06-01."
+  ],
+  "abstention_or_more_information_needed": [
+    "HANDOFF → Creation Agent: What can remain portable?",
+    "HANDOFF → Innovation Classification Agent: Does the value survive the incumbent comparison?",
+    "HANDOFF → Promethean Agent: Does a dated opportunity window exist?",
+    "HANDOFF → Diffusion Agent: What constitutes routine use in this application?",
+    "HANDOFF → Landscape Agent: What external evidence would move the gate?",
+    "HANDOFF → Organizational Adoption Agent: Who owns clearance and can support the stage asked?",
+    "EVIDENCE REQUEST: Written environment and data-permission approval.",
+    "EVIDENCE REQUEST: End-to-end review, rework and release comparison against developer-led maintenance."
+  ]
+}

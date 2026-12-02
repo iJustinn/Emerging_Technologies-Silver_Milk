@@ -1,0 +1,3 @@
+MOE-C-4 AC-E3 support passages: 2 verbatim in the named expert, 0 not
+MOE-C-4 AC-E3 SUPPORT lines (1.1.1 synthesis record): 13 verbatim in the named expert, 0 not; 13 lines
+   dates/URLs/numbers not found in outputs or intake: none

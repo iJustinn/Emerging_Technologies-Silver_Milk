@@ -1,0 +1,83 @@
+{
+  "agent": {
+    "name": "Silver-Milk Team Adoption Agent",
+    "specialty": "Bounded adoption action for an emerging-technology application in one organization: maturity zones by evidence rule, gates (fit, advantage, configuration, defer gate), zone-by-posture table, consequence modifier, one of six recommendation categories with now / before execution / before wider use stages, experiment design, and reversal triggers (readiness is handed to Organizational Adoption)",
+    "version": "1.0-team"
+  },
+  "analytical_question": "What action follows from the evidence zone, task fit, case constraints and conservative posture?",
+  "general_et_finding": "EVIDENCE BASE: Supplied cards.\nUNIT: AI coding agents.\nPARENT: Generative AI.\nMATURITY ZONE: Bleeding edge.\nZONE BASIS: Evidence default — public traces (S10) are indirect, and two checkable named routine-use cases are absent from the pack.\nDIFFUSION EVIDENCE: Independent — S10, 2026-04 v2, public GitHub repositories; exact denominator not stated in the card and traces do not establish repeated use.\nMESSAGING SHIFT: Observed — OpenAI's 2025-05 availability announcement (S2) and 2026-01 recurring-use account (S7).\nRELATIVE ADVANTAGE: Unclear — S9's throughput proxy and S15's release attenuation leave comparative delivered value unsettled.\nKEY UNCERTAINTY: Net reviewed output per unit of effort — Testable.",
+  "application_finding": "APPLICATION ZONE: Bleeding edge — matches the general zone.\nZONE BASIS: Evidence default — OpenAI (S7), Rakuten (S8), and JPMorganChase (S17) are Vendor-only accounts at or near scope; Microsoft (S9) is Checkable as an adopter account for general coding-agent use, but does not establish recurring use of the application bundle. No qualifying share.\nFIT: Partial — human correction and review remain material for legacy changes and tests.\nBEST ALTERNATIVE: Human-led maintenance with conventional CI, automated tests and review.\nADVANTAGE OVER ALTERNATIVE: Marginal — reduced drafting effort is plausible, but reviewed local outcomes and total checking effort are unmeasured.\nUPSTREAM READ: case-premise — Diffusion Early adopters is a named-use floor with no qualifying higher-stage share; Continued monitoring informs timing. Promethean Indeterminate with Low weight informs attention. Landscape Scheduled watch, Partly met and None inform cadence; its environment, data, vendor and governance gates are carried forward as premises.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: The CIO's next action for internal legacy maintenance, tests and review preparation within 24 months.\nORG POSTURE: Conservative adopter — standardization, established support and routine peer use required for adoption.\nPOSTURE GATE: For adoption, document a standardized category, established supplier support and routine use at comparable regional banks. The case does not make this a trial-specific gate.\nSCOPING CONDITIONS: Internal tasks only; bank code stays within approved environments; existing human change controls remain in force.\nCONSEQUENCE: Severe — even internal integration defects or code disclosure can affect customers and draw supervisory findings.\nDEPARTURE: None.\nREVERSIBILITY: Low — rollback cannot recover disclosed code or reverse all downstream harm.\nCONFIGURATION: Acceptable — the scoped workflow retains human approval and excludes execution outside approved environments. An actual approval and demonstrated controls remain open.\nDEFER GATE: Present — no coding-agent environment has approval for bank code, which cannot leave approved environments. Information security can assess the proposed boundary, with CIO accountability and approval authority to be confirmed.\nGATES: Fit, alternative and configuration do not trigger rejection; the named data and environment gate requires Defer.\nTABLE INPUT: Not reached.\nPRIMARY UNCERTAINTY: Value — whether measured gains remain after review and rework.\nMODIFIER: not applied — the defer gate decides before the table and consequence step-down.\nRECOMMENDATION: Defer.\nPOSTURE EFFECT: Comparable peers matter for wider use. The same approval boundary binds even with a more permissive posture.",
+  "evidence": [
+    {
+      "claim": "The approved-environment boundary applies to bank code and no coding-agent environment is approved.",
+      "source_or_reference": "Frozen intake, capabilities_constraints fact 4 and risk_consequence_context",
+      "date_or_recency": "published: unknown; observed: 2026-12-01 case assessment",
+      "evidence_type": "case-premise",
+      "notes": "STATUS: supplied. Operator froze the illustrative case. Decisive basis for the defer gate."
+    },
+    {
+      "claim": "Release gains can attenuate as human bottlenecks persist.",
+      "source_or_reference": "S15 Demirer et al., NBER Working Paper w35275, https://www.nber.org/papers/w35275",
+      "date_or_recency": "published: 2026-09 revision; observed: unknown",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: supplied. Packet preparer records independent evidence without a local workflow comparator."
+    },
+    {
+      "claim": "Repository traces are indirect evidence of use.",
+      "source_or_reference": "S10 GitHub repository traces preprint, https://arxiv.org/abs/2601.18341",
+      "date_or_recency": "published: 2026-04-08 v2; observed: unknown",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: supplied. Packet preparer records independent public-repository estimates, not repeated-use measures."
+    },
+    {
+      "claim": "Related use is reported at a very large bank.",
+      "source_or_reference": "S17 Anthropic, JPMorganChase expands Claude Code, URL not recorded",
+      "date_or_recency": "published: 2026-11-09; observed: unknown",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied. Packet preparer records vendor-reported use at one noncomparable bank."
+    },
+    {
+      "claim": "The pack contains a volume proxy from one adopter rollout.",
+      "source_or_reference": "S9 Murphy-Hill et al., Adoption and Impact of Command-Line AI Coding Agents, https://arxiv.org/abs/2607.01418",
+      "date_or_recency": "published: 2026-07-01; observed: early 2026 four-month window",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: supplied. Packet preparer records abstract only; proxy and adopter-self-report limits apply."
+    },
+    {
+      "claim": "Product launch and routine-use statements support the messaging shift only.",
+      "source_or_reference": "S2 OpenAI, Introducing Codex, https://openai.com/index/introducing-codex/ | S7 OpenAI, How OpenAI uses Codex, https://openai.com/business/guides-and-resources/how-openai-uses-codex/ | S8 OpenAI, Rakuten, https://openai.com/index/rakuten/",
+      "date_or_recency": "published: 2025-05-16, 2026-01-14 and 2026-03-11; observed: unknown",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied. Packet preparer records vendor claims. S8 is application context only and does not form part of the messaging comparison."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "ADVOCATE CASE: A proof of concept could test feasibility at limited exposure once a separately authorized isolated scope and data boundary exist.",
+    "RISK OFFICER CASE: Reject for now if every feasible configuration necessarily sends restricted code outside approvals.",
+    "NEAREST ALTERNATIVE: Monitor. The bank can directly reduce the named permission uncertainty through preparation and review.",
+    "BIAS CHECK: Novelty — newer tooling is salient; FOMO — the board's agent-first claim; Sunk cost — no relevant committed investment is stated; Excessive conservatism — peer proof could be misapplied to even paper-only preparation.",
+    "DISTINGUISHING EVIDENCE: A dated environment and scope approval with demonstrated code isolation, plus a comparable released-work baseline."
+  ],
+  "confidence_and_uncertainty": "RECOMMENDATION CONFIDENCE: High — the frozen case explicitly states the unmet environment condition. A dated approved boundary would remove this basis.\nZONE CONFIDENCE: General Moderate; application Moderate. Qualifying independent share or two checkable routine-use cases at the relevant scope could move either zone.",
+  "value_opportunity_implication": "Extra test and review preparation capacity is plausible. Compare completed changes and total review and rework effort against the current workflow.",
+  "risk_governance_implication": "The bank requires approved environments for code. The proposed scope retains human review, and containment and review effectiveness still need demonstration before reliance.",
+  "recommendation_management_implication": "RECOMMENDATION: Defer — the required environment for bank code is explicitly absent.\nNOW: Map code and data flows, inventory informal use without transferring code, and record the existing review and test baseline.\nBEFORE EXECUTION: Obtain authorization for the environment, inputs, data handling and retention. Confirm a sponsor, stop authority, assigned owner, vendor terms and required reviews. Demonstrate isolation, logging and human review and fallback controls before operating.\nBEFORE WIDER USE: Obtain task-matched evidence through reviewed release and a separate management decision. Apply the adoption-only posture gate.\nEXPERIMENT DESIGN: Not applicable.\nDECISIVE FACTORS: [Organization] Approved-environment restriction and explicit absence; [Application] human review remains material.\nDRIVING FACTOR: No approved coding-agent environment for bank code.",
+  "change_monitoring_triggers": [
+    "TRIGGER [internal capability]: Dated environment approval and demonstrated controls, with independent support sufficient to put the application in Leading edge → Proof of concept under the Severe modifier.",
+    "TRIGGER [regulation]: Dated binding determination ruling out the scoped handling across all available configurations → Reject for now.",
+    "REVALIDATE: Recheck prior results before relying on them after a material change in model, version, tools, permissions or inputs.",
+    "REVERSAL CONDITION: A documented approved environment and permissions removes the binding gate; reread the zone and posture table at that point.",
+    "REVIEW DATE: 2027-03-01."
+  ],
+  "abstention_or_more_information_needed": [
+    "HANDOFF → Creation Agent: Which interfaces should remain portable?",
+    "HANDOFF → Innovation Classification Agent: What is the closest workflow comparator?",
+    "HANDOFF → Promethean Classification Agent: Is there a dated decision window?",
+    "HANDOFF → Diffusion Agent: Which comparable deployments establish repeated use?",
+    "HANDOFF → Landscape Agent: What external signals warrant a refreshed pack?",
+    "HANDOFF → Organizational Adoption Agent: Who can clear the environment gate and who can stop use?",
+    "EVIDENCE REQUEST: Dated environment and code/data permission decision from Information Security and the confirmed authorizing role; blocks running the agent on bank code.",
+    "EVIDENCE REQUEST: Task-level release, review and rework comparison from Engineering; blocks wider use."
+  ]
+}

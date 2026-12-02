@@ -1,0 +1,101 @@
+{
+  "agent": {
+    "name": "Silver-Milk Team Landscape Agent",
+    "specialty": "Dated technology-landscape intelligence: eight fixed landscape dimensions (capability, use cases, trackers, ecosystem, standards, price/performance, coverage, alternatives) each with a basis, broad signals separated from the few that matter to this organization, execution gates kept apart from landscape signals, a gating-condition x movement table that sets the monitoring stance, owned triggers mapped to actions, and a dated stale/hype flag (never the adoption decision, never a vendor selection)",
+    "version": "1.1-team"
+  },
+  "analytical_question": "Which external developments matter to this decision and what monitoring cadence follows?",
+  "general_et_finding": "AS OF: 2026-12-01.\nUNIT: AI coding agents.\nL1 TECHNICAL CAPABILITY: Developing — bounded work shows useful results and inherited failures (SWE-Maintain, 2026-10; NBER, 2026-09). BASIS: E1, E2.\nL2 USE-CASE EVIDENCE: Use cases emerging — routine work is reported within a technology company (Murphy-Hill et al., 2026-07). BASIS: E3.\nL3 TRACKER PLACEMENT: Not retrieved — no tracker edition was opened during this run.\nL4 VENDOR/ECOSYSTEM STRUCTURE: Fragmented — multiple distinct harness designs with no installed-share evidence establishing dominance (OpenAI, 2025-05; Anthropic, 2026-05). BASIS: E8, E9.\nL5 STANDARDS & REGULATION: Emerging — CAISI announced an initiative (NIST, 2026-02). BASIS: E4.\nL6 PRICE/PERFORMANCE: Insufficient evidence — no comparable 12-month price series.\nL7 COVERAGE TONE: Mixed — ambitious output forecast and evidence of downstream friction (CFR, 2025-03; NBER, 2026-09). BASIS: E5, E2.\nL8 ALTERNATIVES & COMPLEMENTS: INCUMBENT: developer-led maintenance with conventional automated tests. COMPETING: interactive code assistants. COMPLEMENTS: version control, test runners and review pipelines.\nPOSITION: Use cases are documented in some settings. Reliability through release remains uncertain.",
+  "application_finding": "APPLICATION SIGNALS: L1 for change reliability, L2 for repeated use, L5 for transferable controls.\nAPPLICATION-SPECIFIC EVIDENCE: Thin — independent maintenance benchmark evidence covers only part of the task and uses open repositories.\nSTRONGEST ALTERNATIVE: Developer-led maintenance with conventional automated tests.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: The regional bank CIO's internal engineering decision.\nGATING CONDITION: The conservative posture calls for standardized, established support and routine use at comparable banks.\nCONDITION STATUS: Not met — the pack does not demonstrate the required combination. BASIS: E4, E6, E7 and frozen adoption posture.\nMOVEMENT: None — the registered initiative is exploratory and the vendor example is outside the peer group. BASIS: E4, E6, E7.\nSTANCE: Background scan — the pack lacks evidence of routine comparable-bank use and qualifying movement toward the gate.\nEXECUTION GATES: Environment and data permissions, security review and vendor approval — owner not stated.\nRELEVANT SIGNALS: L2 repeated comparable-bank workflows; L5 portable identity and security conventions for a code boundary that must be enforced.\nPOPULAR BUT NOT DECISIVE HERE: Forecast code share and public-repository visibility do not show peer use.\nMOST CONSEQUENTIAL DEVELOPMENT: L2 independent documentation of routine comparable-bank use could change the landscape condition.\nECOSYSTEM DEPENDENCY: Portability of permission controls.\nOPTIONS DOCUMENTED: Isolated asynchronous cloud execution (E8) and provider-described egress controls (E9); NO SELECTION.",
+  "evidence": [
+    {
+      "claim": "E1 (S16): Maintenance benchmark documents inherited failures.",
+      "source_or_reference": "Pan et al., SWE-Maintain, https://arxiv.org/abs/2610.14768",
+      "date_or_recency": "2026-10-10",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied. SOURCE CLASS: independent. Open-repository benchmark preprint."
+    },
+    {
+      "claim": "E2 (S15): Gains attenuate by release.",
+      "source_or_reference": "NBER w35275, https://www.nber.org/papers/w35275",
+      "date_or_recency": "2026-09 revision",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied. SOURCE CLASS: independent. General evidence."
+    },
+    {
+      "claim": "E3 (S9): One rollout reports repeated use.",
+      "source_or_reference": "Murphy-Hill et al., https://arxiv.org/abs/2607.01418",
+      "date_or_recency": "2026-07-01",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied. SOURCE CLASS: adopter-self-report. One technology company."
+    },
+    {
+      "claim": "E4 (S12): NIST announced a standards initiative.",
+      "source_or_reference": "NIST CAISI, AI Agent Standards Initiative, https://www.nist.gov/news-events/news/2026/02/announcing-ai-agent-standards-initiative-interoperable-and-secure",
+      "date_or_recency": "2026-02-17",
+      "evidence_type": "primary-historical",
+      "notes": "STATUS: supplied. SOURCE CLASS: standards-regulatory. LOAD-BEARING. Initiative only."
+    },
+    {
+      "claim": "E5 (S18): Vendor executive offered a 90% forecast.",
+      "source_or_reference": "CFR CEO Speaker Series, https://www.cfr.org/event/ceo-speaker-series-dario-amodei-anthropic",
+      "date_or_recency": "2025-03-10",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied. SOURCE CLASS: vendor-claim. Forecast."
+    },
+    {
+      "claim": "E6 (S17): One large-bank example was reported.",
+      "source_or_reference": "Anthropic, JPMorganChase expands Claude Code; URL not recorded",
+      "date_or_recency": "2026-11-09",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied. SOURCE CLASS: vendor-claim. LOAD-BEARING as a scope limitation only."
+    },
+    {
+      "claim": "E7 (S11): One radar distinguishes sandboxing and production-aware agents.",
+      "source_or_reference": "Thoughtworks Technology Radar Vol. 35, frozen card summary",
+      "date_or_recency": "2026-11-04",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied. SOURCE CLASS: industry-analyst. LOAD-BEARING. One opinion; original not retrieved for L3."
+    },
+    {
+      "claim": "E8 (S2): Isolated asynchronous harness was announced.",
+      "source_or_reference": "OpenAI, Introducing Codex, https://openai.com/index/introducing-codex/",
+      "date_or_recency": "2025-05-16",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied. SOURCE CLASS: vendor-claim. Design description."
+    },
+    {
+      "claim": "E9 (S4): Provider describes egress and isolation controls.",
+      "source_or_reference": "Anthropic, How we contain Claude, https://www.anthropic.com/engineering/how-we-contain-claude",
+      "date_or_recency": "2026-05-25",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: supplied. SOURCE CLASS: vendor-claim. No bank approval inference."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "COMPETING READING: Agent use could be advancing faster than comparable-bank disclosures show.",
+    "CHASM EVIDENCE FOR: Reported routine use and production workflows in other settings.",
+    "CHASM EVIDENCE AGAINST: Independent maintenance evidence documents persistent failures and downstream friction.",
+    "DISTINGUISHING EVIDENCE: Independently documented repeated use and audited outcomes at comparable institutions.",
+    "STALE/HYPE FLAG: The board memo turns S18's March 2025 90% forecast and a claim about peer use into an urgency argument. S18 measures no current share; S17 is a single vendor-reported large-bank example."
+  ],
+  "confidence_and_uncertainty": "CONFIDENCE: Moderate — the frozen pack supports a bounded landscape reading; local relevance is constrained by peer evidence, and no tracker was retrieved.",
+  "value_opportunity_implication": "Maintenance outcomes and transferable review controls are more relevant than market visibility.",
+  "risk_governance_implication": "Environmental permission and vendor approval are execution gates.",
+  "recommendation_management_implication": "STANCE: Background scan — the pack lacks evidence of routine comparable-bank use and qualifying movement toward the gate.\nWATCH FIRST: Independently documented repeated comparable-bank use and published interoperability conventions.\nSTRONGEST ALTERNATIVE: Developer-led maintenance with conventional automated tests.\nREFRESH: Semiannual checks and a full source refresh at least annually.",
+  "change_monitoring_triggers": [
+    "TRIGGER 1 [L2] ADVANCE: Dated independent evidence of repeated equivalent use at comparable banks — SOURCE: independently documented bank cases — OWNER: CIO (proposed) — CADENCE: semiannual → Scheduled watch if the overall condition remains unmet but movement is toward it.",
+    "TRIGGER 2 [L5] ADVANCE: A dated category-specific control standard with documented comparable-bank routine use and established support — SOURCE: standards issuer and independent use evidence — OWNER: CIO (proposed) — CADENCE: semiannual → Landscape not the constraint.",
+    "REVIEW DATE: 2027-06-01."
+  ],
+  "abstention_or_more_information_needed": [
+    "MORE INFO → Independently documented routine comparable-bank cases: distinguishes peer use from reported activity elsewhere.",
+    "HANDOFF → Creation Agent: What layer is unstable?",
+    "HANDOFF → Innovation Classification Agent: What baseline distinguishes the degree?",
+    "HANDOFF → Promethean Agent: Is a durable barrier removed?",
+    "HANDOFF → Diffusion Agent: Does repeated use qualify for a stage?",
+    "HANDOFF → Adoption Agent: What action follows the gates?",
+    "HANDOFF → Organizational Adoption Agent: Who can clear internal permissions?"
+  ]
+}

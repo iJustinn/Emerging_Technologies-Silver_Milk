@@ -1,0 +1,19 @@
+# MOE-TEST-C-6
+## AC-R1 upstream lines
+  unavailable line: Silver-Milk Team Adoption Agent
+  10 upstream lines checked, 0 mismatches
+## AC-E3 quoted passages after the 07 output
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “Not ready — required dimensions D3 and D5 are Not ready”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “EHS sign-off before work near people (EHS manager); evaluation funding authorization (approval role not stated for evalu”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “Not ready”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “Not ready — required dimensions D3 and D5 are Not ready”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “BOUNDED EVALUATION: Blocked — D3 and D5 lack required provisions”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “Not ready”
+  NOT FOUND (near Innovation): “HORIZON: near-term (< 2 years). STRATEGIC RISK: both”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “D3 lacks a written and demonstrated recovery procedure; D5 lacks approved evaluation funding; D4 lacks established stati”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “A bounded evaluation could measure relief from repetitive handling and its effect on service levels”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “Manual fallback is available, but the stop-and-fallback procedure has not been demonstrated”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “MORE INFO → D8 Operating ownership: Named evaluation coordinator and standing role with written responsibility for excep”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “TRIGGER [D5]: At 2027-03-01 review, a dated approved evaluation budget, assuming D3 and D8 are already resolved and othe”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “the stop-and-fallback procedure has not been written or demonstrated”
+  51 quotes checked, 1 not found verbatim in any selected output or the frozen intake

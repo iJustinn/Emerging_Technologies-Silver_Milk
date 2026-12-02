@@ -1,0 +1,85 @@
+{
+  "agent": {
+    "name": "Silver-Milk Team Diffusion Agent",
+    "specialty": "Rogers diffusion of an emerging technology and its application: adopter-category stage by evidence rule at three levels (technology, application, peer group), five perceived characteristics, accelerators and inhibitors, and the timing implication for an organization's decision (never the adoption decision)",
+    "version": "1.0-team"
+  },
+  "analytical_question": "Where is repeated use documented at the technology, application and regional-bank peer levels?",
+  "general_et_finding": "EVIDENCE BASE: Supplied cards.\nUNIT: AI coding agents.\nPARENT: Generative AI.\nUSE LEVEL OBSERVED: In production.\nTECHNOLOGY STAGE: Early adopters.\nSTAGE BASIS: S7 documents named daily technical-team use on 2026-01-14, a base-case floor. S10 repository traces do not give a qualifying repeated-use share.\nFIVE FACTORS:\nRELATIVE ADVANTAGE: Favors · Observed — S9 reports more merged pull requests, a throughput proxy.\nCOMPATIBILITY: Favors · Observed — S9 documents use within a pull-request workflow.\nCOMPLEXITY: Inhibits · Observed — S15 documents human bottlenecks between commits and releases.\nTRIALABILITY: Neutral · Speculative — likely Favors: isolated execution may support reversible tests.\nOBSERVABILITY: Favors · Observed — S9 publishes a rollout outcome proxy.\nACCELERATORS / INHIBITORS:\nCHANGE AGENTS: Anthropic, OpenAI, GitHub, Thoughtworks.\nOPINION LEADERS: None identified.\nSTANDARDS: None — S12 is an initiative.\nCOMPLEMENTARY ASSETS: Partial — code review and test systems are established assets, while portable agent permissions and audit remain unsettled.\nBASE CASE: Named — OpenAI daily technical-team use, S7, 2026-01-14, vendor-reported.\nMESSAGING SHIFT: Observed — OpenAI shifted from introducing isolated tasks (S2, 2025-05) to reporting daily workflow uses (S7, 2026-01).\nNETWORK-EFFECT DEPENDENCY: No — a team can receive assistance without adoption by another team.\nSTRONGEST SIGNAL: S9, 2026-07-01, merged pull requests during a four-month Microsoft rollout among its adopters.\nMAIN INHIBITOR: Hypothesized — review burden could slow uptake; measure review effort and continued use together.",
+  "application_finding": "APPLICATION: Internal legacy maintenance, test generation and code-review preparation.\nADOPTION MEANS: Repeated use for maintenance or review tasks in ordinary engineering workflows.\nUSE LEVEL OBSERVED: In production.\nAPPLICATION STAGE: Early adopters.\nSTAGE BASIS: S7, 2026-01-14, reports daily use with refactoring, migration and test coverage at a named adopter. S17 adds vendor-reported modernization and review examples. No qualifying share establishes a higher stage. Same floor as the technology.\nSTRONGEST APPLICATION SIGNAL: S7 daily use with migration and test coverage, vendor-reported.\nAPPLICATION FACTORS:\nRELATIVE ADVANTAGE: Neutral · Speculative — likely Favors: lower drafting effort could help, with net review effort unresolved.\nCOMPATIBILITY: Neutral · Speculative — likely Favors: changes can be represented as ordinary patches.\nCOMPLEXITY: Neutral · Speculative — likely Inhibits: undocumented integration behavior can make checking harder.\nTRIALABILITY: Neutral · Speculative — likely Favors: isolated copies can bound scope.\nOBSERVABILITY: Neutral · Speculative — likely Inhibits: public outcomes for these internal tasks are sparse.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: The CIO's timing decision for this internal workflow.\nPEER GROUP: Comparable midsize U.S. regional banks under similar oversight.\nPEER GROUP STAGE: Withheld — insufficient evidence.\nSTAGE BASIS: No comparable routine-use base case or qualifying share. S17 names one very large bank.\nORG POSTURE: Conservative adopter — requires standardized, supported options in routine use at comparable banks.\nPEER EVIDENCE ROLE: Prerequisite — portfolio-wide or large-bank signals cannot establish the posture's comparable-use condition.\nORG-SPECIFIC FORCES: Observed (case) — approval cycle slows change; Observed (case) — no approved coding-agent environment; Hypothesized — the backlog may increase demand for assistance.\nTABLE INPUT: Early adopters × Conservative adopter.\nTIMING IMPLICATION: Continued monitoring — the application floor does not establish the peer proof the posture expects.\nPOSTURE EFFECT: Comparable-peer evidence comes first when judging diffusion timing. Reassess at the horizon or when a qualifying signal appears.",
+  "evidence": [
+    {
+      "claim": "Named daily use covers refactoring, migration and test coverage.",
+      "source_or_reference": "S7 OpenAI, How OpenAI uses Codex, https://openai.com/business/guides-and-resources/how-openai-uses-codex/",
+      "date_or_recency": "published: 2026-01-14; observed: unknown",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied. Packet preparer records vendor-reported daily use in its own teams, denominator unknown."
+    },
+    {
+      "claim": "Adopters reported a throughput proxy over four months.",
+      "source_or_reference": "S9 Murphy-Hill et al., Adoption and Impact of Command-Line AI Coding Agents, https://arxiv.org/abs/2607.01418",
+      "date_or_recency": "published: 2026-07-01; observed: early 2026 four-month window",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: supplied. Packet preparer records abstract only; adopter self-report, denominator unknown."
+    },
+    {
+      "claim": "Repository traces provide indirect visibility.",
+      "source_or_reference": "S10 GitHub repository traces preprint, https://arxiv.org/abs/2601.18341",
+      "date_or_recency": "published: 2026-04-08 v2; observed: unknown",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: supplied. Packet preparer records public repositories, denominator unknown in the card."
+    },
+    {
+      "claim": "Human bottlenecks attenuate commit gains by release.",
+      "source_or_reference": "S15 Demirer et al., NBER Working Paper w35275, https://www.nber.org/papers/w35275",
+      "date_or_recency": "published: 2026-09 revision; observed: unknown",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: supplied. Independent working paper as recorded by the preparer; no regional-bank result."
+    },
+    {
+      "claim": "One large bank reportedly expanded related workflows.",
+      "source_or_reference": "S17 Anthropic, JPMorganChase expands Claude Code, URL not recorded",
+      "date_or_recency": "published: 2026-11-09; observed: unknown",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied. Packet preparer records vendor-reported use at one large bank."
+    },
+    {
+      "claim": "An earlier announcement supplies the novelty end of the messaging comparison.",
+      "source_or_reference": "S2 OpenAI, Introducing Codex, https://openai.com/index/introducing-codex/",
+      "date_or_recency": "published: 2025-05-16; observed: unknown",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied. Historical vendor launch marker only."
+    },
+    {
+      "claim": "The standards initiative has not itself established an adopted formal standard.",
+      "source_or_reference": "S12 NIST CAISI, AI Agent Standards Initiative, https://www.nist.gov/news-events/news/2026/02/announcing-ai-agent-standards-initiative-interoperable-and-secure",
+      "date_or_recency": "published: 2026-02-17; observed: unknown",
+      "evidence_type": "primary-historical",
+      "notes": "STATUS: supplied. Packet preparer records an initiative."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "COMPETING STAGE READ: Withheld if the in-house S7 account is deemed too broad for the application. Its migration and test use are close enough to support the floor, but do not establish the complete task bundle.",
+    "DISTINGUISHING EVIDENCE: Dated repeated use for the defined task set in a representative population during the horizon.",
+    "WEAKEST DIFFUSION CLAIM: The board memo's agent-first peer claim is weak — no peer denominator or repeated-use evidence.",
+    "EVIDENCE GAPS: Qualifying share for the application and a comparable routine-use base case for the peer tier."
+  ],
+  "confidence_and_uncertainty": "STAGE CONFIDENCE: technology Moderate, application Moderate, peer group Low. Defined repeated-use denominators and a comparable peer deployment could change these readings.",
+  "value_opportunity_implication": "Named use cases make task benefits plausible, while they leave this bank's net value open.",
+  "risk_governance_implication": "Broad AI statistics and public repository traces cannot establish local permission, controls or peer adoption.",
+  "recommendation_management_implication": "TIMING: Continued monitoring — the application base case establishes a floor, and the conservative posture puts comparable routine use first. Reassess at the horizon or when qualifying evidence appears.",
+  "change_monitoring_triggers": [
+    "A dated named regional-bank case of repeated use would establish an Early adopters peer floor.",
+    "A dated representative share meeting the next application band could move timing toward Patience."
+  ],
+  "abstention_or_more_information_needed": [
+    "HANDOFF → Creation Agent: Which architecture markers explain current variation?",
+    "HANDOFF → Innovation Classification Agent: What does the performance baseline show?",
+    "HANDOFF → Promethean Classification Agent: How much of the barrier survives?",
+    "HANDOFF → Landscape Agent: What cadence follows from the landscape?",
+    "HANDOFF → Adoption Agent: What action follows at the local scope?",
+    "HANDOFF → Organizational Adoption Agent: Which local capabilities are demonstrated?",
+    "Comparable regional-bank routine-use evidence with a date and task scope."
+  ]
+}

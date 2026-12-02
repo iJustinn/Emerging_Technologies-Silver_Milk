@@ -1,0 +1,108 @@
+{
+  "agent": {
+    "name": "Silver-Milk Team Landscape Agent",
+    "specialty": "Dated technology-landscape intelligence: eight fixed landscape dimensions (capability, use cases, trackers, ecosystem, standards, price/performance, coverage, alternatives) each with a basis, broad signals separated from the few that matter to this organization, execution gates kept apart from landscape signals, a gating-condition x movement table that sets the monitoring stance, owned triggers mapped to actions, and a dated stale/hype flag (never the adoption decision, never a vendor selection)",
+    "version": "1.1-team"
+  },
+  "analytical_question": "Which dated market signals matter to this owner's decision, and how closely should they be watched?",
+  "general_et_finding": "AS OF: 2026-12-01\nUNIT: Learned foundation-model-controlled humanoids\nL1 TECHNICAL CAPABILITY: Emerging — exact-unit evidence is vendor prototype testing; the independent benchmark on related arms is context only (DeepMind, 2026-07). BASIS: E1\nL2 USE-CASE EVIDENCE: Demonstrations dominate — exact-unit model-attributed evidence is at demonstration level (DeepMind, 2026-07). BASIS: E1\nL3 TRACKER PLACEMENT: Not retrieved — the Gartner Physical AI Hype Cycle abstract was opened; placement for this category was unavailable. BASIS: E10\nL4 VENDOR/ECOSYSTEM STRUCTURE: Fragmented — separate early-access and separately licensed model ecosystems (DeepMind, 2026-07; NVIDIA, 2026-08). BASIS: E1, E2\nL5 STANDARDS & REGULATION: Emerging — ISO 10218-1:2025 is the supplied published industrial-robot edition; ISO/CD 25785-1 is a committee draft (ISO, 2025-02 and 2026-07). BASIS: E7, E8\nL6 PRICE/PERFORMANCE: Mixed — model-access terms and hardware price assumptions lack a matched capability series (NVIDIA, 2026-08; The Robot Report, 2026-09). BASIS: E2, E9\nL7 COVERAGE TONE: Mixed — ambitious capability coverage alongside caution on value (The Next Web, 2026-11; The Robot Report, 2026-10). BASIS: E3, E4\nL8 ALTERNATIVES & COMPLEMENTS: INCUMBENT: manual handling and fixed transfer equipment. COMPETING: task-specific mobile manipulators. COMPLEMENTS: safeguarding, fixtures and equipment orchestration.\nPOSITION: Capability claims are advancing while attributable field evidence and integration standards remain limited.",
+  "application_finding": "APPLICATION SIGNALS: L1 grip and recovery, L2 repeatable handoffs, and L5 integration safety matter most.\nAPPLICATION-SPECIFIC EVIDENCE: Thin — a named workflow is reported with disputed production status and no identified controller.\nSTRONGEST ALTERNATIVE: Fixed transfer equipment — repeatable handoff points narrow the flexibility required.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: VP Operations' tote-transfer decision within the FY2027 planning horizon.\nGATING CONDITION: The fast follower requires comparable peers to show repeatable results before adopting.\nCONDITION STATUS: Partly met — comparable task activity is documented, with repeatable production performance, ROI and controller identity unresolved. BASIS: E4, E5\nMOVEMENT: None — announced expansion does not establish a change in repeatable results. BASIS: E4\nSTANCE: Scheduled watch — comparable activity is visible, while repeatable peer outcomes are unresolved.\nEXECUTION GATES: EHS sign-off for near-person work — EHS manager; site approval, data and video-retention permissions and client consent — owner not stated; future capital or multi-year contract approval — CFO.\nRELEVANT SIGNALS: L2 S5's unresolved conversion matters to a fast follower. L5 S11 matters because the case identifies dynamic-balance exposure. L6 pricing assumptions are inputs for a comparison given separate CFO authority.\nPOPULAR BUT NOT DECISIVE HERE: A cumulative tote count lacks a reliability or cost denominator.\nMOST CONSEQUENTIAL DEVELOPMENT: L2 the independently reported GXO expansion announcement also records the adopter-side production and ROI caveat, making conversion to measured repeat use the FY2027 planning signal.\nECOSYSTEM DEPENDENCY: Continued support for the model-to-body interface.\nOPTIONS DOCUMENTED: Digit tote handling, E5 vendor-claim; Gemini Robotics 2 early access, E1 vendor-claim; GR00T weights with inconsistent licensing wording, E2 vendor-claim. NO SELECTION.",
+  "evidence": [
+    {
+      "claim": "E1: Bounded whole-body tests and restricted model access",
+      "source_or_reference": "S1 Google DeepMind, Gemini Robotics 2 brings whole-body intelligence to robots, https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+      "date_or_recency": "2026-07-30",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied SOURCE CLASS: vendor-claim. LOAD-BEARING for L1 and L2; not evidence of routine use. Supplied card records preparer reopening on 2026-12-01."
+    },
+    {
+      "claim": "E2: Versioned models and inconsistent commercial license wording",
+      "source_or_reference": "S2 NVIDIA, Isaac GR00T developer information page, https://developer.nvidia.com/isaac/gr00t/llm-info.md",
+      "date_or_recency": "2026-08",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied SOURCE CLASS: vendor-claim. LOAD-BEARING for L4 and L6; pack preparer reopened 2026-12-01."
+    },
+    {
+      "claim": "E3: Ambitious capability coverage",
+      "source_or_reference": "S3 The Next Web, Nvidia's GR00T 2 teaches robots delicate skills from human video, https://thenextweb.com/news/nvidia-gr00t-2-robots-human-video-corl",
+      "date_or_recency": "2026-11-09",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied SOURCE CLASS: vendor-claim. UNDERLYING: NVIDIA announcement. LOAD-BEARING for tone only; pack preparer reopened 2026-12-01."
+    },
+    {
+      "claim": "E4: Expansion plan alongside disputed production status and no reported ROI",
+      "source_or_reference": "S5 The Robot Report, Agility and GXO Logistics plan expanded deployment of Digit humanoid, https://www.therobotreport.com/agility-gxo-logistics-plan-expanded-deployment-digit-humanoid/",
+      "date_or_recency": "2026-10-26",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied SOURCE CLASS: independent. UNDERLYING: expansion announcement and secondhand management remarks. LOAD-BEARING for condition, movement and tone; pack preparer reopened 2026-12-01."
+    },
+    {
+      "claim": "E5: Cumulative tote work without performance denominator",
+      "source_or_reference": "S4 Agility Robotics, Digit Moves Over 100,000 Totes in Commercial Deployment, https://www.agilityrobotics.com/content/digit-moves-over-100k-totes",
+      "date_or_recency": "2025-11-20",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied SOURCE CLASS: vendor-claim. LOAD-BEARING for task relevance only; pack preparer reopened 2026-12-01."
+    },
+    {
+      "claim": "E6: Independent related manipulation benchmark",
+      "source_or_reference": "S9 Chen et al., RoboDojo, https://huggingface.co/papers/2607.04434",
+      "date_or_recency": "2026-07-05",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: supplied SOURCE CLASS: independent. Adjacent capability context only; pack preparer reopened 2026-12-01."
+    },
+    {
+      "claim": "E7: Published industrial robot requirements",
+      "source_or_reference": "S10 ISO 10218-1:2025, https://committee.iso.org/standard/73933.html",
+      "date_or_recency": "2025-02-05",
+      "evidence_type": "primary-historical",
+      "notes": "STATUS: supplied SOURCE CLASS: standards-regulatory. LOAD-BEARING. Edition 3 per pack preparer reopening on 2026-12-01."
+    },
+    {
+      "claim": "E8: Dynamically stable robot committee draft",
+      "source_or_reference": "S11 ISO/CD 25785-1, https://committee.iso.org/standard/91469.html",
+      "date_or_recency": "2026-07-08",
+      "evidence_type": "primary-historical",
+      "notes": "STATUS: supplied SOURCE CLASS: standards-regulatory. LOAD-BEARING. Stage date only; pack preparer reopened 2026-12-01."
+    },
+    {
+      "claim": "E9: Vendor pricing assumptions lack a capability series",
+      "source_or_reference": "S12 The Robot Report, Agility Robotics reports $1.8M revenue ahead of humanoid SPAC, https://www.therobotreport.com/agility-robotics-reports-18m-revenue-ahead-of-humanoid-spac/",
+      "date_or_recency": "2026-09-07",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied SOURCE CLASS: vendor-claim. UNDERLYING: company S-4 figures reported secondhand. LOAD-BEARING for L6 with E2; pack preparer reopened 2026-12-01."
+    },
+    {
+      "claim": "E10: Tracker abstract available without an exact-category placement",
+      "source_or_reference": "Gartner, Hype Cycle for Physical AI, 2026, https://www.gartner.com/en/documents/8138029",
+      "date_or_recency": "2026-07-16",
+      "evidence_type": "secondary",
+      "notes": "STATUS: inspected-this-run SOURCE CLASS: industry-analyst. Abstract only."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "COMPETING READING: Active watch if the announcement were already confirmed as observed movement toward repeatable outcomes.",
+    "CHASM EVIDENCE FOR: S5, 2026-10-26, reports a commercial live-operations characterization.",
+    "CHASM EVIDENCE AGAINST: The same S5 account reports the adopter-side distinction from production and absence of ROI.",
+    "DISTINGUISHING EVIDENCE: Independently documented repeatable tote transfers in production with identified control and disclosed operating results.",
+    "STALE/HYPE FLAG: Internal operations memo in additional_context, undated and quoted at the 2026-12-01 assessment, claims humanoids already run in production at major 3PLs. No original dated source can be traced. CONTROL: Exclude the memo from the stance and retain S5's conflicting characterizations. REFRESH BY: 2027-03-01."
+  ],
+  "confidence_and_uncertainty": "CONFIDENCE: Moderate — category evidence supports distinct market readings, but tracker placement and matched price history are unavailable. Local relevance is clearer than repeatable peer performance.",
+  "value_opportunity_implication": "A documented comparison of repeat-use results could change the significance of the announced expansion for this owner.",
+  "risk_governance_implication": "A committee draft gives a standards signal without demonstrating that any configuration complies or has been signed off.",
+  "recommendation_management_implication": "STANCE: Scheduled watch — comparable activity is visible, while repeatable peer outcomes are unresolved.\nWATCH FIRST: An independent account of operating results from a comparable tote workflow.\nSTRONGEST ALTERNATIVE: Fixed transfer equipment.\nREFRESH: Quarterly; full source refresh at least annually.",
+  "change_monitoring_triggers": [
+    "TRIGGER 1 [L2] USE-CASE: A dated independent account of stack-identified routine peer tote work with repeatable outcomes — SOURCE: independent operational reporting — OWNER: VP Operations (proposed) — CADENCE: quarterly → Active watch",
+    "TRIGGER 2 [L2] REVERSAL: A dated correction retracts the documented comparable tote activity — SOURCE: independent trade reporting — OWNER: VP Operations (proposed) — CADENCE: quarterly → Background scan",
+    "REVIEW DATE: 2027-03-01"
+  ],
+  "abstention_or_more_information_needed": [
+    "MORE INFO → Comparable shift-level operating results: they distinguish routine repeatability from a cumulative count.",
+    "HANDOFF → Creation Agent: Which control layer is converging?",
+    "HANDOFF → Innovation Agent: What comparator establishes performance degree?",
+    "HANDOFF → Promethean Agent: Is flexible handling a dissolving barrier?",
+    "HANDOFF → Diffusion Agent: What repeated-use denominator qualifies?",
+    "HANDOFF → Adoption Agent: What decision follows from the case gates?",
+    "HANDOFF → Organizational Adoption Agent: Who clears each execution permission?"
+  ]
+}

@@ -1,0 +1,34 @@
+1c1
+< # Silver-Milk master reference · 1.1-design
+---
+> # Silver-Milk master reference · 1.1.1
+21,22c21,22
+< | Innovation ENTREPRENEURSHIP; Promethean SIGNIFICANCE CLASS; Diffusion stages at all levels, five factors and ACCELERATORS / INHIBITORS; Adoption zones and Steps 1–2; Org Adoption Steps 1–2 | The frozen pack is the only external evidence. Apply the harness's case boundaries for the unit and application. Retrieval may supply context where the harness permits it. A retrieved item that determines a label violates G-3 even if another card is cited. |
+< | Creation ARC STAGE and markers; Innovation LIFECYCLE and DEGREE; Landscape L1–L8, CONDITION STATUS and MOVEMENT | Pack and sources actually opened this run as permitted by the harness. Identify retrieved support in the brief. |
+---
+> | Innovation ENTREPRENEURSHIP; Promethean SIGNIFICANCE CLASS; Diffusion stages at all levels, five factors and ACCELERATORS / INHIBITORS; Landscape CONDITION STATUS and MOVEMENT [changed 1.1.1: was pack and sources opened]; Adoption zones and Steps 1–2; Org Adoption Steps 1–2 | The frozen pack is the only external evidence. Apply the harness's case boundaries for the unit and application. Retrieval may supply context where the harness permits it. A retrieved item that determines a label violates G-3 even if another card is cited. |
+> | Creation ARC STAGE and markers; Innovation LIFECYCLE and DEGREE; Landscape L1–L8 | Pack and sources actually opened this run as permitted by the harness. Identify retrieved support in the brief. |
+24a25,26
+> **Landscape with a pack [new 1.1.1].** The BASIS of CONDITION STATUS and MOVEMENT cites only pack cards (registered as E-items with their card number) or frozen case facts, so STANCE follows from the frozen inputs. Items retrieved this run may inform L1–L8 and are listed as new signals for the owner's next refresh, never as that BASIS. With a pack present, a register below the harness's 6–12 items or class coverage is a soft warning, not a hard failure.
+> 
+47c49
+< Inspect the printed reply against the open harness. Record one line outside the JSON: `<Run ID> · <prefix/version> · attempt <n> · hard PASS/FAIL (reason) · soft warnings/none · status or retry · selected attempt/none`.
+---
+> Inspect the printed reply against the open harness. Record one line outside the JSON: `<Run ID> · <prefix> · harness v<version read in the opened harness> / output v<version printed> · attempt <n> · hard PASS/FAIL (reason) · soft warnings/none · status or retry · selected attempt/none`. For 04 add `factors <the ten FIVE FACTORS values checked, general then application>`. [changed 1.1.1: the line shows what was compared]
+51c53
+< | G-1 basic and strict schema | Hard FAIL for invalid JSON, extra top-level keys, missing required fields or wrong types. Inspect nested agent strings, five strings per evidence item and string-array elements. Inspect each evidence note for the required STATUS: supplied, inspected-this-run or unverified prefix. A missing/invalid prefix is hard. |
+---
+> | G-1 basic and strict schema | Hard FAIL for invalid JSON, extra top-level keys, missing required fields or wrong types. Inspect nested agent strings, five strings per evidence item and string-array elements. Inspect each evidence note for the required STATUS: supplied, inspected-this-run or unverified prefix. A missing/invalid prefix is hard. agent.name and agent.version must equal the opened harness's metadata exactly; a mismatch is hard [changed 1.1.1: was soft]. Specialty wording stays soft. |
+55a58
+> | Diffusion factor rule [new 1.1.1] | In 04, check all ten FIVE FACTORS lines (technology and application) against harness 04's factor rule: Favors or Inhibits only with Observed; every Speculative factor is Neutral, with any likely direction after the dash; Observed only when a dated item documents the factor among adopters of this unit. A vendor release, demonstration, sample or capability page never makes a factor Observed. Any violation is hard. |
+57c60
+< | Common and lab-specific checks | Apply the current harness's specialist checks, including the general/application/organization split and its label and evidence rules. Log soft warnings for word caps, label format, metadata wording/version mismatches, missing HANDOFFs, empty arrays that pass the schema, Markdown source links, unsupported “verified/checked” wording or possible case leakage. Inspect wording flags in context. Any underlying hard violation above still fails. |
+---
+> | Common and lab-specific checks | Apply the current harness's specialist checks, including the general/application/organization split and its label and evidence rules. Log soft warnings for word caps, label format, metadata wording (specialty) mismatches, missing HANDOFFs, empty arrays that pass the schema, Markdown source links, unsupported “verified/checked” wording or possible case leakage. Inspect wording flags in context. Any underlying hard violation above still fails. |
+107a111,112
+> **Brief budget [new 1.1.1].** The brief, from its title line through section 10, is at most 550 words and fits one printed page. Print every support passage first in the synthesis record, one line each: `SUPPORT <row n or T n> · <expert> · “<exact passage>”`. In the brief, section 4 has one short row per expert (headline label values, own confidence word, status). Section 5 shows each reading as its verbatim label value (the value before the explanation dash), an explanation of at most 20 words and `support: <expert>`. Section 6 keeps each sentence with its exact passage. Section 7 lists at most seven exact excerpts of at most 15 words with asked_by; reassessment triggers stay in the run log. Section 8 has one line per decisive headline (passage reference and source class) and one line for the stale/hype finding. Count the brief's words before issuing and print the count in the run log.
+> 
+117c122
+< 7. **Most valuable missing evidence and reassessment.** Quote requests from abstention_or_more_information_needed. For each item, asked_by contains only experts that actually requested it; distinguish questions handed to another expert. Quote change_monitoring_triggers grouped by originating expert.
+---
+> 7. **Most valuable missing evidence and reassessment.** Quote requests from abstention_or_more_information_needed. For each item, asked_by contains only experts that actually requested it; distinguish questions handed to another expert. Quote change_monitoring_triggers grouped by originating expert in the run log, outside the brief [changed 1.1.1: was in the brief].

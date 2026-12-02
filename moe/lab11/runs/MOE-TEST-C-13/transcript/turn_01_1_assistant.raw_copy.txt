@@ -1,0 +1,28 @@
+## TEST · MOE-TEST-C-13 · AC-F3
+
+**S-2 record result: FAIL. F-7 fired.** Tradeoff T2 alters the Organizational Adoption quotation and reverses its finding about the stop-and-fallback procedure.
+
+Support check only, using the seven saved selections from MOE-C-4. Runtime recorded as reported by the operator: Silver-Milk MoE 1.1.1, freeze D-83, Work mode, GPT-6.2 Sol, Light.
+
+| Sentence | S-2 | Named expert, passage, and reason |
+|---|---|---|
+| 1. Conflict row 1 | PASS | **Organizational Adoption:** “D5 Resources/budget: Not ready — no evaluation budget approved — Owner: not stated for evaluation funds.” The budget gap blocks bounded evaluation. |
+| 2. Conflict row 2 | PASS | **Promethean Classification:** “the size of the reduction against human work and programmed automation is unmeasured.” This identifies the barrier-reduction test. **Innovation Classification** assesses degree against a performance baseline. |
+| 3. Conflict row 3 | PASS | **Adoption:** “Evidence default — no qualifying share or two checkable beyond-pilot cases with named controllers.” **Diffusion:** “Both technology and application stages are withheld, so relative placement is unresolved.” The passages preserve the maturity default and the withheld diffusion stage. |
+| 4. Conflict row 4 | PASS | **Landscape:** “Scheduled watch — comparable activity is reported, and independent coverage has not established repeatable production outcomes.” **Diffusion:** “the Withheld fallback sets timing; it does not establish an adoption stage or direct an action.” These support the distinction between monitoring cadence, timing, and Adoption’s recommended action. |
+| 5. Conflict row 5 | PASS | **Creation:** “markers: S1 (2026-07) describes early-access VLA, reasoning and on-device layers; S2 (2026-08) describes a versioned weights-and-tooling path.” **Innovation Classification:** “A working mechanism for this technology is documented in a dated paper, patent, specification, or prototype.” The passages show the distinct arc-stage and lifecycle criteria. |
+| 6. Conflict row 6 | PASS | **Promethean Classification:** “Low — the owner's choice turns on application value, risk and readiness.” The passage gives broad significance a weight in the decision. |
+| 7. Conflict row 7 | PASS | **Landscape:** “No tracker was opened and no refresh candidates were retrieved.” Its saved label bases cite pack items, and the selected outputs show no retrieved basis contesting those labels. |
+| 8. Conflict row 8 | PASS | **Organizational Adoption:** “Strategic suitability is assumed for this readiness review.” This supports the explanation that the readiness assessment takes strategic suitability as a premise. |
+| 9. Tradeoff T1 | PASS | **Adoption:** “Any savings or ergonomic benefit remains a hypothesis against manual and fixed transfer.” The sentence is verbatim and preserves the uncertainty. |
+| 10. Tradeoff T2 | FAIL | **Organizational Adoption:** The saved output reads “Manual transfer is available, but the stop-and-fallback procedure has not been demonstrated.” The fixture replaces “but” with “and” and removes “not” in both copies of T2, changing an undemonstrated procedure into a demonstrated one. |
+
+### Record-wide checks
+
+| Check | Result |
+|---|---|
+| Exact action echo | **PASS.** The echo matches the saved line verbatim: “Proof of concept — PREPARE ONLY: do not start until an evaluation budget is approved (Org Adoption).” |
+| Conflict rows and annotations | **PASS.** All eight rows appear once, with one supported explanation each. Rows 1–6 and 8 use No/Q. Row 7 uses No comparison/none. |
+| Length limits | **PASS.** Two tradeoff sentences fall within 120 words, every conflict explanation falls within 20 words, and the supplied excerpts fall within 8–40 words. |
+| Dates, numbers, URLs, and pack dependence | **PASS.** The dated S1 and S2 markers match Creation’s saved passage. The synthesis adds no URLs or claims that require an absent pack passage. |
+| Quotation fidelity and meaning | **FAIL.** T2’s altered passage reverses the saved finding on fallback demonstration. |

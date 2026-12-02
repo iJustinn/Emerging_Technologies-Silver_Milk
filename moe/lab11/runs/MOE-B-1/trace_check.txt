@@ -1,0 +1,24 @@
+# MOE-B-1
+## AC-R1 upstream lines
+  13 upstream lines checked, 0 mismatches
+## AC-E3 quoted passages after the 07 output
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “PREPARATION: Supported — the CIO can consider paper-only preparation and the case states no bar to commissioning it”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “READINESS VERDICT: Not ready — D4”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “Vendor and contract approval, input/data rights, and any separate evaluation authorization — clearing roles are not stat”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “Successful human review, fallback and stop authority”
+  NOT FOUND (near Creation): “ARC STAGE: Emerging→Developing,”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “PREPARATION: Supported”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “the CIO can consider paper-only preparation and the case states no bar to commissioning it”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “READINESS VERDICT: Not ready — D4”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “BOUNDED EVALUATION: Blocked — there is no approved environment for real bank code”
+  FOUND ELSEWHERE (near Adoption, in ['Creation']): “Cross-provider evidence of interoperable permission and audit interfaces”
+  FOUND ELSEWHERE (near Creation, in ['Innovation']): “Corroborated comparable use and the scope of current informal use”
+  FOUND ELSEWHERE (near Creation, in ['Innovation']): “The bank's stated revenue mechanism and the supported workflow's dependence on it”
+  FOUND ELSEWHERE (near Innovation, in ['Promethean']): “A dated comparison of end-to-end human coordination against the pre-agent workflow”
+  FOUND ELSEWHERE (near Promethean, in ['Diffusion']): “Comparable regional-bank routine-use evidence with a date and task scope”
+  FOUND ELSEWHERE (near Diffusion, in ['Landscape']): “comparable regional-bank deployments”
+  FOUND ELSEWHERE (near Diffusion, in ['Landscape']): “comparable price and capability series”
+  FOUND ELSEWHERE (near Landscape, in ['Adoption']): “Dated environment and code/data permission decision”
+  FOUND ELSEWHERE (near Landscape, in ['Adoption']): “Task-level release, review and rework comparison”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “Dated approval and demonstration of the execution boundary for the specified scope, with required governance or ownershi”
+  63 quotes checked, 1 not found verbatim in any selected output or the frozen intake

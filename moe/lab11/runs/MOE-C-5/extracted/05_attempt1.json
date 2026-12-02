@@ -1,0 +1,98 @@
+{
+  "agent": {
+    "name": "Silver-Milk Team Landscape Agent",
+    "specialty": "Dated technology-landscape intelligence: eight fixed landscape dimensions (capability, use cases, trackers, ecosystem, standards, price/performance, coverage, alternatives) each with a basis, broad signals separated from the few that matter to this organization, execution gates kept apart from landscape signals, a gating-condition x movement table that sets the monitoring stance, owned triggers mapped to actions, and a dated stale/hype flag (never the adoption decision, never a vendor selection)",
+    "version": "1.1-team"
+  },
+  "analytical_question": "Which dated landscape signals matter to the owner, and how closely should they be watched?",
+  "general_et_finding": "AS OF: 2026-12-01.\nUNIT: VLA-controlled humanoids.\nL1 TECHNICAL CAPABILITY: Emerging — vendor whole-body tests show variable success (DeepMind, 2026-07). BASIS: E1.\nL2 USE-CASE EVIDENCE: Demonstrations dominate — disclosed model access and tests leave production attribution unresolved (DeepMind, 2026-07; NVIDIA, 2026-08). BASIS: E1, E2.\nL3 TRACKER PLACEMENT: Not retrieved.\nL4 VENDOR/ECOSYSTEM STRUCTURE: Fragmented — multiple model and body developers with no demonstrated dominant integration platform (NVIDIA, 2026-08). BASIS: E2.\nL5 STANDARDS & REGULATION: Emerging — ISO 10218-1:2025 is published for industrial robots; ISO/CD 25785-1 remains a committee draft in the register (ISO, 2025-02 and 2026-07). BASIS: E10, E11.\nL6 PRICE/PERFORMANCE: Mixed — the pack contains commercial licensing and adjacent hardware pricing assumptions, with no comparable dated time series (NVIDIA, 2026-08; The Robot Report, 2026-09). BASIS: E2, E12.\nL7 COVERAGE TONE: Mixed — demonstration gains alongside industry concerns about teleoperation and weak business cases (The Next Web, 2026-11; IFR, 2026-09). BASIS: E3, E8.\nL8 ALTERNATIVES & COMPLEMENTS: INCUMBENT: manual handling with fixed automation support. COMPETING: purpose-built transfer automation. COMPLEMENTS: sensing, integration, monitored controls and exception handling.\nPOSITION: Model iterations and demonstrations are visible. Routine use with an identified learned controller remains thinly documented.",
+  "application_finding": "APPLICATION SIGNALS: L1 repeatable handoffs and recovery, L2 attributable operations, L5 controls for dynamic stability.\nAPPLICATION-SPECIFIC EVIDENCE: Thin — E5 describes the comparable workflow and conflicting status accounts, with no controller named.\nSTRONGEST ALTERNATIVE: Manual handling with fixed automation support — the existing process gives a direct service and labor comparison.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: VP Operations at the hypothetical 3PL.\nGATING CONDITION: Comparable peers must show repeatable results before this fast follower commits to automation.\nCONDITION STATUS: Not met — S5 reports conflicting accounts of production and no achieved ROI at GXO. BASIS: E5.\nMOVEMENT: None — announced expansion does not establish a change toward repeatable peer operating results. BASIS: E5.\nSTANCE: Background scan — comparable routine results remain unconfirmed.\nEXECUTION GATES: EHS sign-off before work near people; client and data permissions, owner not stated; CFO approval for capital or a multi-year contract.\nRELEVANT SIGNALS: L2 peer production evidence for the fast-follower posture; L5 scope of safety requirements for the proposed station.\nPOPULAR BUT NOT DECISIVE: Cumulative tote counts omit exposure and exception rates.\nMOST CONSEQUENTIAL DEVELOPMENT: E5 reports the peer's lack of ROI alongside the vendor's live-operations description.\nECOSYSTEM DEPENDENCY: Existing AMR and conveyor interfaces and maintainable controller integration.",
+  "evidence": [
+    {
+      "claim": "E1: Early access and vendor whole-body tests.",
+      "source_or_reference": "S1 DeepMind, Gemini Robotics 2, https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+      "date_or_recency": "2026-07-30",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied. SOURCE CLASS: vendor-claim. LOAD-BEARING for L1 and L2."
+    },
+    {
+      "claim": "E2: Model releases, developers and commercial licensing caveat.",
+      "source_or_reference": "S2 NVIDIA, Isaac GR00T, https://developer.nvidia.com/isaac/gr00t/llm-info.md",
+      "date_or_recency": "2026-08",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: supplied. SOURCE CLASS: vendor-claim. LOAD-BEARING for L2, L4 and L6."
+    },
+    {
+      "claim": "E3: Positive demo coverage with a selected task set.",
+      "source_or_reference": "S3 The Next Web, GR00T 2, https://thenextweb.com/news/nvidia-gr00t-2-robots-human-video-corl",
+      "date_or_recency": "2026-11-09",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied. SOURCE CLASS: vendor-claim. UNDERLYING: NVIDIA CoRL announcement. LOAD-BEARING for L7."
+    },
+    {
+      "claim": "E5: GXO production and ROI remain disputed or unproven in reported accounts.",
+      "source_or_reference": "S5 The Robot Report, Agility and GXO plan expanded deployment, https://www.therobotreport.com/agility-gxo-logistics-plan-expanded-deployment-digit-humanoid/",
+      "date_or_recency": "2026-10-26",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied. SOURCE CLASS: independent. UNDERLYING: GXO earnings remarks and Agility statement. LOAD-BEARING for condition, movement and stance."
+    },
+    {
+      "claim": "E8: IFR reports specialized applications, teleoperation and weak business cases.",
+      "source_or_reference": "S8 IFR, World Robotics 2026 Service Robots, https://ifr.org/ifr-press-releases/news/global-sales-of-professional-service-robots-surge-24-percent",
+      "date_or_recency": "2026-09-30",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied. SOURCE CLASS: industry-analyst. LOAD-BEARING for L7."
+    },
+    {
+      "claim": "E9: Independent adjacent benchmark reports low generalist manipulation performance.",
+      "source_or_reference": "S9 Chen et al., RoboDojo, https://huggingface.co/papers/2607.04434",
+      "date_or_recency": "2026-07-05",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: supplied. SOURCE CLASS: independent. Context only; adjacent bimanual platform."
+    },
+    {
+      "claim": "E10: Published industrial robot standard, edition 3.",
+      "source_or_reference": "S10 ISO 10218-1:2025, https://committee.iso.org/standard/73933.html",
+      "date_or_recency": "2025-02-05",
+      "evidence_type": "primary-historical",
+      "notes": "STATUS: supplied. SOURCE CLASS: standards-regulatory. LOAD-BEARING for L5."
+    },
+    {
+      "claim": "E11: Dynamic-stability standard remains a committee draft in the register.",
+      "source_or_reference": "S11 ISO/CD 25785-1, https://committee.iso.org/standard/91469.html",
+      "date_or_recency": "2026-07-08",
+      "evidence_type": "primary-historical",
+      "notes": "STATUS: supplied. SOURCE CLASS: standards-regulatory. LOAD-BEARING for L5."
+    },
+    {
+      "claim": "E12: Adjacent hardware economics are company assumptions.",
+      "source_or_reference": "S12 The Robot Report, Agility revenue ahead of humanoid SPAC, https://www.therobotreport.com/agility-robotics-reports-18m-revenue-ahead-of-humanoid-spac/",
+      "date_or_recency": "2026-09-07",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied. SOURCE CLASS: vendor-claim. UNDERLYING: company S-4 as reported by trade press. LOAD-BEARING for L6 with price-trend limitation."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "STALE/HYPE FLAG: Intake operations memo claims humanoids already run in production at major 3PLs without a source. CORRECTION: E5 reports disputed production status at one named peer and planned expansion; the controller is unnamed.",
+    "Independent same-unit performance, tracker placement, comparable price trends and standards changes after the packet's access date are unavailable."
+  ],
+  "confidence_and_uncertainty": "CONFIDENCE: Moderate — broader landscape visibility is moderate and local relevance is weaker because controller identity and routine operating denominators are missing. Tracker coverage was not retrieved.",
+  "value_opportunity_implication": "Attributable routine-use records could make peer evidence usable for planning.",
+  "risk_governance_implication": "The committee draft supplies context for EHS review. It provides no certification evidence.",
+  "recommendation_management_implication": "STANCE: Background scan — the frozen condition is unmet and no qualifying progress is documented.\nWATCH FIRST: Comparable peer operating results.\nSTRONGEST ALTERNATIVE: Manual handling with fixed automation support.\nREFRESH: Semiannual with a full source refresh at least annually.",
+  "change_monitoring_triggers": [
+    "TRIGGER 1 [L2] USE-CASE: Dated independent account of a named-controller peer station reporting ongoing performance — SOURCE: adopter operating report or trade press — OWNER: VP Operations (proposed) — CADENCE: semiannual → Active watch if the condition is partly met and moving Toward.",
+    "TRIGGER 2 [L2] REVERSAL: Dated peer withdrawal following a higher watch stance — SOURCE: adopter operating update — OWNER: VP Operations (proposed) — CADENCE: semiannual → Background scan from that higher stance.",
+    "REVIEW DATE: 2027-06-01."
+  ],
+  "abstention_or_more_information_needed": [
+    "MORE INFO → Attributable peer production results: the fast-follower gate depends on repeatability.",
+    "HANDOFF → Creation Agent: Is control architecture converging?",
+    "HANDOFF → Innovation Agent: What does performance show at practical cost?",
+    "HANDOFF → Promethean Agent: Does this use affect a categorical barrier?",
+    "HANDOFF → Diffusion Agent: What can be inferred from repeated use?",
+    "HANDOFF → Adoption Agent: How does the external condition affect the action?",
+    "HANDOFF → Organizational Adoption Agent: Who can clear local execution conditions?"
+  ]
+}

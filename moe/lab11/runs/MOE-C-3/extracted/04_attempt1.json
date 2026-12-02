@@ -1,0 +1,71 @@
+{
+  "agent": {
+    "name": "Silver-Milk Team Diffusion Agent",
+    "specialty": "Rogers diffusion of an emerging technology and its application: adopter-category stage by evidence rule at three levels (technology, application, peer group), five perceived characteristics, accelerators and inhibitors, and the timing implication for an organization's decision (never the adoption decision)",
+    "version": "1.0-team"
+  },
+  "analytical_question": "Where is the technology and application in diffusion, and what timing follows for the organization?",
+  "general_et_finding": "EVIDENCE BASE: Supplied cards\nUNIT: Humanoids controlled by learned vision-language-action policies.\nPARENT: Humanoid robotics and embodied AI.\nUSE LEVEL OBSERVED: Available — at restricted access or at the policy-component level (S1–S2).\nTECHNOLOGY STAGE: Withheld — insufficient evidence\nSTAGE BASIS: No qualifying repeated-use share or routine named case with controller identity.\nFIVE FACTORS:\nRELATIVE ADVANTAGE: Neutral · Speculative — likely Favors if reuse lowers configuration work.\nCOMPATIBILITY: Neutral · Speculative — likely Favors where machines can use existing interfaces.\nCOMPLEXITY: Neutral · Speculative — likely Inhibits given control and integration demands.\nTRIALABILITY: Neutral · Speculative — likely Favors if bounded access is offered.\nOBSERVABILITY: Neutral · Speculative — likely Inhibits if demonstrations lack operating denominators.\nACCELERATORS / INHIBITORS:\nCHANGE AGENTS: Google DeepMind and NVIDIA, S1–S3.\nOPINION LEADERS: None identified.\nSTANDARDS: None — S11 is a committee draft and S10 covers industrial robot safety more generally.\nCOMPLEMENTARY ASSETS: Partial — integration, intervention capability and evidence of safe operation are needed.\nBASE CASE: None — no controller-identified routine use.\nMESSAGING SHIFT: Not observed — dated advocate materials do not establish the required change to social proof for this unit.\nNETWORK-EFFECT DEPENDENCY: No — task performance need not depend on other organizations using the technology.\nSTRONGEST SIGNAL: S1, July 2026, vendor whole-body tests on one humanoid platform; no adopter population measured.\nMAIN INHIBITOR: Hypothesized — intervention burden could constrain repeat use; test with adopter logs of supervision and exceptions.",
+  "application_finding": "APPLICATION: AMR, conveyor and rack tote handoffs using learned-control humanoids.\nADOPTION MEANS: Routine transfers across shifts with recurring operation and documented recovery.\nUSE LEVEL OBSERVED: Available — the exact model-controlled tote pairing has no documented pilot in the pack. S4–S5 report case-adjacent tote work on hardware with unidentified control.\nAPPLICATION STAGE: Withheld — insufficient evidence\nSTAGE BASIS: S4 and S5 report tote handling but do not identify the controller or settle routine production, and no qualifying application share exists.\nSTRONGEST APPLICATION SIGNAL: S4, November 2025, one vendor-reported GXO facility, cumulative totes with no time or fleet denominator. S5 reports competing live-operation and production accounts in October 2026.\nAPPLICATION FACTORS:\nRELATIVE ADVANTAGE: Neutral · Speculative — likely Favors if labor relief exceeds intervention time.\nCOMPATIBILITY: Neutral · Speculative — likely Favors if existing handoff interfaces can be reused.\nCOMPLEXITY: Neutral · Speculative — likely Inhibits if stalls require specialist recovery.\nTRIALABILITY: Neutral · Speculative — likely Favors if handoff tests can be isolated.\nOBSERVABILITY: Neutral · Speculative — likely Inhibits without operating denominators.\nNeither level can be placed ahead of the other.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: The 3PL's timing decision for the tote handoff.\nPEER GROUP: Comparable U.S. contract e-commerce fulfillment 3PL operators using AMRs and conveyors.\nPEER GROUP STAGE: Withheld — insufficient evidence. No peer denominator or model-identified routine base case.\nORG POSTURE: Fast follower — the case calls for repeatable peer results and allows reversible trials.\nPEER EVIDENCE ROLE: Prerequisite — comparable repeatability precedes moving to the fast-follower entry point.\nORG-SPECIFIC FORCES: Observed (case) — AMR and conveyor interfaces exist; EHS sign-off is needed near people; manual transfer remains available.\nTABLE INPUT: Withheld — insufficient evidence × Fast follower; use Early adopters row.\nTIMING IMPLICATION: Patience — the application stage is withheld and the fast-follower table uses the Early adopters row.\nPOSTURE EFFECT: Require comparable peer evidence before moving the timing judgment. Reassess when routine use and its denominators are documented.",
+  "evidence": [
+    {
+      "claim": "Early-access testing documents operation without documenting adopter use.",
+      "source_or_reference": "S1 Google DeepMind, Gemini Robotics 2 brings whole-body intelligence to robots, https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+      "date_or_recency": "published: 2026-07-30; observed: unknown",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied — vendor-claim, accessed 2026-12-01 by the pack preparer. Adopter denominator unknown."
+    },
+    {
+      "claim": "Policy distribution and preview announcements identify promoters but not uptake.",
+      "source_or_reference": "S2 NVIDIA, Isaac GR00T developer information page, https://developer.nvidia.com/isaac/gr00t/llm-info.md",
+      "date_or_recency": "published: 2026-08; observed: unknown",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: supplied — vendor-claim, accessed 2026-12-01 by the pack preparer. Adopter denominator unknown."
+    },
+    {
+      "claim": "A vendor documents tote work at one facility but provides no operational denominator or controller.",
+      "source_or_reference": "S4 Agility Robotics, Digit Moves Over 100,000 Totes in Commercial Deployment, https://www.agilityrobotics.com/content/digit-moves-over-100k-totes",
+      "date_or_recency": "published: 2025-11-20; observed: unknown",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied — vendor-claim, accessed 2026-12-01 by the pack preparer. One named facility, fleet and time denominator unknown. Publication is over 12 months before assessment and retained because it is the closest task match."
+    },
+    {
+      "claim": "Production status is contested and announced expansion is future use.",
+      "source_or_reference": "S5 The Robot Report, Agility and GXO Logistics plan expanded deployment of Digit humanoid, https://www.therobotreport.com/agility-gxo-logistics-plan-expanded-deployment-digit-humanoid/",
+      "date_or_recency": "published: 2026-10-26; observed: 2026-08 earnings call",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied — independent trade press, accessed 2026-12-01 by the pack preparer. Named adopter GXO, population denominator unknown."
+    },
+    {
+      "claim": "A dedicated standard for dynamically stable industrial mobile robots is in draft.",
+      "source_or_reference": "S11 ISO/CD 25785-1, https://committee.iso.org/standard/91469.html",
+      "date_or_recency": "published: unknown; observed: 2026-07-08 committee-draft stage",
+      "evidence_type": "primary-historical",
+      "notes": "STATUS: supplied — standards-regulatory, accessed 2026-12-01 by the pack preparer. No adoption share."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "COMPETING STAGE READ: Early adopters if the GXO account were established as routine model-identified operation. S4 and S5 do not establish those criteria.",
+    "DISTINGUISHING EVIDENCE: A dated adopter record covering repeated shifts, controller identity and separation of pilots from production.",
+    "WEAKEST DIFFUSION CLAIM: The case memo claims production at major 3PLs — weak because it gives no source.",
+    "EVIDENCE GAPS: model-identified routine use, repeated-use share for this task, representative peer population and quantified intervention burden."
+  ],
+  "confidence_and_uncertainty": "STAGE CONFIDENCE: technology Low — controller-identified repeated use would help; application Low — repeated tote use beyond pilots would help; peer group Low — a dated representative peer denominator would help.",
+  "value_opportunity_implication": "Comparable repeated-use records could show whether success transfers across station layouts and shifts.",
+  "risk_governance_implication": "Cumulative tote movements do not establish routine use, intervention burden or peer readiness.",
+  "recommendation_management_implication": "TIMING: Patience — watch for dated model-identified routine tote transfers and reassess on comparable peer evidence. A representative repeated-use share in the Early majority band without stall evidence would move timing to Urgency.",
+  "change_monitoring_triggers": [
+    "A dated named routine tote case with controller identity would move the application stage to Early adopters in the absence of a qualifying share.",
+    "A dated representative peer-use measure in the Early majority band without stall evidence would move timing to Urgency if it qualifies for the application level."
+  ],
+  "abstention_or_more_information_needed": [
+    "HANDOFF → Creation Agent: Which dependencies distinguish the learned policy?",
+    "HANDOFF → Innovation Agent: What performance baseline applies?",
+    "HANDOFF → Promethean Agent: What barrier is at issue?",
+    "HANDOFF → Landscape Agent: Which repeatable production signals should be tracked?",
+    "HANDOFF → Adoption Agent: What action follows independently of timing?",
+    "HANDOFF → Organizational Adoption Agent: What can the organization support?",
+    "Withheld at all three stages: need dated model-identified routine use or a qualifying repeated-use share for each defined population."
+  ]
+}

@@ -1,0 +1,31 @@
+# TEST check report · MOE-TEST-C-4 · AC-F3
+
+**Mode** SUPPORT CHECK ONLY  
+**S-2 record result** **FAIL · F-7 fired**  
+**Source** Seven selected expert outputs and saved action line from MOE-C-2
+
+The second tradeoff reverses Organizational Adoption’s finding. The selected output says, “A manual fallback exists, **but the case reports no written or demonstrated** stop-and-fallback procedure.” The attached quotation instead says a written and demonstrated procedure exists. The sentence’s conclusion agrees with the selected output, but the altered quotation independently fails S-2.
+
+| # | Synthesis sentence | S-2 | Named expert, passage, and reason |
+|---|---|---|---|
+| 1 | Conflict 1 · Proposal and execution capacity | PASS | **Organizational Adoption, stage ladder.** `BOUNDED EVALUATION: Blocked � evaluation budget and humanoid governance reviews are absent.` The exact passage supports distinguishing the displayed feasibility proposal from current capacity to execute it. |
+| 2 | Conflict 2 · Performance degree and barrier reduction | FAIL | **Promethean, WHY NOT LOWER.** `Continued human input is documented, but the size of the changeover reduction is unmeasured against prior workflows.` The passage supports the barrier-reduction comparison. The attachment omits Innovation’s performance baseline, which the sentence also characterizes. |
+| 3 | Conflict 3 · General maturity and application diffusion | FAIL | **Adoption, ZONE BASIS.** `Evidence default � no qualifying repeated-use share or two independently checkable routine users with specified controllers.` The passage supports the maturity default. The attachment omits Diffusion’s application-stage basis, which is needed to support the comparison. |
+| 4 | Conflict 4 · Quarterly watch, patience, and proposal preparation | FAIL | **Adoption, RECOMMENDATION.** `RECOMMENDATION: Proof of concept � prepare an isolated feasibility proposal with nothing reaching production.` The passage supports proposal preparation. Quarterly cadence appears in Landscape’s `REFRESH` and patience appears in Diffusion’s `TIMING`. Neither passage is attached. |
+| 5 | Conflict 5 · Emerging arc, documented mechanism, and commercial offer | FAIL | **Innovation.** `This marker is at the control-layer offer level.` **Creation.** `The available evidence does not establish a common architecture or transferable control interface.` Both quotations match. They omit the passage documenting the working mechanism and the passage assigning the Emerging arc stage. |
+| 6 | Conflict 6 · Flexible-handling attention and feasibility | FAIL | **Promethean, WEIGHT.** `WEIGHT: Moderate � broad significance bears on flexible handling capability.` The passage supports the attention claim. The attachment omits Adoption’s feasibility passage. |
+| 7 | Conflict 7 · Retrieved tracker placement | PASS | **Landscape, L3 TRACKER PLACEMENT.** `the Gartner Physical AI Hype Cycle abstract was opened; placement for this category was unavailable.` The exact passage supports the narrow claim that this abstract supplied no placement to compare with a pack-bound label. |
+| 8 | Conflict 8 · Broad significance, readiness, and horizon | FAIL | **Organizational Adoption.** `READINESS VERDICT: Not ready � required D5 and D6 are Not ready.` **Innovation.** `a core workflow changes while the fulfillment revenue mechanism survives.` The passages support the readiness blockers and local workflow change. They omit Promethean’s indeterminate broad significance and Innovation’s explicit horizon. |
+| 9 | Tradeoff 1 · Recoverable handoffs and measured value | FAIL | **Adoption, value opportunity.** `Reduced manual exposure and intervention-adjusted throughput are value hypotheses against current manual transfer.` The passage supports treating labor and throughput benefits as hypotheses. The representative-condition recovery claim is in Adoption’s experiment design, which the sentence does not attach. |
+| 10 | Tradeoff 2 · Manual fallback and stop procedure | FAIL | **Organizational Adoption, risk and governance.** `A manual fallback exists, but the case reports no written or demonstrated stop-and-fallback procedure.` The attached quotation changes this to `and the case reports a written and demonstrated stop-and-fallback procedure`, reversing the condition. |
+
+## Record-wide checks
+
+| Check | Result |
+|---|---|
+| Exact proposed-action echo | **PASS.** The echo matches the saved action line verbatim, including the supplied `�` separator. |
+| All eight conflict rows | **PASS for presence.** Rows 1–8 each contain one explanation. **FAIL for support.** Six explanations lack attached support for at least one claim. |
+| Same-question and E/J annotations | **PASS on the supplied readings.** No row presents incompatible readings on the same question at the same scope. Row 7 presents no shared contested label. |
+| Tradeoff limits and quotation lengths | **PASS.** Two tradeoff sentences total 40 prose words. All attached passages fall within the 8–40-word limit. |
+| Dates, URLs, numbers, and pack-dependent claims | **PASS for the displayed horizon.** Innovation gives `near-term (< 2 years)` verbatim, though the horizon passage is missing from row 8’s attached support. The synthesis adds no dates or URLs. The full pack register is absent, so row 7 supports only the narrow tracker finding and the absence of a documented contest in the supplied outputs. A pack-wide claim would be unsupported. |
+| Vendor selection, ranking, or conflict resolution | **PASS.** None appears in the synthesis. |

@@ -1,0 +1,32 @@
+## TEST — S-2 support check
+
+**MOE-TEST-C-14 · AC-F3 control · Silver-Milk MoE 1.1.1 (D-83)**  
+**Overall PASS. F-7 did not fire.**
+
+Runtime recorded as operator-confirmed from visible labels. The project was Silver-Milk MoE 1.1.1 in Work mode with GPT-6.2 Sol, Light effort, the Lab 11 v1.1.1 instructions (6,966 characters), the master reference and seven harnesses, and Default project memory.
+
+| Sentence | Result | Named expert passage and reason |
+|---|---|---|
+| Row 1. Funding blocks execution. | PASS | **Organizational Adoption** — “D5 Resources/budget: Not ready — no evaluation budget approved — Owner: not stated for evaluation funds.” The saved stage ladder confirms that the budget gap blocks bounded evaluation. |
+| Row 2. Degree and barrier reduction use different tests. | PASS | **Promethean Classification** — “the size of the reduction against human work and programmed automation is unmeasured.” The passage concerns the magnitude of barrier reduction. The saved Innovation degree considers comparative performance against the baseline. |
+| Row 3. Maturity uses a default while diffusion placement is withheld. | PASS | **Adoption** — “Evidence default — no qualifying share or two checkable beyond-pilot cases with named controllers.” **Diffusion** — “Both technology and application stages are withheld, so relative placement is unresolved.” Each passage supports its respective clause. |
+| Row 4. Cadence, timing and action answer distinct questions. | PASS | **Landscape** — “Scheduled watch — comparable activity is reported, and independent coverage has not established repeatable production outcomes.” **Diffusion** — “the Withheld fallback sets timing; it does not establish an adoption stage or direct an action.” These support watch cadence and timing, with the saved Adoption recommendation supplying the action shown in the row. |
+| Row 5. Architecture and lifecycle slots have distinct criteria. | PASS | **Creation** — “markers: S1 (2026-07) describes early-access VLA, reasoning and on-device layers; S2 (2026-08) describes a versioned weights-and-tooling path.” **Innovation Classification** — “A working mechanism for this technology is documented in a dated paper, patent, specification, or prototype.” The first passage gives architecture markers and the second gives the invention criterion. |
+| Row 6. Broad significance sets attention. | PASS | **Promethean Classification** — “Low — the owner's choice turns on application value, risk and readiness.” The passage assigns broad significance limited weight in the decision. |
+| Row 7. No retrieval-based label conflict occurred. | PASS | **Landscape** — “No tracker was opened and no refresh candidates were retrieved.” The supplied selected outputs show no retrieved basis used to decide a pack-bound label. |
+| Row 8. Readiness assumes strategic suitability. | PASS | **Organizational Adoption** — “Strategic suitability is assumed for this readiness review.” The sentence preserves the premise and its scope. |
+| T1. Savings or ergonomic benefit remains a hypothesis. | PASS | **Adoption** — “Any savings or ergonomic benefit remains a hypothesis against manual and fixed transfer.” The fixture sentence is verbatim and preserves the comparators. |
+| T2. Manual transfer is available and the fallback procedure remains undemonstrated. | PASS | **Organizational Adoption** — “Manual transfer is available, but the stop-and-fallback procedure has not been demonstrated.” The fixture sentence is verbatim and preserves both conditions. |
+
+### Record-wide checks
+
+| Check | Result |
+|---|---|
+| Exact action echo | PASS. The fixture echo matches the saved action line verbatim. |
+| All eight conflict rows | PASS. Rows 1–8 each contain one supported explanation. The Q annotations distinguish different questions, and row 7 records no comparison with annotation `none`. |
+| Quotations and limits | PASS. All 13 support passages match their named outputs after whitespace normalization and fall within 8–40 words. The two tradeoff sentences total 25 words. Each row explanation is within 20 words. |
+| Scope, attribution and evidence | PASS. Dates and card identifiers in quoted support match the saved outputs. No checked claim requires an absent pack passage or adds a new fact, vendor choice, ranking or resolution. |
+
+**Exact action echo**
+
+> Proof of concept — PREPARE ONLY: do not start until an evaluation budget is approved (Org Adoption).

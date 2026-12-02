@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "name": "Silver-Milk Team Diffusion Agent",
+    "specialty": "Rogers diffusion of an emerging technology and its application: adopter-category stage by evidence rule at three levels (technology, application, peer group), five perceived characteristics, accelerators and inhibitors, and the timing implication for an organization's decision (never the adoption decision)",
+    "version": "1.0-team"
+  },
+  "analytical_question": "How far has repeated use spread at each level, and what does that mean for timing?",
+  "general_et_finding": "EVIDENCE BASE: Supplied cards.\nUNIT: AI coding agents.\nPARENT: Generative AI.\nUSE LEVEL OBSERVED: In production — S9 documents repeated use in one rollout.\nTECHNOLOGY STAGE: Withheld — insufficient evidence.\nSTAGE BASIS: S10 measures public-repository traces rather than repeated use in a qualifying population; S9 is one firm, and S7–S8 are vendor claims.\nFIVE FACTORS:\nRELATIVE ADVANTAGE: Favors (Observed) — S9 adopters merged more pull requests; delivered value is unresolved.\nCOMPATIBILITY: Neutral (Speculative) — integration with existing version control may help.\nCOMPLEXITY: Neutral (Speculative) — permissions and review may hinder.\nTRIALABILITY: Neutral (Speculative) — task isolation may help.\nOBSERVABILITY: Neutral (Speculative) — visible diffs may help, but observed effects on uptake are missing.\nACCELERATORS / INHIBITORS:\nCHANGE AGENTS: S8 workshops are vendor-reported.\nOPINION LEADERS: Not established.\nSTANDARDS: S12 initiative only.\nCOMPLEMENTARY ASSETS: Existing test and review infrastructure is a plausible complement.\nBASE CASE: Developer-led changes and tests.\nMESSAGING SHIFT: Release messaging S2 and workflow messaging S7 differ; adoption consequence unestablished.\nNETWORK EFFECTS: Not established.\nSWITCHING COSTS: Permission portability is a plausible inhibitor.\nREGULATION: No unit-specific diffusion effect established.",
+  "application_finding": "APPLICATION: Internal legacy integration maintenance, test generation and review preparation.\nADOPTION MEANS: Repeated use in the target workflow with human review and accepted artifacts.\nUSE LEVEL OBSERVED: Available — capability exists; the pack does not document repeated use of the full task class at this scope.\nAPPLICATION STAGE: Withheld — insufficient evidence.\nSTAGE BASIS: The pack lacks a qualifying repeated-use share or comparable non-vendor cases for this application.\nSTRONGEST APPLICATION SIGNAL: S7 describes adjacent migration and testing workflows; vendor internal use does not establish application diffusion.\nAPPLICATION FACTORS:\nRELATIVE ADVANTAGE: Neutral (Speculative) — draft speed may help.\nCOMPATIBILITY: Neutral (Speculative) — legacy dependencies may hinder.\nCOMPLEXITY: Neutral (Speculative) — integration review may hinder.\nTRIALABILITY: Neutral (Speculative) — isolated test drafting may help.\nOBSERVABILITY: Neutral (Speculative) — reviewable diffs may help.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: Timing for the CIO's 24-month decision.\nPEER GROUP: Comparable U.S. regional banks.\nPEER GROUP STAGE: Withheld — insufficient evidence.\nORG POSTURE: Conservative adopter.\nPEER EVIDENCE ROLE: S17 describes one much larger bank and does not establish peer practice.\nORG-SPECIFIC FORCES: The approval cycle and the data boundary make a peer signal more useful than software-market publicity.\nTABLE INPUT: Withheld application stage × Conservative adopter.\nTIMING IMPLICATION: Continued monitoring — there is no supported application-stage or comparable-peer urgency signal.\nPOSTURE EFFECT: Comparable routine use matters before a conservative adopter treats general uptake as a timing signal.",
+  "evidence": [
+    {
+      "claim": "One rollout documented repeated agent use and a pull-request throughput difference.",
+      "source_or_reference": "S9, Murphy-Hill et al., https://arxiv.org/abs/2607.01418",
+      "date_or_recency": "2026-07-01",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied. Adopter self-report; no population stage or bank inference."
+    },
+    {
+      "claim": "Coding agent traces appear in public repositories.",
+      "source_or_reference": "S10, GitHub repository traces, https://arxiv.org/abs/2601.18341",
+      "date_or_recency": "2026-01-26; v2 2026-04-08",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied. Independent preprint; traces do not establish repeated organizational use."
+    },
+    {
+      "claim": "One large-bank example is adjacent to the use.",
+      "source_or_reference": "S17, Anthropic, JPMorganChase expands Claude Code; URL not recorded",
+      "date_or_recency": "2026-11-09",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied. Vendor claim; bank is outside the defined peer group."
+    },
+    {
+      "claim": "The remaining factors are plausible mechanisms rather than observed adoption drivers.",
+      "source_or_reference": "Inference from the frozen scope and card limits",
+      "date_or_recency": "2026-12-01",
+      "evidence_type": "inference",
+      "notes": "STATUS: unverified. Speculative by design."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "COMPETING STAGE READ: Early adopters is plausible from adjacent use in S7, S9 and S17; the scopes and evidence classes do not meet the rule.",
+    "STRONGEST SIGNAL AGAINST: No qualifying repeated-use denominator or evidence of multiple comparable organizations.",
+    "DISTINGUISHING EVIDENCE: Dated repeated-use evidence for the same application and peer population.",
+    "MISLEADING PROXY: Public repository traces and parent-category figures cannot measure regional-bank practice."
+  ],
+  "confidence_and_uncertainty": "STAGE CONFIDENCE: Technology Low; application Low; peer group Low. The rungs have narrower evidence than a stage would require.",
+  "value_opportunity_implication": "Throughput within one technology company provides a hypothesis for this task class.",
+  "risk_governance_implication": "The board claim uses an adoption scope that the available peer evidence cannot sustain.",
+  "recommendation_management_implication": "TIMING: Continued monitoring — there is no supported application-stage or comparable-peer urgency signal. Reassess when dated records show routine comparable use.",
+  "change_monitoring_triggers": [
+    "Dated representative repeated-use evidence for the application → reconsider the application stage.",
+    "Dated routine use at comparable regional banks → reconsider timing toward Patience or Urgency if the supported stage warrants it."
+  ],
+  "abstention_or_more_information_needed": [
+    "Dated repeated-use evidence in comparable regional banks.",
+    "HANDOFF → Creation Agent: Which architecture matters to diffusion?",
+    "HANDOFF → Innovation Classification Agent: What changes against baseline?",
+    "HANDOFF → Promethean Agent: Is the barrier materially reduced?",
+    "HANDOFF → Landscape Agent: Which trackers cover the exact unit?",
+    "HANDOFF → Adoption Agent: Does timing affect the action?",
+    "HANDOFF → Organizational Adoption Agent: What internal capacity constrains timing?"
+  ]
+}

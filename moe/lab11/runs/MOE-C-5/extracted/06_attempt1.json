@@ -1,0 +1,60 @@
+{
+  "agent": {
+    "name": "Silver-Milk Team Adoption Agent",
+    "specialty": "Bounded adoption action for an emerging-technology application in one organization: maturity zones by evidence rule, gates (fit, advantage, configuration, defer gate), zone-by-posture table, consequence modifier, one of six recommendation categories with now / before execution / before wider use stages, experiment design, and reversal triggers (readiness is handed to Organizational Adoption)",
+    "version": "1.0-team"
+  },
+  "analytical_question": "Which action follows from the evidence, case gates and fast-follower posture?",
+  "general_et_finding": "EVIDENCE BASE: Supplied cards.\nUNIT: Learned VLA-controlled humanoids.\nPARENT: Embodied automation.\nMATURITY ZONE: Bleeding edge.\nZONE BASIS: Evidence default — no qualifying share and fewer than two named checkable routine users of this unit.\nDIFFUSION EVIDENCE: None for attributable routine use.\nMESSAGING SHIFT: Not observed.\nRELATIVE ADVANTAGE: Unclear — no comparative field baseline for this unit.\nKEY UNCERTAINTY: Reliable action and exception recovery under variation — Testable in a narrowly scoped setting.",
+  "application_finding": "APPLICATION ZONE: Bleeding edge.\nZONE BASIS: Evidence default — GXO is Checkable as a reported humanoid tote case through S5; its routine status is contested and controller unnamed, so it does not count as established repeated use of this unit. The zone matches the general zone.\nFIT: Partial — grasp and transfer are plausible with human oversight; reliable exception handling is unproven.\nBEST ALTERNATIVE: Existing manual handoff with AMR and conveyor support.\nADVANTAGE OVER ALTERNATIVE: Unclear — ergonomic exposure reduction is plausible but unmeasured against the manual baseline.\nUPSTREAM READ: Case-premise. Diffusion withholds the stage absent qualifying share or attributable routine transfer and gives Patience. Promethean gives Indeterminate (Incremental | Breakthrough) and Low weight. Landscape gives Background scan, Not met, None, and EHS, client/data and CFO execution gates. These readings retain their own scopes.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: VP Operations' single-station feasibility decision.\nORG POSTURE: Fast follower — repeatable peer results matter for commitment.\nPOSTURE GATE: Repeatable peer results and measured results before capital or multi-year commitment; EHS sign-off before any work near people.\nSCOPING CONDITIONS: Isolated station with no pedestrian exposure during robot movement; non-client test totes and no production routing or unapproved data retention; immediate stop with manual process available.\nCONSEQUENCE: Costly — isolation limits exposure, while station interruption and integration effort can still impose material internal cost.\nDEPARTURE: None.\nREVERSIBILITY: High — halt isolated activity and keep the manual route available.\nCONFIGURATION: Acceptable — the proposal excludes work near people and any live client flow.\nDEFER GATE: None — the isolated proof excludes the use that triggers the near-people gate and avoids client flow and unapproved retention; actual permissions and authorization remain before execution.\nGATES: Partial fit, unclear advantage and acceptable configuration; no defer gate for the isolated scope.\nTABLE INPUT: Bleeding edge × Fast follower → Proof of concept.\nPRIMARY UNCERTAINTY: Feasibility.\nMODIFIER: not applied — the cell is already Proof of concept.\nRECOMMENDATION: Proof of concept.\nPOSTURE EFFECT: Restrict the test to feasibility and reserve the commitment decision for independently attributable peer and local results.",
+  "evidence": [
+    {
+      "claim": "Comparable tote work is plausible while attribution, production status and economics are unresolved.",
+      "source_or_reference": "S5 The Robot Report, Agility and GXO Logistics plan expanded deployment of Digit humanoid, https://www.therobotreport.com/agility-gxo-logistics-plan-expanded-deployment-digit-humanoid/",
+      "date_or_recency": "published: 2026-10-26; observed: 2026-08 adopter remarks",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied. Independent trade press preserves competing production accounts and reported lack of ROI. Packet access 2026-12-01."
+    },
+    {
+      "claim": "Narrow feasibility can be investigated outside production; the organization is a fast follower and has a possible isolated station and manual fallback.",
+      "source_or_reference": "Frozen case, adoption_posture, capabilities_constraints and risk_consequence_context",
+      "date_or_recency": "published: 2026-12-01; observed: unknown",
+      "evidence_type": "case-premise",
+      "notes": "STATUS: supplied. Frozen hypothetical facts; feasibility proposal is an inference."
+    },
+    {
+      "claim": "Cadence, timing and weight are separate upstream judgments.",
+      "source_or_reference": "Frozen upstream block for MOE-C-5, 06",
+      "date_or_recency": "published: 2026-12-01; observed: unknown",
+      "evidence_type": "case-premise",
+      "notes": "STATUS: supplied. Case-premise, not external evidence."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "ADVOCATE CASE: S5 makes the physical workflow plausible enough to consider a later value test after demonstrated feasibility.",
+    "RISK OFFICER CASE: Defer if safe segregation cannot be established or if any test requires unauthorized client or personal inputs.",
+    "The pack does not establish reliable task performance or measured economics against the manual process."
+  ],
+  "confidence_and_uncertainty": "RECOMMENDATION CONFIDENCE: Moderate — the case supports preparing a feasibility test; evidence about actual controls, repeatability and controller-specific peer results remains incomplete.",
+  "value_opportunity_implication": "An isolated feasibility test can show whether the handoff and recovery work before anyone measures value on client flow.",
+  "risk_governance_implication": "Physical separation and a demonstrated stop and manual fallback are execution conditions for the proposed scope.",
+  "recommendation_management_implication": "RECOMMENDATION: Proof of concept.\nNOW: Prepare an isolated feasibility protocol and seek authorization.\nBEFORE EXECUTION: Confirm authorized scope and isolation, EHS review, named stop authority, proven manual fallback, a funded staffed plan and permissions for any inputs and retention.\nBEFORE WIDER USE: Seek a separate decision with repeatable peer evidence, local safety and service results, comparative economics and applicable client and CFO approvals.\nEXPERIMENT DESIGN: All items proposed pending management approval. HYPOTHESIS: The robot can transfer test totes and recover safely under bounded variation. COMPARATOR: Documented manual handoff and recovery. SCOPE: One segregated station, no client flow, within the case's approximately 12-week envelope. OWNER ROLE: Site general manager proposed, pending VP Operations appointment. MEASURES: Completed transfers, failed handoffs, interventions, recovery time and safe stops. PROPOSED ACCEPTANCE RULE: Meet owner-approved transfer and recovery criteria across agreed tote variations. PROPOSED STOP RULE: Stop on loss of segregation, uncontrolled movement, dropped tote or failed recovery.\nDECISIVE FACTORS: [Application] Evidence-default zone and unresolved feasibility; [Organization] fast-follower posture and a potentially isolated station.\nDRIVING FACTOR: Feasibility is the first uncertainty at the isolated station.",
+  "change_monitoring_triggers": [
+    "TRIGGER [new evidence]: Dated isolated-test record meeting approved transfer and recovery criteria, with execution gates cleared → Bounded experiment.",
+    "TRIGGER [internal capability]: Dated site assessment rules out physical separation for the proposed scope → Defer.",
+    "REVALIDATE: Material controller, permission, tool or input changes require rechecking results.",
+    "REVERSAL CONDITION: Inability to establish segregation changes the recommendation.",
+    "REVIEW DATE: 2027-03-01."
+  ],
+  "abstention_or_more_information_needed": [
+    "HANDOFF → Creation Agent: Which controller changes invalidate past results?",
+    "HANDOFF → Innovation Agent: What comparative result would establish a practical gain?",
+    "HANDOFF → Promethean Agent: How much weight belongs to broad significance?",
+    "HANDOFF → Diffusion Agent: What counts as attributable repeated use?",
+    "HANDOFF → Organizational Adoption Agent: What prevents execution at this stage?",
+    "HANDOFF → Landscape Agent: What external repeatability evidence is traceable?",
+    "EVIDENCE REQUEST: Station feasibility and recovery trace; the site team could supply it before a bounded value test.",
+    "EVIDENCE REQUEST: Comparable routine results and manual cost baseline; peer operators and site operations could supply them before capital commitment."
+  ]
+}

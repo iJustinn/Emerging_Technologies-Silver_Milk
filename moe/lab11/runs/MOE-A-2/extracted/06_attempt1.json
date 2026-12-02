@@ -1,0 +1,69 @@
+{
+  "agent": {
+    "name": "Silver-Milk Team Adoption Agent",
+    "specialty": "Bounded adoption action for an emerging-technology application in one organization: maturity zones by evidence rule, gates (fit, advantage, configuration, defer gate), zone-by-posture table, consequence modifier, one of six recommendation categories with now / before execution / before wider use stages, experiment design, and reversal triggers (readiness is handed to Organizational Adoption)",
+    "version": "1.0-team"
+  },
+  "analytical_question": "What action category is justified for internal concept boards, with what preparation and execution conditions?",
+  "general_et_finding": "EVIDENCE BASE: Supplied cards\nUNIT: Text-to-image diffusion systems.\nPARENT: Generative AI.\nMATURITY ZONE: Bleeding edge\nZONE BASIS: Evidence default — no qualifying independent repeated-use share or two checkable routine users.\nDIFFUSION EVIDENCE: None for the unit; S3 and S4 are broader proxies.\nMESSAGING SHIFT: Not observed.\nRELATIVE ADVANTAGE: Unclear — no comparative measurement in the pack.\nKEY UNCERTAINTY: Net value after selection and correction — Testable.",
+  "application_finding": "APPLICATION ZONE: Bleeding edge\nZONE BASIS: Evidence default — no named checkable recurring workflow; matches the general zone.\nFIT: Partial — useful for draft directions with material selection and review.\nBEST ALTERNATIVE: Current manual/designer workflow.\nADVANTAGE OVER ALTERNATIVE: Marginal — plausible breadth of drafts, with prompting, selection and checking unmeasured.\nUPSTREAM READ: Case-premise. Diffusion withheld application stage for lack of named routine deployment or a representative share and applied timing Urgency under the fallback. Promethean's indeterminate class carries Low weight. Landscape's Background scan governs external cadence; its condition is Not met, movement None, and execution gates require owner approval of scope, environment, terms and inputs.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: The store owner's six-week choice about an internal value comparison.\nORG POSTURE: Innovator/early adopter — willing to plan reversible internal learning under uncertainty.\nPOSTURE GATE: None beyond ordinary conditions.\nSCOPING CONDITIONS: Internal drafts only with separate final assets; authorized environment and inputs only; human catalogue review and manual fallback.\nCONSEQUENCE: Reversible — drafts can be discarded, with disclosure and publication outside the permitted scope.\nDEPARTURE: None.\nREVERSIBILITY: High — within the authorized scope, discard candidates and resume manual boards. A disclosure outside this scope cannot be undone.\nCONFIGURATION: Acceptable — controlled internal scope makes the comparison reversible; controls still require approval and demonstration.\nDEFER GATE: None — selecting an option, clearing terms and authorizing approved inputs are ordinary preconditions for this scoped proposal; no disputed or confidential uploads are needed.\nGATES: Fit Partial, advantage Marginal, configuration Acceptable, no defer gate.\nTABLE INPUT: Bleeding edge × Innovator/early adopter → Bounded experiment.\nPRIMARY UNCERTAINTY: Value — whether reviewed boards justify the total effort.\nMODIFIER: not applied — scoped consequence is Reversible.\nRECOMMENDATION: Bounded experiment\nPOSTURE EFFECT: Early-entry posture puts the evidence-default zone in the proof-of-value cell. A fast follower would start from the feasibility cell under the same conditions.",
+  "evidence": [
+    {
+      "claim": "Historical availability is documented without a repeated-use share.",
+      "source_or_reference": "S2 Stability AI, Stable Diffusion Public Release, https://stability.ai/news-updates/stable-diffusion-public-release",
+      "date_or_recency": "published: 2022-08-22; observed: 2022-08-22",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied. Vendor-reported; preparer access 2026-11-10. No outcome claim drives the recommendation."
+    },
+    {
+      "claim": "Broad retail AI use cannot place internal concept boards.",
+      "source_or_reference": "S3 U.S. Census Bureau, AI Use at U.S. Businesses, https://www.census.gov/library/stories/2026/05/ai-use-businesses.html",
+      "date_or_recency": "published: 2026-05-26; observed: 2025-12-14 to 2026-05-03",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied. Independent scope check; preparer access 2026-11-10."
+    },
+    {
+      "claim": "The case specifies a reversible internal-only comparison, aggressive posture, a functioning manual comparator and unmeasured value.",
+      "source_or_reference": "Frozen intake, adoption_posture, business_need and risk_consequence_context",
+      "date_or_recency": "published: unknown; observed: 2026-12-01 assessment",
+      "evidence_type": "case-premise",
+      "notes": "STATUS: supplied. Load-bearing case premises; the zone-by-posture result is a harness inference."
+    },
+    {
+      "claim": "Other specialists reported a withheld application stage, low weight and background landscape cadence.",
+      "source_or_reference": "Frozen upstream block for 06",
+      "date_or_recency": "published: unknown; observed: 2026-12-01 assessment",
+      "evidence_type": "case-premise",
+      "notes": "STATUS: supplied. Upstream reads preserved in their lanes."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "ADVOCATE CASE: Adopt could become defensible if comparable repeated use and measured local value support routine operation.",
+    "RISK OFFICER CASE: Proof of concept would be closer if the owner needs to establish basic fidelity before any realistic value comparison.",
+    "NEAREST ALTERNATIVE: Proof of concept — candidate generation is plausible within the proposed use and the decision primarily turns on review-adjusted value.",
+    "BIAS CHECK: Novelty — avoid treating more images as value; FOMO — not evidenced, no closing window; sunk cost — not evidenced, no investment stated; excessive conservatism — avoid treating weak market evidence as proof that local learning is impossible.",
+    "DISTINGUISHING EVIDENCE: Dated, review-adjusted workflow comparison and a documented control rehearsal."
+  ],
+  "confidence_and_uncertainty": "RECOMMENDATION CONFIDENCE: Moderate — conditional on a genuinely internal, authorized scope and review-adjusted comparison; local value is unknown.",
+  "value_opportunity_implication": "The potential benefit is a broader set of usable visual directions before a shoot. The comparison must count prompting, selection, correction and fidelity review alongside generation time.",
+  "risk_governance_implication": "Keep outputs internal, record approved inputs and review against the catalogue. Pause on scope leakage or uncontrolled disclosure. Required controls are proposed; no local demonstration exists.",
+  "recommendation_management_implication": "RECOMMENDATION: Bounded experiment — prepare a limited comparison of internal concept boards against the manual/designer workflow.\nNOW: Map current effort, draft paired briefs and a review rubric, and identify needed approvals without tool execution.\nBEFORE EXECUTION: Obtain owner authorization, designate sponsor with stop authority, lead and reviewer, approve budget and protected hours, clear option rights, environment and input permissions, and rehearse fidelity review and fallback.\nBEFORE WIDER USE: Review measured net value and control performance, then seek a separate owner decision.\nEXPERIMENT DESIGN: Proposed pending management approval throughout. HYPOTHESIS: More usable directions for acceptable total effort. COMPARATOR: Manual/designer boards on matched briefs. SCOPE: Time-boxed internal boards with authorized inputs only. OWNER ROLE: Owner-appointed lead. MEASURES: Reviewer-accepted directions, staff time including rework, fidelity defects and scope incidents. PROPOSED ACCEPTANCE RULE: Owner pre-approves the rubric; meaningful gains must survive full review effort and all scope controls. PROPOSED STOP RULE: Stop on unauthorized exposure, out-of-scope use, failed control or breach of the approved effort cap; revert to manual boards.\nDECISIVE FACTORS: [Application] Evidence-default zone and value uncertainty; [Organization] early-entry posture and reversible scope.\nDRIVING FACTOR: Evidence-default application zone combined with the case's leading-edge posture.",
+  "change_monitoring_triggers": [
+    "TRIGGER [maturity]: At the six-week review, qualifying routine-use evidence plus clear local value and staffed controls → Adopt.",
+    "TRIGGER [new evidence]: At the six-week review, a newly identified mandatory input restriction makes realistic trial use unsafe without permission → Defer.",
+    "REVALIDATE: Material changes to model, version, tool, permissions or inputs require rechecking earlier results.",
+    "REVERSAL CONDITION: Evidence that approved inputs cannot support a controlled comparison.",
+    "REVIEW DATE: 2027-01-12."
+  ],
+  "abstention_or_more_information_needed": [
+    "HANDOFF → Creation Agent: Which changes require fresh mechanism validation?",
+    "HANDOFF → Innovation Agent: What change would reach a core business element?",
+    "HANDOFF → Promethean Agent: How much strategic attention is justified?",
+    "HANDOFF → Diffusion Agent: What recurring peer use is observable?",
+    "HANDOFF → Landscape Agent: What dated terms and capability signals change the cadence?",
+    "HANDOFF → Organizational Adoption Agent: Can the retailer staff and govern bounded evaluation?",
+    "EVIDENCE REQUEST: Current manual/designer time and cost records, and a dated review-adjusted value comparison once authorized.",
+    "EVIDENCE REQUEST: Written input-use terms and separate trial authorization before tool use."
+  ]
+}

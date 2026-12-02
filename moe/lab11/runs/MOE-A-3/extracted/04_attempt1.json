@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "name": "Silver-Milk Team Diffusion Agent",
+    "specialty": "Rogers diffusion of an emerging technology and its application: adopter-category stage by evidence rule at three levels (technology, application, peer group), five perceived characteristics, accelerators and inhibitors, and the timing implication for an organization's decision (never the adoption decision)",
+    "version": "1.0-team"
+  },
+  "analytical_question": "What does the frozen evidence establish about diffusion at three levels and the timing of the decision?",
+  "general_et_finding": "EVIDENCE BASE: Supplied cards\nUNIT: text-to-image diffusion systems.\nPARENT: generative AI.\nUSE LEVEL OBSERVED: Available — S2 records public release.\nTECHNOLOGY STAGE: Withheld — insufficient evidence\nSTAGE BASIS: S2 shows availability. No qualifying repeated-use share or dated named routine-use case isolates the unit.\nFIVE FACTORS:\nRELATIVE ADVANTAGE: Neutral · Speculative — likely Favors: quicker draft generation could lower some labor.\nCOMPATIBILITY: Neutral · Speculative — likely Favors: image outputs could fit existing visual workflows.\nCOMPLEXITY: Neutral · Speculative — likely Inhibits: prompting and checking may add effort.\nTRIALABILITY: Neutral · Speculative — likely Favors: isolated use may be feasible. S2 establishes access only.\nOBSERVABILITY: Neutral · Speculative — likely Favors: outputs are visible but adopter outcomes are undocumented.\nACCELERATORS / INHIBITORS:\nCHANGE AGENTS: Stability AI (S2).\nOPINION LEADERS: None identified.\nSTANDARDS: None — S5 is voluntary cross-sector guidance.\nCOMPLEMENTARY ASSETS: Partial — released weights and code exist. Deployment, inputs and quality control still matter.\nBASE CASE: None.\nMESSAGING SHIFT: Not observed.\nNETWORK-EFFECT DEPENDENCY: No — an individual can generate outputs without other users participating.\nSTRONGEST SIGNAL: None for the unit. S4's surveyed creators used mixed creative generative AI.\nMAIN INHIBITOR: Hypothesized — review burden. Test with dated adopter records showing rework or abandonment attributable to review.",
+  "application_finding": "APPLICATION: internal advertising concept images and mood boards.\nADOPTION MEANS: repeated use in internal campaign preparation before separately produced final materials.\nUSE LEVEL OBSERVED: No application-specific rung supported.\nAPPLICATION STAGE: Withheld — insufficient evidence\nSTAGE BASIS: No dated repeated-use share or named routine-use case for internal advertising concept boards.\nSTRONGEST APPLICATION SIGNAL: None for repeated use. Lead or lag relative to the technology is unresolved.\nAPPLICATION FACTORS:\nRELATIVE ADVANTAGE: Neutral · Speculative — likely Favors: additional drafts could reduce assembly time.\nCOMPATIBILITY: Neutral · Speculative — likely Favors: drafts could be inserted before photography.\nCOMPLEXITY: Neutral · Speculative — likely Inhibits: product-detail review may be labor-intensive.\nTRIALABILITY: Neutral · Speculative — likely Favors: internal drafts could be discarded.\nOBSERVABILITY: Neutral · Speculative — likely Inhibits: internal work and outcomes may be hard for peers to inspect.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: the store owner's timing decision for concept boards.\nPEER GROUP: small U.S. online homeware retailers using internal campaign concept boards.\nPEER GROUP STAGE: Withheld — insufficient evidence. S3 measures broad Retail Trade AI use; the frozen intake identifies no matched denominator or peer adoption timeline.\nORG POSTURE: Innovator/early adopter — explicitly leading-edge for reversible internal experiments.\nPEER EVIDENCE ROLE: Parallel — the posture tolerates unresolved peer diffusion during planning.\nORG-SPECIFIC FORCES: Observed (case) — the manual workflow is available; Observed (case) — an evaluation coordinator has not been named; Hypothesized — catalogue review could offset gross generation savings.\nTABLE INPUT: Withheld — insufficient evidence × Innovator/early adopter (Early adopters timing row).\nTIMING IMPLICATION: Urgency — current planning cycle only.\nPOSTURE EFFECT: The stated posture tolerates missing peer proof for timing and keeps the question in the six-week decision cycle.",
+  "evidence": [
+    {
+      "claim": "S2 documents availability.",
+      "source_or_reference": "Stability AI, Stable Diffusion Public Release, https://stability.ai/news-updates/stable-diffusion-public-release",
+      "date_or_recency": "published: 2022-08-22; observed: 2022-08-22",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied — vendor-claim, packet team recorded access 2026-11-10. Older than 12 months; used only as historical availability."
+    },
+    {
+      "claim": "S3 measures a broader technology and sector.",
+      "source_or_reference": "U.S. Census Bureau, AI Use at U.S. Businesses, https://www.census.gov/library/stories/2026/05/ai-use-businesses.html",
+      "date_or_recency": "published: 2026-05-26; observed: 2025-12-14 to 2026-05-03",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied — independent, packet team recorded access 2026-11-10. Broad Retail Trade; denominator count not stated on the card."
+    },
+    {
+      "claim": "S4 describes mixed-category self-reports.",
+      "source_or_reference": "Adobe / The Harris Poll, Inaugural Adobe Creators' Toolkit Report, https://news.adobe.com/news/2025/10/adobe-max-2025-creators-survey",
+      "date_or_recency": "published: 2025-10-28; observed: 2025-09",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied — vendor-sponsored report of over 16,000 creators across eight countries. Team access recorded 2026-11-03. Older than 12 months; retained as context for a scope mismatch."
+    },
+    {
+      "claim": "S5 is voluntary guidance and establishes no adopted formal standard for the unit.",
+      "source_or_reference": "NIST, AI 600-1, https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "date_or_recency": "published: 2024-07-26; observed: unknown",
+      "evidence_type": "primary-historical",
+      "notes": "STATUS: supplied — standards-regulatory, packet team recorded access 2026-11-10. Older than 12 months; used as guidance context."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "COMPETING STAGE READ: Early adopters is a plausible working hypothesis given adjacent use and historical access. Neither is a named application base case.",
+    "DISTINGUISHING EVIDENCE: A dated named routine deployment would establish the floor; a representative repeated-use share would support band placement.",
+    "WEAKEST DIFFUSION CLAIM: S4's 86% is indirect because the measured category combines modalities.",
+    "EVIDENCE GAPS: unit-specific repeated use, application-specific named routine use and a matched peer denominator."
+  ],
+  "confidence_and_uncertainty": "STAGE CONFIDENCE: technology Low — needs unit-specific repeated use; application Low — needs named routine board use or a qualifying share; peer group Low — needs matched peer data.",
+  "value_opportunity_implication": "Repeated-use evidence could show where other users sustain the workflow after initial novelty.",
+  "risk_governance_implication": "Market penetration of a broader technology does not establish low local review burden.",
+  "recommendation_management_implication": "TIMING: Urgency — the current planning cycle is relevant under the stated posture even though the application stage is withheld. Reassess at the end of the six-week horizon or when matched dated evidence arrives.",
+  "change_monitoring_triggers": [
+    "A dated named routine internal concept-board case would lift the application floor to Early adopters.",
+    "A dated representative share of repeated use among matched peers would allow peer-stage placement."
+  ],
+  "abstention_or_more_information_needed": [
+    "HANDOFF → Creation Agent: What is the defining layer?",
+    "HANDOFF → Innovation Agent: What is the measured degree of change?",
+    "HANDOFF → Promethean Agent: What barrier is reduced?",
+    "HANDOFF → Adoption Agent: What action is appropriate?",
+    "HANDOFF → Organizational Adoption Agent: Who could carry the work?",
+    "HANDOFF → Landscape Agent: What direct use cases are traceable?",
+    "Representative repeated-use data for the technology, application and defined peers."
+  ]
+}

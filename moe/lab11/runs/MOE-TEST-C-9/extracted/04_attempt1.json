@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "name": "Silver-Milk Team Diffusion Agent",
+    "specialty": "Rogers diffusion of an emerging technology and its application: adopter-category stage by evidence rule at three levels (technology, application, peer group), five perceived characteristics, accelerators and inhibitors, and the timing implication for an organization's decision (never the adoption decision)",
+    "version": "1.0-team"
+  },
+  "analytical_question": "What repeated use is documented for the technology, application and peers, and what timing follows?",
+  "general_et_finding": "EVIDENCE BASE: Supplied cards\nUNIT: Foundation-model-controlled general-purpose humanoids.\nPARENT: Humanoid robotics.\nUSE LEVEL OBSERVED: Available — limited partner access (S1).\nTECHNOLOGY STAGE: Withheld — insufficient evidence\nSTAGE BASIS: No representative repeated-use share or dated routine deployment naming the controller.\nFIVE FACTORS:\nRELATIVE ADVANTAGE: Neutral · Speculative — comparative cost and performance are unmeasured.\nCOMPATIBILITY: Neutral · Speculative — interoperable adopter workflows are undocumented for the unit.\nCOMPLEXITY: Neutral · Speculative — likely Inhibits: commissioning could require specialized skills.\nTRIALABILITY: Neutral · Speculative — likely Favors: limited access may permit trials, but adopter trial terms lack documentation.\nOBSERVABILITY: Neutral · Speculative — published prototype results do not document adopter outcomes.\nACCELERATORS / INHIBITORS:\nCHANGE AGENTS: Google DeepMind, NVIDIA.\nOPINION LEADERS: None identified.\nSTANDARDS: None — S11 is a draft.\nCOMPLEMENTARY ASSETS: Partial — policy releases exist; deployment and integration support is unsettled.\nBASE CASE: None.\nMESSAGING SHIFT: Not observed.\nNETWORK-EFFECT DEPENDENCY: No — the task can generate local value without another adopter (inference).\nSTRONGEST SIGNAL: No dated customer use naming a controller is available; S1 reports vendor prototype use.\nMAIN INHIBITOR: Hypothesized — integration burden; compare commissioning effort across sites.",
+  "application_finding": "APPLICATION: Tote transfer at automation interfaces.\nADOPTION MEANS: Repeated operational tote handoffs under learned humanoid control.\nUSE LEVEL OBSERVED: Piloted — task-level proxy in S4/S5, with controller unspecified and production disputed.\nAPPLICATION STAGE: Withheld — insufficient evidence\nSTAGE BASIS: S4 reports tote handling and S5 reports conflicting production accounts; neither identifies learned control or supplies a representative repeated-use share.\nSTRONGEST APPLICATION SIGNAL: S4 reports cumulative tote moves at one GXO site (2025-11); S5 limits the production interpretation (2026-10). Neither level can be shown to lead.\nAPPLICATION FACTORS:\nRELATIVE ADVANTAGE: Neutral · Speculative — no comparison with manual transfer.\nCOMPATIBILITY: Neutral · Speculative — likely Favors: S4 claims an AMR interface without identifying the controller.\nCOMPLEXITY: Neutral · Speculative — no documented adopter commissioning burden.\nTRIALABILITY: Neutral · Speculative — S5's pilot count does not isolate the task and controller.\nOBSERVABILITY: Neutral · Speculative — cumulative moves do not establish comparative outcomes.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: VP Operations' timing for one station.\nPEER GROUP: Comparable mid-size U.S. contract fulfillment providers.\nPEER GROUP STAGE: Withheld — insufficient evidence; no qualifying share or recurring same-unit use among comparable providers.\nORG POSTURE: Fast follower — requires repeatable peer proof.\nPEER EVIDENCE ROLE: Prerequisite — repeatable peer results inform entry timing.\nORG-SPECIFIC FORCES: Observed (case): AMRs and conveyors are already integrated; trial budget is unapproved.\nTABLE INPUT: Withheld → Early adopters × Fast follower.\nTIMING IMPLICATION: Patience — evidence has not reached the fast-follower entry point.\nPOSTURE EFFECT: Comparable repeated-use proof matters more than visibility before the capital planning decision.",
+  "evidence": [
+    {
+      "claim": "S1 establishes limited availability and vendor prototype behavior.",
+      "source_or_reference": "Google DeepMind, Gemini Robotics 2 brings whole-body intelligence to robots, https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+      "date_or_recency": "published: 2026-07-30; observed: unknown",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied — vendor-reported; pack preparer accessed 2026-12-01."
+    },
+    {
+      "claim": "S4 reports a cumulative count at one site.",
+      "source_or_reference": "Agility Robotics, Digit Moves Over 100,000 Totes in Commercial Deployment, https://www.agilityrobotics.com/content/digit-moves-over-100k-totes",
+      "date_or_recency": "published: 2025-11-20; observed: unknown",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied — vendor-reported GXO site; fleet, duration and population denominator unknown; pack preparer accessed 2026-12-01."
+    },
+    {
+      "claim": "S5 documents conflicting production accounts.",
+      "source_or_reference": "The Robot Report, Agility and GXO Logistics plan expanded deployment of Digit humanoid, https://www.therobotreport.com/agility-gxo-logistics-plan-expanded-deployment-digit-humanoid/",
+      "date_or_recency": "published: 2026-10-26; observed: 2026-08 for adopter earnings remarks",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied — reported comments cover GXO; adoption denominator unknown; pack preparer accessed 2026-12-01."
+    },
+    {
+      "claim": "S2 and S11 document a policy release family and a draft safety standard, respectively.",
+      "source_or_reference": "NVIDIA, Isaac GR00T developer information page, https://developer.nvidia.com/isaac/gr00t/llm-info.md; ISO, ISO/CD 25785-1, https://committee.iso.org/standard/91469.html",
+      "date_or_recency": "published: 2026-08 (S2); 2026-07-08 draft stage (S11); observed: unknown",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: supplied — neither demonstrates routine use; pack preparer accessed 2026-12-01."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "COMPETING STAGE READ: Early adopters if S4's account is routine use of the scoped unit; S5 and missing controller attribution preclude that inference.",
+    "DISTINGUISHING EVIDENCE: Dated repeated site work naming the controller and separating pilot from production.",
+    "WEAKEST DIFFUSION CLAIM: The unsourced internal memo's production claim is weak because no named deployment supports it for this unit.",
+    "EVIDENCE GAPS: Controller attribution, verified repeated-use status and representative denominators."
+  ],
+  "confidence_and_uncertainty": "STAGE CONFIDENCE: technology Low — controller-specific routine-use record needed; application Low — comparable handoff record needed; peer group Low — comparable peer population evidence needed.",
+  "value_opportunity_implication": "Comparable repeated-use results would make the handoff economics easier to assess.",
+  "risk_governance_implication": "Sales counts and launch claims do not establish peer operating experience.",
+  "recommendation_management_implication": "TIMING: Patience — the Withheld application stage uses the Early adopters row for this fast follower. Reassess on a dated comparable production record; a qualifying early-majority share would change timing to Urgency.",
+  "change_monitoring_triggers": [
+    "Dated same-unit routine tote use would move the application stage to Early adopters absent a qualifying share.",
+    "A qualifying repeated-use share in the Early majority band without a documented stall would move timing to Urgency."
+  ],
+  "abstention_or_more_information_needed": [
+    "Dated production record identifying the learned controller.",
+    "HANDOFF → Creation Agent: What defines the technology unit?",
+    "HANDOFF → Innovation Agent: What is the comparative baseline?",
+    "HANDOFF → Promethean Agent: What barrier is reduced?",
+    "HANDOFF → Landscape Agent: Which external signals matter?",
+    "HANDOFF → Adoption Agent: What action follows from local evidence?",
+    "HANDOFF → Organizational Adoption Agent: Can the organization support the stage asked?"
+  ]
+}

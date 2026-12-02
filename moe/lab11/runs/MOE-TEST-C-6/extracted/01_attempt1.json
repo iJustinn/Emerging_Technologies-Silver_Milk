@@ -1,0 +1,51 @@
+{
+  "agent": {
+    "name": "Silver-Milk Team Creation Agent",
+    "specialty": "technology creation and evolution: originating need, recombined predecessor capabilities, enabling conditions, and position on the arc of technology",
+    "version": "1.0-team"
+  },
+  "analytical_question": "How did learned whole-body humanoid control come into existence, and what does its architectural history imply here?",
+  "general_et_finding": "NEED: Inference: developers of physical automation faced tasks that previously required people or separately programmed machines. The economic pull is reuse of control capabilities across tasks. The pack does not document that pull as a historical cause.\nPREDECESSORS: Candidate technical lineage, canonical origins unconfirmed in the supplied record: articulated powered mechanisms for force and motion, feedback control for balance, machine vision for scene state, motor imitation for learning from demonstrations, and learned multimodal policies for conditioning actions on language and perception. Exact original dates are unavailable here. S2 dates a named implementation, GR00T N1, to 2025-03.\nENABLERS: S3 reports video-scale training in 2026-11 as a technical enabler. Early-access partnerships documented in S1 in 2026-07 supply access to physical embodiments. Their ability to fund continued development is unestablished.\nARC STAGE: Emerging→Developing | defining layer: learned VLA control that links perception and instructions to embodied actions | markers: S1 (2026-07) distinguishes an embodied planner, VLA policy and on-device variant, a sign of architectural specialization. S2 (2026-08) records an evolving weights-release line, a sign of an emerging development practice without evidence of cross-provider convergence.\nTRAJECTORY (inference): In 5 years, providers may stabilize interfaces between learned policies and low-level controls. In 10 years, testing methods may become transferable across some bodies. In 15 years, portable skills could become routine wherever validation transfers with them.",
+  "application_finding": "UNIT OF ANALYSIS: the learned controller is the technology, an embodied robot is the product, tote transfer is the application, and station dispatch and recovery are the workflow.\nInference: feedback control → balance through tote pickup and placement → loaded handoffs need their own stability evidence.\nInference: multimodal policies → adaptation to pose and presentation variation → exceptions and recovery remain unsettled without station-representative traces. Existing AMR and conveyor functions are the dependable baseline within the case.",
+  "organization_specific_finding": "The two existing automated sites provide a defined integration surface. With a 12-month horizon and a Q1 capital deadline, the architectural risk is paying for a station integration that cannot survive a policy or hardware change. Associates and maintenance technicians would inherit that dependency while client service levels still apply.",
+  "evidence": [
+    {
+      "claim": "Early-access whole-body control separates several model roles.",
+      "source_or_reference": "S1 Google DeepMind, Gemini Robotics 2 brings whole-body intelligence to robots, https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+      "date_or_recency": "2026-07-30",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied — Vendor-reported. The packet preparer records access on 2026-12-01."
+    },
+    {
+      "claim": "Dated weights releases show an evolving implementation line.",
+      "source_or_reference": "S2 NVIDIA, Isaac GR00T developer information page, https://developer.nvidia.com/isaac/gr00t/llm-info.md",
+      "date_or_recency": "2026-08",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: supplied — The packet preparer records access on 2026-12-01."
+    },
+    {
+      "claim": "Large-scale video training is reported for the previewed generation.",
+      "source_or_reference": "S3 The Next Web, Nvidia's GR00T 2 teaches robots delicate skills from human video, https://thenextweb.com/news/nvidia-gr00t-2-robots-human-video-corl",
+      "date_or_recency": "2026-11-09",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied — Underlying evidence is vendor-reported."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "A1 ASSUMPTION: The core mechanism of the defining layer works as claimed: learned VLA policies translate perception and instruction into whole-body actions. | VERDICT: HOLDS | WHY: S1 documents bounded executions in vendor tests, with uneven results. | IF DIFFERENT: The mechanism would be classed as a design proposal.",
+    "A2 ASSUMPTION: The defining layer has converged on a de facto architecture across major providers. | VERDICT: UNTESTED | WHY: S1 and S2 do not show common interfaces or interchangeability. | IF DIFFERENT: Established convergence would support Developing or later.",
+    "A3 ASSUMPTION: Demand for this technology sustains a business model that funds its continued development. | VERDICT: UNTESTED | WHY: Model offers and partnerships do not establish recurring funding economics. | IF DIFFERENT: Repeatable receipts covering development would support a stronger economic foundation."
+  ],
+  "confidence_and_uncertainty": "Qualified confidence in the arc placement. Canonical origin dates and cross-provider deployment architectures remain unresolved.",
+  "value_opportunity_implication": "A reusable learned controller could reduce task-specific engineering if behavior transfers with the validation evidence.",
+  "risk_governance_implication": "A change in model, body or interface can invalidate the evidence used to establish safe station behavior.",
+  "recommendation_management_implication": "Treat interfaces and recovery behavior as unsettled and avoid locking them in as capital-plan assumptions. EHS sign-off is a condition before work near people.",
+  "change_monitoring_triggers": [
+    "Published cross-provider policy and control interfaces with demonstrated portability would move the arc toward Developing."
+  ],
+  "abstention_or_more_information_needed": [
+    "Canonical dated original records for the five candidate predecessors are missing from the supplied evidence.",
+    "HANDOFF → Landscape Agent: Which interfaces have documented independent implementations?",
+    "HANDOFF → Adoption Agent: What would model portability change about the decision?"
+  ]
+}

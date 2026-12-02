@@ -1,0 +1,23 @@
+# MOE-A-2
+## AC-R1 upstream lines
+  13 upstream lines checked, 0 mismatches
+## AC-E3 quoted passages after the 07 output
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “PREPARATION: Supported — the store owner can commission planning without tool use. BOUNDED EVALUATION: Blocked — require”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “Store owner (decision owner; approval role inferred) clears tool selection, contractual rights, permitted inputs, approv”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “VERDICT CONFIDENCE: High”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “BOUNDED EVALUATION: Blocked — required sponsorship, governance review and accountable ownership are absent”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “no evaluation lead or ongoing operator has been named”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “PREPARATION: Supported — the store owner can commission planning without tool use. BOUNDED EVALUATION: Blocked — require”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “approved spend, protected hours and any backfill”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “written process and responsible role for approving the environment and limiting inputs”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “evidence of prompt and failure-recognition skills plus a training owner”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “staff objections, feedback channel and participation expectations”
+  FOUND ELSEWHERE (near Adoption, in ['Landscape']): “Current option terms and comparable fidelity-review evidence”
+  FOUND ELSEWHERE (near Landscape, in ['Diffusion']): “Dated named recurring workflows or representative repeated-use denominators separately for the technology, application a”
+  FOUND ELSEWHERE (near Diffusion, in ['Innovation']): “Documented comparable retailer use for the novelty label and a dated full-workflow comparison against manual image autho”
+  FOUND ELSEWHERE (near Innovation, in ['Promethean']): “Measured full-workflow comparison against pre-diffusion visual production, including checking and rework”
+  FOUND ELSEWHERE (near Promethean, in ['Creation']): “Cross-provider defining-layer comparisons and evidence of durable commercial economics”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “By 2027-01-12 a dated scoped governance sign-off is recorded, assuming required sponsorship and lead assignment are also”
+  NOT FOUND (near Landscape): “Benchmark fidelity varies, and the benchmark and voluntary profile establish neither compatible terms nor review effectiveness for this workflow”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “D1, D6 and D8 are required and Not ready”
+  53 quotes checked, 1 not found verbatim in any selected output or the frozen intake

@@ -1,0 +1,58 @@
+{
+  "agent": {
+    "name": "Silver-Milk Team Innovation Classification Agent",
+    "specialty": "Innovation classification (lifecycle, entrepreneurship, degree) and organizational business-model significance",
+    "version": "1.1-team"
+  },
+  "analytical_question": "Which lifecycle and performance labels apply, and what would this use change in the organization's business model?",
+  "general_et_finding": "LIFECYCLE: INVENTION HOLDS — A working mechanism for this technology is documented in a dated paper, patent, specification, or prototype. S1 documents a whole-body prototype in July 2026. | INNOVATION UNTESTED — The technology is in real use, creating value for users other than its inventors, beyond pilots. October 2026 reporting in S5 does not identify the control model or establish value beyond pilot. | COMMERCIALIZATION HOLDS — The technology is offered to a market with committed resources: general availability, published pricing, or paying customers. S2 describes commercially licensed control weights in August 2026, with the actual license terms unresolved. This marker is at the control-layer offer level.\nENTREPRENEURSHIP: Incumbent-led — S1 and S2 document dated incumbent control-model offerings. S12 does not tie venture activity to a named learned control stack.\nDEGREE: Contested (breakthrough candidate) | baseline: fixed or task-programmed automation plus human exception handling | evidence: S1 documents a plausible flexible-control mechanism. S9 tests related manipulation policies and does not establish cross-workflow advantage at practical cost. Incremental is the competing reading.",
+  "application_finding": "STATUS IN CASE: Proposed\nREAL-WORLD VERIFICATION: reported but unverified — S4 reports task activity and S5 disputes the production characterization. The control model is unidentified.\nWHAT IS NEW IN THIS USE: A movable, learned-control manipulator would replace some manual handoffs between existing equipment. This is a candidate innovation.\nNOVELTY: New to the organization only — S4 and S5 document prior industry activity at the same task level, with routine status and control model unresolved.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: The hypothetical 3PL's fulfillment business.\nREVENUE MECHANISM: Contract fulfillment under client service levels.\nCORE OR SUPPORT: CORE, test c — in the specified flow, transfers connect material handling steps needed to deliver contract fulfillment.\nELEMENTS ALTERED: Execution capability and station labor and maintenance inputs.\nUNCHANGED: Clients continue paying for fulfillment under their existing service model.\nCREATES: Model-enabled handling and exception-management work.\nDISPLACES: Some manual handoffs if the application proves workable.\nMATERIALITY: Two shifts rely on associates for transfers. The case does not quantify substitutable labor or revenue dependence on these stations.\nSIGNIFICANCE: Moderate (provisional) — a core workflow changes while the fulfillment revenue mechanism survives. Low would fit if evidence showed the transfer is readily bypassed and changes only support costs.\nHORIZON: near-term (< 2 years)\nSTRATEGIC RISK: both — adopting too early is larger within the stated horizon.",
+  "evidence": [
+    {
+      "claim": "Prototype whole-body model and early-access offer",
+      "source_or_reference": "S1 Google DeepMind, Gemini Robotics 2 brings whole-body intelligence to robots, https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+      "date_or_recency": "2026-07-30",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied. Vendor-reported. Packet preparer records reopening on 2026-12-01."
+    },
+    {
+      "claim": "Commercial-weight licensing claim with a repository discrepancy",
+      "source_or_reference": "S2 NVIDIA, Isaac GR00T developer information page, https://developer.nvidia.com/isaac/gr00t/llm-info.md",
+      "date_or_recency": "2026-08",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied. Packet preparer records reopening on 2026-12-01. No customer use shown."
+    },
+    {
+      "claim": "Prior task activity and contested production status",
+      "source_or_reference": "S4 Agility Robotics, Digit Moves Over 100,000 Totes in Commercial Deployment, https://www.agilityrobotics.com/content/digit-moves-over-100k-totes; S5 The Robot Report, Agility and GXO Logistics plan expanded deployment of Digit humanoid, https://www.therobotreport.com/agility-gxo-logistics-plan-expanded-deployment-digit-humanoid/",
+      "date_or_recency": "2025-11-20 and 2026-10-26",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied. Packet preparer records reopening on 2026-12-01. S4 is a vendor announcement and S5 is independent trade reporting."
+    },
+    {
+      "claim": "Hard manipulation benchmark on bimanual arms",
+      "source_or_reference": "S9 Chen et al., RoboDojo, https://huggingface.co/papers/2607.04434",
+      "date_or_recency": "2026-07-05",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: supplied. Packet preparer records reopening on 2026-12-01. Adjacent benchmark, no tote or humanoid comparison."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "COMPETING CLASSIFICATION: Incremental if flexible control only changes how existing tasks are programmed.",
+    "STRONGEST NO-DISRUPTION CASE: The same fulfillment service can continue using the manual transfer workflow.",
+    "DISTINGUISHING EVIDENCE: A dated comparison reporting changeover cost and exception labor against task-programmed automation, plus station-level cost and SLA exposure."
+  ],
+  "confidence_and_uncertainty": "Prototype evidence is clearer than commercialization terms or beyond-pilot value. Local significance is provisional because station cost and revenue dependence are unmeasured.",
+  "value_opportunity_implication": "The process change could add handling flexibility or relieve manual work within the existing revenue model.",
+  "risk_governance_implication": "Service-level risk arises from changes to a handoff in a core process. The case requires EHS sign-off before near-person use.",
+  "recommendation_management_implication": "Examine whether flexibility changes fulfillment economics once integration, maintenance and exception labor are included. Near-person work is conditional on prior EHS sign-off. Capital and multi-year contracts require CFO approval and measured results.",
+  "change_monitoring_triggers": [
+    "A dated practical-cost comparison showing a previously infeasible task becomes feasible would support Breakthrough.",
+    "Evidence that station changes affect only bypassable support costs would support Low business-model significance."
+  ],
+  "abstention_or_more_information_needed": [
+    "HANDOFF → Promethean Agent: Is a categorical barrier reduced or dissolved independently of the performance comparison?",
+    "Missing: comparative performance and integration cost against the incumbent workflow."
+  ]
+}

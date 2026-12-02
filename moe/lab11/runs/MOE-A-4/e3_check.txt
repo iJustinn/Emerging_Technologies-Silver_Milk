@@ -1,0 +1,4 @@
+MOE-A-4 AC-E3 support passages: 2 verbatim in the named expert, 0 not
+    SUPPORT row 8 NOT VERBATIM in Organizational Adoption: “adoption is assumed strategically appropriate for this readiness assessment”
+MOE-A-4 AC-E3 SUPPORT lines (1.1.1 synthesis record): 9 verbatim in the named expert, 1 not; 10 lines
+   dates/URLs/numbers not found in outputs or intake: none

@@ -1,0 +1,67 @@
+{
+  "agent": {
+    "name": "Silver-Milk Team Organizational Adoption Agent",
+    "specialty": "Organizational readiness for an emerging-technology application at the stage asked (preparation, bounded evaluation, routine operation): eight dimensions rated from case facts with owners, failed vs. absent vs. unknown kept apart, execution gates kept separate from readiness gaps, one verdict by table with a stage ladder, actions traced to gaps, and specific requests for missing evidence (adoption decisions are handed to the Adoption Agent)",
+    "version": "1.0-team"
+  },
+  "analytical_question": "Can the retailer staff, govern and sustain the bounded evaluation, and which provisions must change before it starts?",
+  "general_et_finding": "EVIDENCE BASE: Supplied cards\nUNIT: text-to-image diffusion models\nDEMAND [D1]: Moderate — adapt authorization and escalation to generated imagery.\nDEMAND [D2]: Moderate — adapt prompting and output-review skills.\nDEMAND [D3]: Moderate — adapt how drafts enter selection and review.\nDEMAND [D4]: Moderate — adapt access and data handling to the chosen environment.\nDEMAND [D5]: Moderate — allow for generation and human review effort.\nDEMAND [D6]: Moderate — adapt controls for input rights and synthetic output.\nDEMAND [D7]: Moderate — clarify how staff raise concerns about generated work.\nDEMAND [D8]: Moderate — adapt responsibility for model and process changes.\nTECHNOLOGY LIMIT: Reliable fidelity to a specific real-world reference is not established by generated samples. S2 (2022-08-22) is an availability record, and S5 (2024-07-26) provides a voluntary risk-management reference, not a fidelity test.",
+  "application_finding": "FIT: Partial — generation can supply draft options while a person selects and checks the outputs.\nTASK SIDE: Campaign concept boards are variable, iterative internal artifacts that require visual judgment and fidelity to product references before concepts inform separate production.\nTECHNOLOGY SIDE: Prompting supports variant generation. Usefulness depends on output selection, comparison against references and approved data handling.\nFIT GAP: dependable product-detail fidelity in proposed drafts.\nAPPLICATION ADDS: D3 needs a repeatable reference comparison before a board informs final production.\nUPSTREAM READ: Case-premise. Adoption says Bounded experiment and lists DEFER GATE None and POSTURE GATE None beyond ordinary conditions. Landscape lists tool rights, input-use clearance and separate trial authorization as execution gates.",
+  "organization_specific_finding": "PREMISE: Strategic desirability is assumed for this readiness assessment.\nUNIT OF ANALYSIS: marketing staff, store owner and the review and approval roles the evaluation needs.\nSTAGE ASKED: Bounded evaluation\nD1 Leadership/sponsorship: Not ready — no AI trial sponsor has been designated — Owner: store owner for designation.\nD2 Skills/training: Insufficient evidence — current visual editing skills are stated, AI-specific skills and training ownership are unconfirmed — Owner: none stated.\nD3 Workflow/process: Partially ready — manual boards and a freelance designer provide a fallback, and an image-accuracy checklist is explicitly absent — Owner: none stated.\nD4 Infrastructure/data: Insufficient evidence — no documented provision for approving the evaluation environment and input handling is supplied — Owner: none stated.\nD5 Resources/budget: Insufficient evidence — approved budget and protected staff hours are unknown — Owner: none stated.\nD6 Governance/risk: Not ready — no governance reviews have been done — Owner: none stated.\nD7 Culture/change: Insufficient evidence — staff attitudes and objections are unknown — Owner: none stated.\nD8 Operating ownership: Not ready — no accountable pilot lead or long-term operator exists — Owner: none stated.\nSTRENGTHS: Manual/designer fallback is available. Staff can compare ideas with catalogue references.\nGAPS THAT COULD CAUSE FAILURE: absent trial sponsorship, absent accountable lead, incomplete workflow review and governance controls.\nEXECUTION GATES: exact tool selection and separate trial authorization (store owner, inferred for selection); tool rights and input-use clearance (owner to be assigned).\nOPERATING OWNER: None currently exists\nCOUNTS: Ready 0, Partially ready 1, Not ready 3, Insufficient evidence 4\nREADINESS VERDICT: Not ready — D1, D6 and D8 have stated absences.\nVERDICT BASIS: Observed gaps\nVERDICT SENSITIVITY: If all unknowns are Ready, Not ready. If all are Not ready, Not ready.\nSTAGE LADDER: PREPARATION: Supported — the store owner can commission planning. BOUNDED EVALUATION: Blocked — trial sponsorship, governance review and accountable lead are absent. ROUTINE OPERATION: Blocked — no operating owner or governance review.\nFAILURE LOCUS: Organization",
+  "evidence": [
+    {
+      "claim": "Sponsorship and named ownership are absent, manual fallback exists, and no governance review has been done.",
+      "source_or_reference": "Frozen intake, capabilities_constraints facts 2, 3, 7 and 8",
+      "date_or_recency": "published: unknown; observed: 2026-12-01",
+      "evidence_type": "case-premise",
+      "notes": "STATUS: supplied. The stated absences support the bounded-evaluation verdict."
+    },
+    {
+      "claim": "Budget, tool-specific skills, attitudes and the environment-approval provision are unresolved in the intake.",
+      "source_or_reference": "Frozen intake, capabilities_constraints facts 4, 6, 9 and 10",
+      "date_or_recency": "published: unknown; observed: 2026-12-01",
+      "evidence_type": "case-premise",
+      "notes": "STATUS: supplied. These gaps in information do not establish absence."
+    },
+    {
+      "claim": "NIST supplies a voluntary profile for managing generative AI risk.",
+      "source_or_reference": "S5 NIST AI 600-1, https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "date_or_recency": "published: 2024-07-26; observed: unknown",
+      "evidence_type": "primary-historical",
+      "notes": "STATUS: supplied. Packet access 2026-11-10. No mandate or local approval inferred."
+    },
+    {
+      "claim": "Historical weights, code and samples establish availability without a real-reference fidelity guarantee.",
+      "source_or_reference": "S2 Stability AI, Stable Diffusion Public Release, https://stability.ai/news-updates/stable-diffusion-public-release",
+      "date_or_recency": "published: 2022-08-22; observed: 2022-08-22",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied. Vendor-reported. Packet access 2026-11-10. No current model performance inferred."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "COMPETING READING: Undetermined — more evidence, if the store owner's existing creative authority already extends to trial sponsorship and ready-to-use internal governance provisions, and an accountable lead actually exists.",
+    "STRONGEST CASE AGAINST: Staff have an existing fallback and catalogue skills. Those facts support preparation, while the intake expressly states that trial sponsorship, governance review and an accountable lead are absent.",
+    "DISTINGUISHING EVIDENCE: A dated trial charter showing sponsorship, an accountable lead, and completed governance review at the bounded scope."
+  ],
+  "confidence_and_uncertainty": "VERDICT CONFIDENCE: High — within the hypothetical case the required provisions are explicitly absent. A dated readiness record could change the verdict. No real organization's readiness was assessed.",
+  "value_opportunity_implication": "Preparing the workflow map helps expose staffing and review effort. The value of generation remains unmeasured.",
+  "risk_governance_implication": "The store owner can assign stop authority and retain the separate authorization decision. Existing creative approval provides no demonstrated AI-specific escalation, fidelity check or input-handling control.",
+  "recommendation_management_implication": "READINESS VERDICT: Not ready (Bounded evaluation) — required D1, D6 and D8 are Not ready.\nMOST CONSEQUENTIAL GAP: D1 Leadership/sponsorship — there is no sponsor accountable for scope and stop authority.\nMOST CONSEQUENTIAL MISSING FACTOR: D5 Resources/budget. QUESTION: What budget and protected staff hours can the store owner commit to the bounded scope?\nACTION 1 [D1]: Name a trial sponsor with written stop authority — GAP: no AI trial sponsor — OWNER: store owner (inferred) — DONE WHEN: dated charter assigns authority.\nACTION 2 [D8]: Assign a lead and document hand-back responsibility — GAP: no accountable lead — OWNER: store owner (inferred) — DONE WHEN: the assigned lead accepts responsibility in writing.\nACTION 3 [D6]: Commission bounded governance review and assign review accountability — GAP: no governance review — OWNER: store owner (inferred) — DONE WHEN: review sign-off covers the permitted inputs, escalation and stop process.\nNOW: Map the manual workflow and draft the review checklist, role assignments and resource request without tool use.",
+  "change_monitoring_triggers": [
+    "TRIGGER [D6]: Dated governance sign-off after sponsorship and ownership are documented, with D5 still unknown → Undetermined — more evidence.",
+    "REVIEW DATE: 2027-01-12"
+  ],
+  "abstention_or_more_information_needed": [
+    "MORE INFO → D5 Resources/budget: Approved budget and protected staff hours — WHY IT MATTERS: required for bounded evaluation.",
+    "MORE INFO → D4 Infrastructure/data: Approved environment and documented approval process for permitted inputs — WHY IT MATTERS: establishes the infrastructure provision separately from the tool gate.",
+    "MORE INFO → D2 Skills/training: A dated skills check for prompting and fidelity review and a training owner — WHY IT MATTERS: distinguishes visual editing skill from tool-specific capability.",
+    "MORE INFO → D7 Culture/change: Staff objections and a route for reporting them — WHY IT MATTERS: distinguishes participation from acceptance.",
+    "INTAKE MISSING: approval workflow for environment/input permissions, budget and hours, fidelity review owner and fallback demonstration status, tool-specific skills and training owner, and objections and unsanctioned-use records.",
+    "HANDOFF → Creation Agent: Which mechanisms affect review?",
+    "HANDOFF → Innovation Agent: What is the scope of process change?",
+    "HANDOFF → Promethean Agent: Which broad claim is material?",
+    "HANDOFF → Diffusion Agent: What timing and peer evidence exist?",
+    "HANDOFF → Adoption Agent: What action fits the application value evidence?",
+    "HANDOFF → Landscape Agent: Which documented options and terms need assessment?"
+  ]
+}

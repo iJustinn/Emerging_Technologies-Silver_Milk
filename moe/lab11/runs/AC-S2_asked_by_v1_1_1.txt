@@ -1,0 +1,9 @@
+AC-S2 asked_by pre-check for 1.1.1 runs: each section-7 excerpt must occur in the named expert's abstention_or_more_information_needed (whitespace-normalized, case-insensitive)
+MOE-A-3 2 items | ok Adoption: “manual-board work and review baseline”; ok Org Adoption: “approved budget and protected staff hours”
+MOE-A-4 2 items | ok Org Adoption: “approved budget and protected staff hours”; ok Adoption: “manual baseline effort and correction burden”
+MOE-A-5 3 items | ok Org Adoption: “approved budget and protected staff hours”; ok Adoption: “baseline staff effort and usable-board outputs”; ok Landscape: “independent workflow comparison”
+MOE-B-2 3 items | ok Adoption: “written environment and data-permission approval”; ok Diffusion: “dated repeated-use evidence in comparable regional banks”; ok Organizational Adoption: “written sponsorship and stop authority”
+MOE-C-4 3 items | ok Landscape: “controller-identified peer records”; ok Adoption: “station transfer baseline, including interventions and recov”; ok Org Adoption: “written assignment of the evaluation coordinator and standin”
+MOE-C-5 2 items | ok Diffusion: “dated routine operating records naming the controller”; ok Org Adoption: “who can authorize and stop the evaluation”
+MOE-TEST-C-8 0 items | 
+MOE-TEST-C-9 0 items | 
