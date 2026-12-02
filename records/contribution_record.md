@@ -54,5 +54,5 @@ Who built, compared, tested, integrated, or verified consequential work. Filled 
 | 11 | Karuna Srivastava | Evidence keeper | Confirmed A/B card source classes, the W-L3 robotics card check, the AC-E2 decisive-passage reads and NIST card identity for AC-C1 (as reported by Justin, 2026-12-01); not the 1.1.1 runs | — |
 | 11 | Nini Huang | Test lead; PR reviewer | Owns the system test plan; reviewed and confirmed the verdicts in `moe/lab11/SYSTEM_TEST_REPORT.md` (reported by Justin, 2026-12-01) | Reported by Justin |
 | 11 | Dian Li | Skeptic | No dissent raised on D-84 (reported by Justin) | — |
-| 11 | Yuanxiang Zhang | Facilitator | Role kept (D-67) | — |
+| 11 | Yuanxiang Zhang | Facilitator | Role kept (D-67). Played the decision owner (VP Operations) for the AC-H3 Modify disposition on MOE-C-4 (D-86) | MOE-C-4 chat |
 | 11 | Claude Code (AI) | Tooling | Built cases A/B and the W-L3 check, drafted 1.1.1 under D-82, ran all 25 test runs via the ChatGPT work agent, wrote check scripts and drafted the test report, manifest, workflow and these records | Members as above |

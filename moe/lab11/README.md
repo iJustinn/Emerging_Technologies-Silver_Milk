@@ -2,7 +2,7 @@
 
 **Team decision (D-84):** **Silver-Milk MoE 1.1.1 is the demo candidate.** It did **not** pass the predefined system test. The team accepts these limitations and keeps them visible:
 - the brief is 2 pages, not 1 (AC-U1)
-- no human disposition has been exercised (AC-H3 not run)
+- only one simulated owner disposition has been exercised (AC-H3 PASS on MOE-C-4)
 - Landscape stance changed on the case C AC-F4 intake
 - the agent checks its own support passages (W-9)
 

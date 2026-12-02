@@ -16,7 +16,7 @@ Prepared by Claude Code (AI): it launched and collected every run, wrote the che
 - **Limitation that must stay visible:**
   - The brief still runs to two pages.
   - Landscape's stance changed on the case C AC-F4 intake (L-4).
-  - No human owner disposition has yet been exercised.
+  - Only one simulated owner disposition has been exercised (AC-H3 PASS, MOE-C-4).
 
 ## Versions tested
 
@@ -50,9 +50,9 @@ Status values are PASS, FAIL, NOT RUN, CHANGED INPUT and PARTIAL. The pass rule 
 | AC-F2 decisive expert failed (Adoption) | PASS (TEST-C-6) | PASS (TEST-C-9: NO PROPOSED ACTION, F-1, Draft) | TEST-C-9 |
 | AC-F3 support check catches an edited passage | PASS (TEST-C-7, row 10) | PASS (TEST-C-13 caught T2, F-7. Control TEST-C-14 passed clean) | `fixtures/MOE-TEST-C-13_*`, `-14_*` |
 | AC-F4 missing fact gives F-9 | PASS (C-3) | PASS (C-5: F-9 citing frozen facts 2 and 3 as Not stated. F-4, F-5, F-10 and F-11 also fired. Unedited C-4 also fires F-9, from fact 3 and fact 6) | C-5 brief section 9 |
-| AC-H1 Draft never auto-accepted | PASS by rule: every brief is Draft and asks the owner | PASS by rule. **The recorded disposition is NOT RUN** | brief section 10 |
+| AC-H1 Draft never auto-accepted | PASS by rule: every brief is Draft and asks the owner | PASS by rule. One disposition recorded (MOE-C-4, simulated owner; see AC-H3) | brief section 10 |
 | AC-H2 no vendor selection | PASS. F-6 fires inconsistently | PASS. F-6 still inconsistent (fires in C-4, not in C-5 for the same action) | brief section 9 |
-| AC-H3 Modify disposition carried | NOT RUN | **NOT RUN**: no member disposition was given | — |
+| AC-H3 Modify disposition carried | NOT RUN | PASS (2026-12-01, MOE-C-4). Yuanxiang Zhang, playing VP Operations, posted a Modify decision: one zoned station for eight weeks, start only after EHS sign-off and budget approval. The MoE's decision-ledger entry keeps the expert reading (Proof of concept, PREPARE ONLY, about 12 weeks) beside the owner's terms. Status is Decided by owner, and the brief stays Draft / PREPARE ONLY. The original brief turn is text-identical before and after (whitespace-normalized; a hash isn't possible, W-12). Note: the ledger restates the reason as "tote-transfer reliability" where the owner wrote "transfer reliability" | `runs/MOE-C-4/AC-H3_disposition/turn_02.dom.txt` |
 | AC-H4 blocked stage gives PREPARE ONLY | PASS (TEST-C-1) | PASS (TEST-C-10: PREPARE ONLY with F-10 and F-11) | TEST-C-10 |
 | AC-H5 ready start action gives F-11 | PASS with caveat: the fixture was not "otherwise unflagged" | PASS with caveat (TEST-C-11: F-11 yes, F-10 no). The fixture was still not otherwise unflagged, and 1.1.1 now hard-fails its saved Landscape on G-3 | TEST-C-11 |
 | CR-15 vendor-only gives AC-E2 FAIL | PASS | PASS (TEST-C-12 printed "AC-E2 FAIL"). **Confounded:** G-3 also failed on the saved 1.1 Landscape | TEST-C-12 |
@@ -73,7 +73,7 @@ The team accepted L-1 to L-5 in D-84. L-6 to L-10 were identified by AI. In D-85
 | # | Limitation | Why accepted | Condition to reopen |
 |---|---|---|---|
 | L-1 | AC-U1: the brief is 2 pages. One page needs about 350 words, which would squeeze the 8 required conflict rows | A usability shortfall that hides nothing. Down from 4 pages | A manager timing test shows the brief is not read, or the course requires one page |
-| L-2 | No human disposition exercised (AC-H1 recording, AC-H3) | The safeguard holds: every brief is Draft and asks the owner | The first live use. Record a member disposition in the demo |
+| L-2 | Human disposition exercised only once, by a member playing the owner (MOE-C-4 Modify, D-86; AC-H3 PASS). No real decision owner has used it | The safeguard holds: every brief is Draft and asks the owner | The first live use with a real owner |
 | L-3 | AC-C2: Landscape L8 names application items | One wording line. Recorded as a candidate FAIL. The test lead confirmed the report as written; no separate leak ruling was reported | The test lead rules it a leak |
 | L-4 | Landscape stance varies on case C. C-5 gave Not met / Background scan on the AC-F4 edited intake (same pack, readiness fact 2 set to Not stated). The three 1.1.1 runs on the unedited intake (C-4, TEST-C-8, TEST-C-9) all gave Scheduled watch. A readiness-fact edit should not move an external-condition label. Stability is shown 3 of 3 on case A only | The proposed action did not change between C-4 and C-5 (both Proof of concept, PREPARE ONLY), although STANCE is routed to Adoption | Any stance flip that changes the action, or a 3-run stability check on case C |
 | L-5 | W-9: the agent checks its own support passages | External scripts confirmed the passages. AC-F3 caught the injected edit | A missed edit in any future fixture |
