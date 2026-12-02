@@ -28,4 +28,4 @@ Kept out of the repo:
 
 These are in the submission package.
 
-**AI use:** Claude Code (AI) built cases A and B, ran the W-L3 web check, drafted 1.1.1 under the delegated decision D-82, launched and collected all 25 ChatGPT runs (12 on 1.1, 13 on 1.1.1), wrote the check scripts, and drafted these reports. The ChatGPT work agent produced every expert output and brief. Verdicts are AI pre-checks pending confirmation by the test lead (Nini Huang).
+**AI use:** Claude Code (AI) built cases A and B, ran the W-L3 web check, drafted 1.1.1 under the delegated decision D-82, launched and collected all 25 ChatGPT runs (12 on 1.1, 13 on 1.1.1), wrote the check scripts, and drafted these reports. The ChatGPT work agent produced every expert output and brief. Verdicts started as AI pre-checks. The test lead (Nini Huang) reviewed the report and confirmed them (reported by Justin, 2026-12-01).

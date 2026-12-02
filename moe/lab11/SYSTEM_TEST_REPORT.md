@@ -2,7 +2,7 @@
 
 Team Silver Milk · MASY1-GC 1800 · 2026-12-01 · Operator/integrator Justin Zhong · Test lead Nini Huang · Evidence keeper Karuna Srivastava · Skeptic Dian Li · Facilitator Yuanxiang Zhang (D-67 roles)
 
-Prepared by Claude Code (AI): it launched and collected every run, wrote the check scripts in `tools/`, and drafted this report. Every PASS or FAIL below comes from a script pre-check plus the AI reading the archived transcript. The test lead (Nini Huang) has not yet confirmed them by their own reading. ChatGPT outputs are archived unedited under `runs/<RunID>/transcript/`.
+Prepared by Claude Code (AI): it launched and collected every run, wrote the check scripts in `tools/`, and drafted this report. Every PASS or FAIL below comes from a script pre-check plus the AI reading the archived transcript. The test lead (Nini Huang) reviewed the report and confirmed the verdicts as written (reported by Justin, 2026-12-01). ChatGPT outputs are archived unedited under `runs/<RunID>/transcript/`.
 
 ## Team decision (D-84)
 
@@ -74,7 +74,7 @@ The team accepted L-1 to L-5 in D-84. L-6 to L-10 were identified by AI and have
 |---|---|---|---|
 | L-1 | AC-U1: the brief is 2 pages. One page needs about 350 words, which would squeeze the 8 required conflict rows | A usability shortfall that hides nothing. Down from 4 pages | A manager timing test shows the brief is not read, or the course requires one page |
 | L-2 | No human disposition exercised (AC-H1 recording, AC-H3) | The safeguard holds: every brief is Draft and asks the owner | The first live use. Record a member disposition in the demo |
-| L-3 | AC-C2: Landscape L8 names application items | One wording line. Not yet read by a member | The test lead confirms it as a leak |
+| L-3 | AC-C2: Landscape L8 names application items | One wording line. Recorded as a candidate FAIL. The test lead confirmed the report as written; no separate leak ruling was reported | The test lead rules it a leak |
 | L-4 | Landscape stance varies on case C. C-5 gave Not met / Background scan on the AC-F4 edited intake (same pack, readiness fact 2 set to Not stated). The three 1.1.1 runs on the unedited intake (C-4, TEST-C-8, TEST-C-9) all gave Scheduled watch. A readiness-fact edit should not move an external-condition label. Stability is shown 3 of 3 on case A only | The proposed action did not change between C-4 and C-5 (both Proof of concept, PREPARE ONLY), although STANCE is routed to Adoption | Any stance flip that changes the action, or a 3-run stability check on case C |
 | L-5 | W-9: the agent checks its own support passages | External scripts confirmed the passages. AC-F3 caught the injected edit | A missed edit in any future fixture |
 | L-6 | Run-to-run variance in other experts: Adoption gave Defer (TEST-C-8) vs Proof of concept (TEST-C-5) on the same failure intake. Org Adoption blockers vary on case C. F-6 fires inconsistently | Every brief stays Draft. The owner decides | Variance in the proposed action of a live case |
