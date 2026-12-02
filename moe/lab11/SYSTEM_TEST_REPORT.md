@@ -68,7 +68,7 @@ Status values are PASS, FAIL, NOT RUN, CHANGED INPUT and PARTIAL. The pass rule 
 
 ## Limitations (visible in the final report)
 
-The team accepted L-1 to L-5 in D-84. L-6 to L-10 were identified by AI and have not yet been put to the team.
+The team accepted L-1 to L-5 in D-84. L-6 to L-10 were identified by AI. In D-85 the team accepted L-7, L-9 and L-10 as design limits and kept L-6 to L-8 visible (reported by Justin, 2026-12-01).
 
 | # | Limitation | Why accepted | Condition to reopen |
 |---|---|---|---|

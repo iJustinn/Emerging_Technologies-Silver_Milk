@@ -6,7 +6,7 @@
 - Landscape stance changed on the case C AC-F4 intake
 - the agent checks its own support passages (W-9)
 
-No member dissented (reported by Justin Zhong, 2026-12-01).
+No member dissented (reported by Justin Zhong, 2026-12-01). D-85 accepted L-7, L-9 and L-10 as design limits and kept L-6 to L-8 visible.
 
 | File | Contents |
 |---|---|
