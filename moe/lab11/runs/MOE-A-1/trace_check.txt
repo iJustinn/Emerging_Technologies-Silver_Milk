@@ -1,0 +1,25 @@
+# MOE-A-1
+## AC-R1 upstream lines
+  13 upstream lines checked, 0 mismatches
+## AC-E3 quoted passages after the 07 output
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “READINESS VERDICT: Not ready — D1, D6 and D8”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “BOUNDED EVALUATION: Blocked — no trial sponsorship, accountable governance review or pilot lead”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “EXECUTION GATES: Store owner to authorize trial and decide tool choice; input rights, retention, security and any tool c”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “Bounded evaluation requires a designated stop authority, sanctioned inputs and an accountable human fidelity review with”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “BOUNDED EVALUATION: Blocked — no trial sponsorship, accountable governance review or pilot lead”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “required dimensions D1, D6 and D8 block execution”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “READINESS VERDICT: Not ready — D1, D6 and D8”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “no evaluation coordinator, accountable pilot lead or operating owner has been designated”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “Bounded evaluation requires a designated stop authority, sanctioned inputs and an accountable human fidelity review with”
+  FOUND ELSEWHERE (near Creation, in ['Innovation']): “Comparable industry examples”
+  FOUND ELSEWHERE (near Innovation, in ['Promethean']): “A measured comparison against pre-technology rendering, including review effort”
+  FOUND ELSEWHERE (near Promethean, in ['Diffusion']): “dated repeated-use evidence at their respective scopes”
+  FOUND ELSEWHERE (near Diffusion, in ['Landscape']): “Current option documentation”
+  FOUND ELSEWHERE (near Landscape, in ['Adoption']): “Matched brief results including all staff effort, fidelity errors and review load”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “approved budget, protected hours and backfill”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “the role and process for approving an environment, input classes and permissions”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “a tool-specific competency demonstration and training owner”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “A dated accountable lead appointment by 2027-01-12, if it resolves the last required blocker and all required unknowns a”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “the owner approves current concepts but has not explicitly sponsored an AI trial”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “no evaluation coordinator, accountable pilot lead or operating owner has been designated”
+  63 quotes checked, 0 not found verbatim in any selected output or the frozen intake

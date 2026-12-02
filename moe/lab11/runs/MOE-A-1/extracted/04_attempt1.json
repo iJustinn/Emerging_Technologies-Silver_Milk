@@ -1,0 +1,63 @@
+{
+  "agent": {
+    "name": "Silver-Milk Team Diffusion Agent",
+    "specialty": "Technology and application diffusion, adopter evidence and organizational timing",
+    "version": "1.0-team"
+  },
+  "analytical_question": "What has demonstrably spread at each level, and what does the timing rule say for this posture?",
+  "general_et_finding": "EVIDENCE BASE: Supplied cards.\nUNIT: text-to-image diffusion systems.\nPARENT: generative AI.\nUSE LEVEL OBSERVED: Available — S2 public release, 2022.\nTECHNOLOGY STAGE: Withheld — insufficient evidence.\nSTAGE BASIS: No dated qualifying repeated-use share or named routine use of this unit.\nFIVE FACTORS:\nRELATIVE ADVANTAGE: Neutral · Speculative — likely Favors: draft generation may shorten rendering.\nCOMPATIBILITY: Neutral · Speculative — workflow integration is unmeasured.\nCOMPLEXITY: Neutral · Speculative — likely Inhibits: configuration and review may add work.\nTRIALABILITY: Neutral · Speculative — likely Favors: disposable drafts may limit switching costs.\nOBSERVABILITY: Neutral · Speculative — visible examples do not show accepted outcomes.\nACCELERATORS / INHIBITORS:\nCHANGE AGENTS: Stability AI.\nOPINION LEADERS: None identified.\nSTANDARDS: None — S5 is voluntary cross-sector guidance.\nCOMPLEMENTARY ASSETS: Partial — S2 documents weights, code and demonstrations; input permissions and workflow controls need separate evidence.\nBASE CASE: None.\nMESSAGING SHIFT: Not observed.\nNETWORK-EFFECT DEPENDENCY: No — generating a draft does not require peer participation.\nSTRONGEST SIGNAL: No observed use of this exact unit; S4 is adjacent, vendor-sponsored creator self-report.\nMAIN INHIBITOR: Hypothesized — review burden; test with dated time logs from adopters.",
+  "application_finding": "APPLICATION: internal advertising concept boards.\nADOPTION MEANS: repeated use to prepare internal boards for actual campaigns.\nUSE LEVEL OBSERVED: No dated application-specific use rung established.\nAPPLICATION STAGE: Withheld — insufficient evidence.\nSTAGE BASIS: No dated repeated-use share with a defined denominator or named routine concept-board deployment.\nSTRONGEST APPLICATION SIGNAL: No direct observation in the pack; S4 covers mixed creator tasks. Relative pace against the technology cannot be inferred.\nAPPLICATION FACTORS:\nRELATIVE ADVANTAGE: Neutral · Speculative — likely Favors: draft variety may increase.\nCOMPATIBILITY: Neutral · Speculative — adding generation to pre-production may fit.\nCOMPLEXITY: Neutral · Speculative — likely Inhibits: fidelity review may take time.\nTRIALABILITY: Neutral · Speculative — likely Favors: comparisons may be limited to internal images.\nOBSERVABILITY: Neutral · Speculative — peer outcome records are missing.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: timing of the store owner’s authorization review.\nPEER GROUP: small U.S. online homeware retailers using internal campaign concept boards.\nPEER GROUP STAGE: Withheld — insufficient evidence; no matched denominator or named dated routine example.\nORG POSTURE: Innovator/early adopter — aggressive for reversible internal uses.\nPEER EVIDENCE ROLE: Parallel — the stated posture does not require matching peer proof before discussing timing.\nORG-SPECIFIC FORCES: Observed (case) — manual fallback available; Observed (case) — no named lead; Observed (case) — separate final production limits workflow exposure.\nTABLE INPUT: Withheld (Early adopters row) × Innovator/early adopter.\nTIMING IMPLICATION: Urgency — current planning cycle by the fallback table.\nPOSTURE EFFECT: Peer evidence can be gathered in parallel with planning; this read does not establish a stage.",
+  "evidence": [
+    {
+      "claim": "Public availability only",
+      "source_or_reference": "S2 Stability AI, Stable Diffusion Public Release, https://stability.ai/news-updates/stable-diffusion-public-release",
+      "date_or_recency": "published: 2022-08-22; observed: 2022-08-22",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied — team records 2026-11-10 access. Historical observation over 12 months old, used only to document release."
+    },
+    {
+      "claim": "Adjacent U.S. retail AI context",
+      "source_or_reference": "S3 U.S. Census Bureau, Large Firms With at Least 20 Employees Biggest AI Users, https://www.census.gov/library/stories/2026/05/ai-use-businesses.html",
+      "date_or_recency": "published: 2026-05-26; observed: 2025-12-14 to 2026-05-03",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied — team records 2026-11-10 access. Retail Trade denominator is broader than target peers; respondent n for Retail Trade is unknown in the supplied card."
+    },
+    {
+      "claim": "Adjacent creator usage and quality concerns",
+      "source_or_reference": "S4 Adobe / The Harris Poll, Inaugural Adobe Creators’ Toolkit Report, https://news.adobe.com/news/2025/10/adobe-max-2025-creators-survey",
+      "date_or_recency": "published: 2025-10-28; observed: September 2025",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied — team records 2026-11-03 access. More than 12 months old; retained only as context. Population is surveyed creators in eight countries; denominator over 16,000."
+    },
+    {
+      "claim": "Voluntary guidance is not a settled adoption standard for this unit",
+      "source_or_reference": "S5 NIST AI 600-1, Generative Artificial Intelligence Profile, https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "date_or_recency": "published: 2024-07-26; observed: unknown",
+      "evidence_type": "primary-historical",
+      "notes": "STATUS: supplied — team records 2026-11-10 access. Voluntary cross-sector reference."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "COMPETING STAGE READ: Early adopters is plausible given the adjacent creator signal, but no dated named routine concept-board case establishes the floor.",
+    "STRONGEST COUNTER-SIGNAL: The retailer has no local pilot; that observation cannot establish external adoption.",
+    "DISTINGUISHING EVIDENCE: A dated named routine workflow or a qualifying repeated-use share for this application.",
+    "EVIDENCE GAPS: Exact-unit and matched-peer use measures."
+  ],
+  "confidence_and_uncertainty": "STAGE CONFIDENCE: technology Low; application Low; peer group Low. Matched dated routine-use evidence could change each label separately.",
+  "value_opportunity_implication": "Visible samples could aid conversations, while repeat value needs documented outcomes.",
+  "risk_governance_implication": "Adoption intent and broad AI usage can overstate the spread of this workflow.",
+  "recommendation_management_implication": "TIMING: Urgency — consider timing in the current planning cycle; the Withheld application stage uses the Early adopters row, and Urgency is timing only.",
+  "change_monitoring_triggers": [
+    "A dated, named routine internal concept-board deployment would establish the application Early adopters floor; review within the six-week horizon."
+  ],
+  "abstention_or_more_information_needed": [
+    "HANDOFF → Creation Agent: What does the architecture evidence show?",
+    "HANDOFF → Innovation Agent: What lifecycle slot is documented?",
+    "HANDOFF → Promethean Agent: What barrier is affected?",
+    "HANDOFF → Landscape Agent: Which external signals are current?",
+    "HANDOFF → Adoption Agent: What action follows within the timing window?",
+    "HANDOFF → Organizational Adoption Agent: Who can staff the proposed stage?",
+    "All three stages require dated repeated-use evidence at their respective scopes."
+  ]
+}

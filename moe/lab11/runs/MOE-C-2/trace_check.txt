@@ -1,0 +1,17 @@
+# MOE-C-2
+## AC-R1 upstream lines
+  13 upstream lines checked, 0 mismatches
+## AC-E3 quoted passages after the 07 output
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “Not ready — required D5 and D6 are Not ready”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “BOUNDED EVALUATION: Blocked — evaluation budget and humanoid governance reviews are absent”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “no written and demonstrated stop-and-fallback procedure”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “Station and test authorization — VP Operations as sponsor, site approval owner not stated. EHS sign-off before near-pers”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “READINESS VERDICT: Not ready — required D5 and D6 are Not ready”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “BOUNDED EVALUATION: Blocked”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “BOUNDED EVALUATION: Blocked — evaluation budget and humanoid governance reviews are absent”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “Not ready”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “READINESS VERDICT: Not ready — required D5 and D6 are Not ready”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “A manual fallback exists, but the case reports no written or demonstrated stop-and-fallback procedure”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “MORE INFO → D8 Operating ownership: identify the accountable operating lead and coordinator and document their responsib”
+  NOT FOUND (near -): “No evaluation budget approved”
+  59 quotes checked, 1 not found verbatim in any selected output or the frozen intake

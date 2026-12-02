@@ -1,0 +1,57 @@
+{
+  "agent": {
+    "name": "Silver-Milk Team Organizational Adoption Agent",
+    "specialty": "Organizational readiness for an emerging-technology application at the stage asked (preparation, bounded evaluation, routine operation): eight dimensions rated from case facts with owners, failed vs. absent vs. unknown kept apart, execution gates kept separate from readiness gaps, one verdict by table with a stage ladder, actions traced to gaps, and specific requests for missing evidence (adoption decisions are handed to the Adoption Agent)",
+    "version": "1.0-team"
+  },
+  "analytical_question": "Can this organization support bounded evaluation, and what provisions or evidence determine the stage verdict?",
+  "general_et_finding": "EVIDENCE BASE: Supplied cards.\nUNIT: VLA-controlled humanoids.\nDEMAND [D1]: Moderate — adapt authorization for learned autonomous motion.\nDEMAND [D2]: Moderate — adapt operator and maintenance training to controller behavior.\nDEMAND [D3]: Moderate — adapt handoff and exception workflows.\nDEMAND [D4]: Moderate — adapt physical and digital interfaces to the operating configuration.\nDEMAND [D5]: Moderate — adapt resource planning for integration and support.\nDEMAND [D6]: Moderate — adapt risk assessment for learned policies and dynamic stability.\nDEMAND [D7]: Moderate — adapt workforce communication around changing physical work.\nDEMAND [D8]: Moderate — adapt ongoing ownership for controller versions and hardware.\nTECHNOLOGY LIMIT: Repeatable whole-body operation across changing physical conditions is unestablished; S1 (2026-07-30) reports widely varying results across tested positions.",
+  "application_finding": "FIT: Partial — evidence of a comparable physical handoff exists, while reliable autonomous recovery remains unestablished.\nTASK SIDE: Frequent interdependent handoffs with variable tote position and critical recovery; requires status signals and station skills.\nTECHNOLOGY SIDE: Whole-body grasping and movement are plausible; integration and safe recovery under exceptions require evidence.\nFIT GAP: Repeatable exception recovery that preserves safe handoff and service continuity.\nAPPLICATION ADDS: D3 needs a recovery and restart procedure synchronized with AMR and conveyor states.\nUPSTREAM READ: Case-premise — Proof of concept; DEFER GATE None for isolated scope; POSTURE GATE repeatable peer and measured results before capital or multi-year commitment and EHS sign-off before work near people. Landscape names the same near-people sign-off plus client/data permissions and CFO approval where applicable.",
+  "organization_specific_finding": "PREMISE: Adoption is assumed strategically appropriate for this finding.\nUNIT OF ANALYSIS: One site transfer station, with site operations, EHS, IT and capital governance.\nSTAGE ASKED: Bounded evaluation.\nD1 Leadership/sponsorship: Insufficient evidence — fact 2 is Not stated; the VP Operations decision-owner title does not establish sponsorship or stop authority — Owner: VP Operations (inferred to identify authority).\nD2 Skills/training: Partially ready — AMR and conveyor technicians are in place; humanoid experience is absent — Owner: site general manager (inferred).\nD3 Workflow/process: Partially ready — manual fallback is available; stop-and-fallback procedure is unwritten and undemonstrated — Owner: site general manager (inferred).\nD4 Infrastructure/data: Partially ready — a station can be zoned and IT can provide access; data and retention permission has not been decided — Owner: IT for access (stated); permission owner not stated.\nD5 Resources/budget: Not ready — no evaluation budget approved — Owner: CFO for capital (stated); evaluation funding authority not stated.\nD6 Governance/risk: Not ready — EHS has not reviewed this application; no site safety review supports bounded operations — Owner: EHS manager (inferred).\nD7 Culture/change: Partially ready — a site meeting surfaced associate objections; no objection resolution is described — Owner: site general manager (inferred).\nD8 Operating ownership: Insufficient evidence — fact 3 is Not stated — Owner: to be assigned by the sponsor role.\nCOUNTS: Ready 0; Partially ready 4; Not ready 2; Insufficient evidence 2.\nREADINESS VERDICT: Not ready.\nVERDICT BASIS: Both.\nVERDICT SENSITIVITY: Not ready if both unknown dimensions are Ready; Not ready if both are Not ready.\nSTAGE LADDER:\nPREPARATION: Supported — planning can be commissioned by the decision owner on the case record.\nBOUNDED EVALUATION: Blocked — no evaluation budget and no application-specific EHS review.\nROUTINE OPERATION: Blocked — the case has no application-specific EHS review or applicable client contract provision.\nFAILURE LOCUS: Organization.\nEXECUTION GATES: EHS sign-off before work near people (EHS); applicable data and client permissions (owner not stated); capital or multi-year agreement (CFO).\nMOST CONSEQUENTIAL GAP: No application-specific EHS review of isolation and stop/fallback controls.\nMOST CONSEQUENTIAL MISSING FACTOR: Who can authorize and stop the evaluation?\nSTRENGTHS: Manual transfer remains available; existing AMR/conveyor and network support provide a starting provision.\nINTAKE MISSING: Sponsor and stop authority; coordinator and operating owner; environment approval and data/retention decision; protected hours and backfill; training ownership; objection handling and feedback mechanism.",
+  "evidence": [
+    {
+      "claim": "The organization has no approved evaluation budget and no EHS review; sponsorship and operating ownership are unstated.",
+      "source_or_reference": "Frozen capabilities_constraints facts 2, 3, 6 and 8",
+      "date_or_recency": "published: 2026-12-01; observed: unknown",
+      "evidence_type": "case-premise",
+      "notes": "STATUS: supplied. Hypothetical facts. Explicit absences and unknowns are distinct."
+    },
+    {
+      "claim": "Whole-body test success varies by position in the supplied vendor record.",
+      "source_or_reference": "S1 DeepMind, Gemini Robotics 2 brings whole-body intelligence to robots, https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+      "date_or_recency": "published: 2026-07-30; observed: unknown",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied. Vendor test supports technology-limit context only. Packet access 2026-12-01."
+    },
+    {
+      "claim": "Adoption's isolated scope and Landscape's gates were supplied in the upstream block.",
+      "source_or_reference": "MOE-C-5, 07 upstream block",
+      "date_or_recency": "published: 2026-12-01; observed: unknown",
+      "evidence_type": "case-premise",
+      "notes": "STATUS: supplied. No upstream judgment sets an organizational rating."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "COMPETING READING: Ready after named conditions for bounded evaluation if budget and EHS review exist outside the current packet and ownership is documented.",
+    "STRONGEST CASE AGAINST: The existing station and manual process can support planning and could shorten the time to establish provisions.",
+    "DISTINGUISHING EVIDENCE: A dated authorization record with funding, EHS review, scope and accountable roles."
+  ],
+  "confidence_and_uncertainty": "VERDICT CONFIDENCE: High — the case expressly lacks an approved budget and completed EHS review. This is confidence in the hypothetical case verdict.",
+  "value_opportunity_implication": "The current manual route and automation staff give site operations a concrete baseline for defining evaluation controls.",
+  "risk_governance_implication": "A fallback that exists in principle does not establish safe recovery without a demonstrated stop-and-fallback procedure.",
+  "recommendation_management_implication": "READINESS VERDICT: Not ready.\nD5 — Establish evaluation funding and protected hours; VP Operations (inferred) identifies the funding authority and obtains a dated allocation.\nD6 — EHS manager (inferred) records an application-specific review of segregation and recovery controls.\nD3 — Site general manager (inferred) documents the fallback and produces a witnessed stop-and-fallback record.\nD1 and D8 — VP Operations (inferred) identifies the sponsor, stop authority, coordinator and operating owner in a written assignment.",
+  "change_monitoring_triggers": [
+    "A signed evaluation authorization record evidencing closure of required gaps, with remaining conditions named, would move the verdict to Ready after named conditions.",
+    "REVIEW DATE: 2027-03-01."
+  ],
+  "abstention_or_more_information_needed": [
+    "MORE INFO → Who can authorize and stop the evaluation? D1 sponsorship and stop authority.",
+    "MORE INFO → Who coordinates the evaluation and owns subsequent operations? D8.",
+    "HANDOFF → Creation Agent: Which controller changes can invalidate controls?",
+    "HANDOFF → Innovation Agent: What is the comparable workflow baseline?",
+    "HANDOFF → Promethean Agent: What broad significance should the owner consider?",
+    "HANDOFF → Diffusion Agent: Which peer records show repeated use?",
+    "HANDOFF → Adoption Agent: Which action scope is being compared with the ladder?",
+    "HANDOFF → Landscape Agent: Which external permissions or standards changes warrant review?"
+  ]
+}

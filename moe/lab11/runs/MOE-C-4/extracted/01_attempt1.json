@@ -1,0 +1,76 @@
+{
+  "agent": {
+    "name": "Silver-Milk Team Creation Agent",
+    "specialty": "technology creation and evolution: originating need, recombined predecessor capabilities, enabling conditions, and position on the arc of technology",
+    "version": "1.0-team"
+  },
+  "analytical_question": "How did learned, general-purpose humanoid control emerge, and what does its architecture imply for this use?",
+  "general_et_finding": "NEED: Inference — robot developers and operators sought to handle variable physical work previously done by people, teleoperators or task-programmed machines. Reducing per-task engineering and staffing burden is a plausible economic pull. The pack does not document the originating motive.\nPREDECESSORS: Provisional, in approximate historical order: feedback and balance control (mid-20th century), for stable actuation; programmable robot manipulation (early 1960s), for repeatable physical motion; machine vision (1960s), for sensing objects; imitation learning (late 1980s), for learning actions from demonstrations; attention-based sequence modeling (2017), for combining learned context; vision-language-action policies (2023), for mapping observations and instructions into robot actions. These date anchors lack original records in the pack. The necessity test applies to the capability each supplies in the current form, irrespective of implementation.\nENABLERS: S3 (2026-11) describes video-scale training data; S2 (2026-08) describes improving access to weights. S8 (2026-09) documents sales in the broader humanoid category, a market signal whose link to sustainable funding for the defining layer is unmeasured.\nARC STAGE: Emerging | defining layer: learned embodied control that maps perception and instructions to whole-body actions | markers: S1 (2026-07) describes early-access VLA, reasoning and on-device layers; S2 (2026-08) describes a versioned weights-and-tooling path. Both document working development paths, with no demonstrated de facto architecture.\nTRAJECTORY (inference): In five years, bounded task policies may become easier to validate. In ten, control and integration interfaces may standardize. In fifteen, transferable practice depends on reproducible safety and recovery evidence.",
+  "application_finding": "UNIT OF ANALYSIS: The learned control layer, a commercial robot, the tote-transfer task and the station workflow are distinct. Inference: machine vision → locating totes at handoff points → repeatable presentation may narrow perception variability. Inference: learned whole-body control → maintaining balance while handling a tote → recovery remains uncertain under obstacles or unexpected loads. S4 addresses similar station motions and leaves the controller unidentified.",
+  "organization_specific_finding": "Existing AMRs and conveyors provide a bounded integration surface. The two-shift manual workflow and SLA exposure mean that delays at this interface can matter even if the robot can lift a tote. The Q1 capital timetable raises the cost of promising a controller architecture before the organization has evidence at its own station.",
+  "evidence": [
+    {
+      "claim": "S1 describes early-access learned control and separate reasoning and on-device layers.",
+      "source_or_reference": "Google DeepMind, Gemini Robotics 2 brings whole-body intelligence to robots, https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+      "date_or_recency": "2026-07-30",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: supplied — vendor-claim; pack records access on 2026-12-01. Tests are vendor-run."
+    },
+    {
+      "claim": "S2 describes a versioned weights and tooling path.",
+      "source_or_reference": "NVIDIA, Isaac GR00T developer information page, https://developer.nvidia.com/isaac/gr00t/llm-info.md",
+      "date_or_recency": "2026-08",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: supplied — vendor-claim; pack records access on 2026-12-01. No deployment is named."
+    },
+    {
+      "claim": "S3 describes training using first-person video.",
+      "source_or_reference": "The Next Web, Nvidia's GR00T 2 teaches robots delicate skills from human video, https://thenextweb.com/news/nvidia-gr00t-2-robots-human-video-corl",
+      "date_or_recency": "2026-11-09",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied — vendor-claim; pack records access on 2026-12-01."
+    },
+    {
+      "claim": "S8 documents broader humanoid-category sales.",
+      "source_or_reference": "International Federation of Robotics, Global Sales of Professional Service Robots Surge 24%, https://ifr.org/ifr-press-releases/news/global-sales-of-professional-service-robots-surge-24-percent",
+      "date_or_recency": "2026-09-30",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied — industry-analyst; pack records access on 2026-12-01. Sales aggregate unlike applications."
+    },
+    {
+      "claim": "S4 reports similar tote transfers without identifying the controller.",
+      "source_or_reference": "Agility Robotics, Digit Moves Over 100,000 Totes in Commercial Deployment, https://www.agilityrobotics.com/content/digit-moves-over-100k-totes",
+      "date_or_recency": "2025-11-20",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied — vendor-claim; pack records access on 2026-12-01. No throughput denominator."
+    },
+    {
+      "claim": "The predecessor chronology is provisional; the necessity chains and trajectory are analytical inferences.",
+      "source_or_reference": "Creation analysis; original predecessor records absent from frozen pack",
+      "date_or_recency": "2026-12-01",
+      "evidence_type": "inference",
+      "notes": "STATUS: unverified — the historical date anchors were not independently established in this run."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "A1 ASSUMPTION: The core mechanism of the defining layer works as claimed: learned mappings coordinate whole-body sensing and action across tasks. | VERDICT: HOLDS | WHY: S1 documents prototype operation on several tasks, with uneven success. | IF DIFFERENT: The finding would be limited to a proposed mechanism.",
+    "A2 ASSUMPTION: The defining layer has converged on a de facto architecture across major providers. | VERDICT: UNTESTED | WHY: S1 and S2 document different paths without a cross-provider convergence record. | IF DIFFERENT: Established convergence would support Developing or later.",
+    "A3 ASSUMPTION: Demand for this technology sustains a business model that funds its continued development. | VERDICT: UNTESTED | WHY: Category sales do not establish sustainable economics for learned whole-body control. | IF DIFFERENT: Repeatable financing from demand would strengthen the trajectory."
+  ],
+  "confidence_and_uncertainty": "Moderate confidence in Emerging. The historical sequence is provisional and cross-provider architecture evidence is limited.",
+  "value_opportunity_implication": "A reusable learned controller could reduce per-task engineering if the station interfaces remain predictable.",
+  "risk_governance_implication": "A change of controller or robot body could invalidate earlier recovery evidence. EHS sign-off conditions operation near people.",
+  "recommendation_management_implication": "Treat interoperability and recovery as assumptions to verify. Preserve the manual interface and avoid dependence on an unproven controller architecture. Near-person work requires EHS sign-off, and capital or multi-year commitments require CFO approval and measured results.",
+  "change_monitoring_triggers": [
+    "Documented cross-provider convergence on a transferable control interface would reopen the arc-stage label."
+  ],
+  "abstention_or_more_information_needed": [
+    "Original dated records for the six predecessor capabilities.",
+    "HANDOFF → Innovation Agent: Does measured performance separate this from incremental change?",
+    "HANDOFF → Promethean Agent: Is a categorical barrier removed?",
+    "HANDOFF → Diffusion Agent: Where is repeated use documented?",
+    "HANDOFF → Landscape Agent: Which interfaces and dependencies are available?",
+    "HANDOFF → Adoption Agent: What action fits the evidence?",
+    "HANDOFF → Organizational Adoption Agent: Can the station sustain the proposed controls?"
+  ]
+}

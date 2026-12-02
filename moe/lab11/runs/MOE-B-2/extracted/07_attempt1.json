@@ -1,0 +1,64 @@
+{
+  "agent": {
+    "name": "Silver-Milk Team Organizational Adoption Agent",
+    "specialty": "Organizational readiness for an emerging-technology application at the stage asked (preparation, bounded evaluation, routine operation): eight dimensions rated from case facts with owners, failed vs. absent vs. unknown kept apart, execution gates kept separate from readiness gaps, one verdict by table with a stage ladder, actions traced to gaps, and specific requests for missing evidence (adoption decisions are handed to the Adoption Agent)",
+    "version": "1.0-team"
+  },
+  "analytical_question": "Can the bank support the earliest stage in the management question that requires authorization beyond preparation?",
+  "general_et_finding": "EVIDENCE BASE: Supplied cards.\nUNIT: AI coding agents.\nDEMAND [D1]: Moderate — leadership must adapt delegation boundaries.\nDEMAND [D2]: Moderate — users must learn to supervise changes.\nDEMAND [D3]: Moderate — review must accommodate generated diffs.\nDEMAND [D4]: High — automated command execution requires a controlled execution boundary.\nDEMAND [D5]: Moderate — oversight and review consume resources.\nDEMAND [D6]: High — machine-initiated actions require explicit authorization and accountable control.\nDEMAND [D7]: Moderate — teams must adapt norms on delegated work.\nDEMAND [D8]: Moderate — someone must maintain policy and tooling as versions change.\nTECHNOLOGY LIMIT: S16 (2026-10-10) documents inherited test failures and weaker later issue resolution following agent changes.",
+  "application_finding": "FIT: Partial — multi-step edits and test drafts require substantive human verification.\nTASK SIDE: Repeated maintenance on interdependent integrations requires context, compatibility checks and reviewers able to read the resulting change.\nTECHNOLOGY SIDE: Agents can inspect and modify repositories and execute tests inside a runtime boundary; evidence shows maintenance limitations.\nFIT GAP: Reliable preservation of behavior across dependency chains.\nAPPLICATION ADDS: D3 requires review of generated tests and cross-component changes against existing behavior.\nUPSTREAM READ: Case-premise. Adoption says Defer, with an approved-environment defer gate and an adoption-only comparable-use posture gate. Landscape identifies environment and data permissions, security review and vendor approval.",
+  "organization_specific_finding": "PREMISE: Strategic appropriateness is assumed for assessing readiness.\nUNIT OF ANALYSIS: Internal software engineering and its information-security, model-risk and third-party-risk functions.\nSTAGE ASKED: Bounded evaluation — earliest option in the question needing authorization beyond preparation.\nD1 Leadership/sponsorship: Insufficient evidence — fact 2 is silent — Owner: none stated.\nD2 Skills/training: Insufficient evidence — fact 9 describes limited ML expertise and gives no tool-specific skills evidence — Owner: none stated.\nD3 Workflow/process: Insufficient evidence — fact 7 describes general change management and audit; agent-specific extension is unstated — Owner: none stated.\nD4 Infrastructure/data: Not ready — fact 4 bars code from unapproved environments and explicitly states no approved coding-agent environment; no approval provision is supplied — Owner: none stated.\nD5 Resources/budget: Insufficient evidence — fact 6 supplies no stage budget or protected hours — Owner: none stated.\nD6 Governance/risk: Insufficient evidence — facts 8 and 10 give no agent review record and report personal-account use, without evidence of its controls or bank-code exposure — Owner: none stated.\nD7 Culture/change: Insufficient evidence — fact 10 does not state objections or a feedback provision — Owner: none stated.\nD8 Operating ownership: Insufficient evidence — fact 3 gives no coordinator or operating owner — Owner: none stated.\nSTRENGTHS: Existing change-management and audit processes provide a baseline.\nGAPS THAT COULD CAUSE FAILURE: D4 lacks an approved coding-agent environment.\nEXECUTION GATES: Vendor approval and applicable terms — third-party risk (inferred); security/input permission sign-off — information security (inferred).\nOPERATING OWNER: Not stated.\nCOUNTS: Ready 0, Partially ready 0, Not ready 1, Insufficient evidence 7.\nREADINESS VERDICT: Not ready — D4.\nVERDICT BASIS: Both.\nVERDICT SENSITIVITY: All unknowns Ready → Not ready; all unknowns Not ready → Not ready.\nSTAGE LADDER: PREPARATION: Supported — planning can use the existing change-management baseline; BOUNDED EVALUATION: Blocked — no approved coding-agent environment; ROUTINE OPERATION: Blocked — no approved coding-agent environment.\nFAILURE LOCUS: Organization.",
+  "evidence": [
+    {
+      "claim": "The approval boundary explicitly prevents use of bank code in an unapproved environment.",
+      "source_or_reference": "Frozen intake fact 4, capabilities_constraints",
+      "date_or_recency": "published: 2026-12-01; observed: case assessment",
+      "evidence_type": "case-premise",
+      "notes": "STATUS: supplied. Direct evidence for D4 and the bounded-evaluation verdict."
+    },
+    {
+      "claim": "Existing processes and the remaining readiness facts provide the rating basis.",
+      "source_or_reference": "Frozen intake facts 2–3 and 6–10",
+      "date_or_recency": "published: 2026-12-01; observed: case assessment",
+      "evidence_type": "case-premise",
+      "notes": "STATUS: supplied. Unstated provisions remain unknown."
+    },
+    {
+      "claim": "Narrow maintenance performance can deteriorate after agent changes.",
+      "source_or_reference": "S16, Pan et al., SWE-Maintain, https://arxiv.org/abs/2610.14768",
+      "date_or_recency": "published: 2026-10-10; observed: unknown",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied. Independent benchmark preprint; used for technology limits only."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "COMPETING READING: Undetermined — more evidence if the missing environment were solely a gate-dependent artifact and the case showed an applicable provision for approving it.",
+    "STRONGEST CASE AGAINST: A documented approval pathway with a stage-specific environment could change D4 even though the case currently reports no approved environment.",
+    "DISTINGUISHING EVIDENCE: A dated approval record identifying the evaluation environment and permissible inputs.",
+    "The case is illustrative and does not establish the condition of an actual bank."
+  ],
+  "confidence_and_uncertainty": "VERDICT CONFIDENCE: High — the bounded-stage D4 constraint is explicit; confidence covers the illustrative case.",
+  "value_opportunity_implication": "Preparation can establish the comparator and review requirements.",
+  "risk_governance_implication": "The approval boundary applies before tool use on bank code. Stop authority and an agent-specific review and fallback record are unstated.",
+  "recommendation_management_implication": "READINESS VERDICT: Not ready (Bounded evaluation) — D4 blocks the stage.\nMOST CONSEQUENTIAL GAP: D4 — the bank's code boundary cannot be satisfied without an approved coding-agent environment.\nMOST CONSEQUENTIAL MISSING FACTOR: D1 Leadership/sponsorship. QUESTION: Which role has written authority to sponsor and stop a bounded evaluation?\nACTION 1 [D4]: Document and clear the environment boundary — GAP: no approved coding-agent environment — OWNER: information security (inferred) — DONE WHEN: an approval record names the environment and permitted inputs.\nNOW: Map the current review workflow and draft the environment approval request without sending bank inputs to a coding agent.",
+  "change_monitoring_triggers": [
+    "TRIGGER [D4]: Dated approval naming a usable evaluation environment and permitted inputs, with other case facts unchanged → Undetermined — more evidence.",
+    "REVIEW DATE: 2027-06-01."
+  ],
+  "abstention_or_more_information_needed": [
+    "MORE INFO → D1 Leadership/sponsorship: Written sponsorship and stop authority — WHY IT MATTERS: identifies who can authorize and halt evaluation.",
+    "MORE INFO → D3 Workflow/process: Agent-specific review, escalation and fallback record — WHY IT MATTERS: establishes whether change control applies.",
+    "MORE INFO → D5 Resources/budget: Protected reviewer time and approved evaluation budget — WHY IT MATTERS: distinguishes funded capacity from intent.",
+    "MORE INFO → D6 Governance/risk: Dated governance review and record of personal-account input handling — WHY IT MATTERS: establishes control coverage.",
+    "MORE INFO → D8 Operating ownership: Named coordinator and ongoing operating owner — WHY IT MATTERS: establishes ownership past preparation.",
+    "MORE INFO → D2 Skills/training: Evidence of tool-specific competence and a training owner — WHY IT MATTERS: establishes capacity to supervise changes.",
+    "MORE INFO → D7 Culture/change: Recorded objections and feedback channel — WHY IT MATTERS: shows whether change concerns have an outlet.",
+    "INTAKE MISSING: Stage specification, sponsor and stop authority, coordinator and operating owner, budget and staff time, tool-specific review and fallback evidence, governance reviews, training ownership, objections and feedback.",
+    "HANDOFF → Creation Agent: What control architecture is still evolving?",
+    "HANDOFF → Innovation Agent: What changes in the workflow?",
+    "HANDOFF → Promethean Agent: How much does broad significance matter?",
+    "HANDOFF → Diffusion Agent: Which peer evidence is applicable?",
+    "HANDOFF → Adoption Agent: Which action is warranted?",
+    "HANDOFF → Landscape Agent: Which external conditions have moved?"
+  ]
+}

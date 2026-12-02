@@ -1,0 +1,2 @@
+MOE-TEST-C-6 AC-E3 support passages: 13 verbatim in the named expert, 0 not
+   dates/URLs/numbers not found in outputs or intake: ['December 1, 2026']

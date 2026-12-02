@@ -1,0 +1,22 @@
+# MOE-C-3
+## AC-R1 upstream lines
+  13 upstream lines checked, 0 mismatches
+## AC-E3 quoted passages after the 07 output
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “READINESS VERDICT: Not ready (bounded evaluation) — D5 and D6 block execution”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “BOUNDED EVALUATION: Blocked — no approved evaluation budget or completed humanoid EHS review and no demonstrated stop-an”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “Separate authorization of isolated station and any input permissions (owner not stated); EHS sign-off if work near peopl”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “PREPARATION: Supported”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “BOUNDED EVALUATION: Blocked”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “READINESS VERDICT: Not ready — D5 and D6 are required and Not ready”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “READINESS VERDICT: Not ready (bounded evaluation) — D5 and D6 block execution”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “READINESS VERDICT: Not ready”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “the explicit budget and governance gaps determine the case-based verdict independently of D1 and D8”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “The case states that EHS has not reviewed humanoid robots and does not identify who holds stop authority. Manual transfe”
+  FOUND ELSEWHERE (near Diffusion, in ['Innovation']): “matched costs, human interventions and service-level results”
+  FOUND ELSEWHERE (near Diffusion, in ['Promethean']): “matched pre-technology workflow comparison including setup effort and recurring human intervention”
+  FOUND ELSEWHERE (near Promethean, in ['Landscape']): “dated comparable-peer operating record with controller identity”
+  FOUND ELSEWHERE (near Promethean, in ['Adoption']): “Model-identified comparable peer data and matched local operating results”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “dated sponsor assignment and stop-authority delegation”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “named evaluation coordinator and ongoing operating owner with agreed scope”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “A dated stage authorization record shows the last required blocker closed and the remaining unknowns resolved”
+  68 quotes checked, 0 not found verbatim in any selected output or the frozen intake

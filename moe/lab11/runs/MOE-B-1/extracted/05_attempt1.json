@@ -1,0 +1,116 @@
+{
+  "agent": {
+    "name": "Silver-Milk Team Landscape Agent",
+    "specialty": "Dated technology-landscape intelligence: eight fixed landscape dimensions (capability, use cases, trackers, ecosystem, standards, price/performance, coverage, alternatives) each with a basis, broad signals separated from the few that matter to this organization, execution gates kept apart from landscape signals, a gating-condition x movement table that sets the monitoring stance, owned triggers mapped to actions, and a dated stale/hype flag (never the adoption decision, never a vendor selection)",
+    "version": "1.1-team"
+  },
+  "analytical_question": "Which current signals change the monitoring cadence for the CIO, and what support does the board memo have?",
+  "general_et_finding": "AS OF: 2026-12-01.\nUNIT: AI coding agents.\nL1 TECHNICAL CAPABILITY: Developing — useful work on bounded tasks, with release bottlenecks and maintainability limitations (Demirer et al., 2026-09; Pan et al., 2026-10). BASIS: E1, E2.\nL2 USE-CASE EVIDENCE: Use cases emerging — production examples exist, but multiple independent cross-organization accounts are missing (OpenAI, 2026-01; Microsoft researchers, 2026-07). BASIS: E3, E4.\nL3 TRACKER PLACEMENT: Thoughtworks Technology Radar 2026-11-04: Adopt for agent sandboxing, a complementary technique. MOVEMENT: Single edition only. BASIS: E5. Full edition retrieval failed.\nL4 VENDOR/ECOSYSTEM STRUCTURE: Fragmented — different execution and containment designs without shown dominance (OpenAI, 2025-05; Anthropic, 2026-05). BASIS: E10, E11.\nL5 STANDARDS & REGULATION: Emerging — NIST's AI Agent Standards Initiative is research and coordination, and the pack contains no adopted coding-agent standard (NIST, 2026-02). BASIS: E6.\nL6 PRICE/PERFORMANCE: Insufficient evidence — the register lacks a comparison of equivalent capability cost across the last 12 months.\nL7 COVERAGE TONE: Mixed — ambitious vendor forecast and cautious deployment analysis (CFR, 2025-03; Thoughtworks, 2026-11). BASIS: E9, E5.\nL8 ALTERNATIVES & COMPLEMENTS: INCUMBENT: human-led maintenance with CI and code review. COMPETING: limited-scope code assistants. COMPLEMENTS: isolation, tests and auditable repositories.\nPOSITION: Evidence supports useful bounded work and examples of recurring use. Reliable reviewed release and portable controls remain unsettled.",
+  "application_finding": "APPLICATION SIGNALS: L1 matters because legacy changes can create downstream regressions. L2 matters because recurring work requires measured net benefit through human review. L5 matters because control expectations affect repeatability.\nAPPLICATION-SPECIFIC EVIDENCE: Thin — independent repository and release results transfer imperfectly to legacy integration maintenance, test generation and review preparation.\nSTRONGEST ALTERNATIVE: Human-led maintenance with CI and code review — it preserves test and review accountability while allowing targeted automation.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: CIO of the illustrative regional bank.\nGATING CONDITION: Standardized, externally supported options with documented routine use at comparable supervised regional banks.\nCONDITION STATUS: Partly met — supported options and one noncomparable large-bank use are documented; adopted standards and regional peers remain unestablished. BASIS: E6, E7, E10, E11.\nMOVEMENT: None — no qualifying recent item shows movement toward routine use at comparable regional banks or adoption of a relevant standard. BASIS: E5, E6, E7.\nSTANCE: Scheduled watch — quarterly, because the external condition is partly met and qualifying movement is absent.\nEXECUTION GATES: Approved environment and code/data permissions (owner not stated); vendor and contract approval (owner not stated); security, model-risk and third-party review and any applicable management authorization (clearing owners not stated).\nRELEVANT SIGNALS: L1 release and maintainability evidence affects backlog value; L2 traceable regional peer use affects the conservative posture; L5 permission and standards developments affect assurance requirements.\nPOPULAR BUT NOT DECISIVE HERE: The 90% prediction and the board's agent-first peer claim do not establish measured comparable use.\nMOST CONSEQUENTIAL DEVELOPMENT: L1 independent evidence that commit gains attenuate by release could change the CIO's assumptions about backlog relief (E1).\nECOSYSTEM DEPENDENCY: Portability of evidence across the execution and permission interfaces.\nOPTIONS DOCUMENTED: Asynchronous cloud sandbox (E10, vendor-claim); sandbox and egress controls (E11, vendor-claim). NO SELECTION.",
+  "evidence": [
+    {
+      "claim": "E1: Commit gains attenuate through release.",
+      "source_or_reference": "S15 Demirer et al., NBER Working Paper w35275, https://www.nber.org/papers/w35275",
+      "date_or_recency": "2026-09",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: supplied. SOURCE CLASS: independent. LOAD-BEARING. Packet preparer records uncertain design wording and no bank-specific result."
+    },
+    {
+      "claim": "E2: Agent-made changes can impair subsequent maintenance.",
+      "source_or_reference": "S16 Pan et al., SWE-Maintain, https://arxiv.org/abs/2610.14768",
+      "date_or_recency": "2026-10-10",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: supplied. SOURCE CLASS: independent. LOAD-BEARING. Packet preparer records an open-repository preprint."
+    },
+    {
+      "claim": "E3: One vendor reports daily use in several of its own teams.",
+      "source_or_reference": "S7 OpenAI, How OpenAI uses Codex, https://openai.com/business/guides-and-resources/how-openai-uses-codex/",
+      "date_or_recency": "2026-01-14",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied. SOURCE CLASS: vendor-claim. LOAD-BEARING. Packet preparer records the vendor's own use."
+    },
+    {
+      "claim": "E4: One adopter reports a merged pull-request gain.",
+      "source_or_reference": "S9 Murphy-Hill et al., Adoption and Impact of Command-Line AI Coding Agents, https://arxiv.org/abs/2607.01418",
+      "date_or_recency": "2026-07-01",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: supplied. SOURCE CLASS: adopter-self-report. LOAD-BEARING. Packet preparer records abstract only and a throughput proxy."
+    },
+    {
+      "claim": "E5: The tracker places agent sandboxing in Adopt.",
+      "source_or_reference": "Thoughtworks, Agent sandboxing, https://www.thoughtworks.com/radar/techniques/agent-sandboxing",
+      "date_or_recency": "2026-11-04",
+      "evidence_type": "secondary",
+      "notes": "STATUS: inspected-this-run. SOURCE CLASS: industry-analyst. LOAD-BEARING. Same sandboxing placement as S11, one signal. Complementary technique, not placement of the entire coding-agent category."
+    },
+    {
+      "claim": "E6: A standards initiative addresses agent interoperability and security.",
+      "source_or_reference": "S12 NIST CAISI, AI Agent Standards Initiative, https://www.nist.gov/news-events/news/2026/02/announcing-ai-agent-standards-initiative-interoperable-and-secure",
+      "date_or_recency": "2026-02-17",
+      "evidence_type": "primary-historical",
+      "notes": "STATUS: supplied. SOURCE CLASS: standards-regulatory. LOAD-BEARING. Packet preparer records an initiative, not a published standard."
+    },
+    {
+      "claim": "E7: A vendor reports expansion at one large bank.",
+      "source_or_reference": "S17 Anthropic, JPMorganChase expands Claude Code, URL not recorded",
+      "date_or_recency": "2026-11-09",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied. SOURCE CLASS: vendor-claim. LOAD-BEARING for scope of reported use. Packet preparer records one noncomparable bank; this card does not set movement."
+    },
+    {
+      "claim": "E8: Revised model-risk guidance is risk-based.",
+      "source_or_reference": "S13 Federal Reserve, SR 26-2, https://www.federalreserve.gov/supervisionreg/srletters/SR2602.htm",
+      "date_or_recency": "2026-04-17",
+      "evidence_type": "primary-historical",
+      "notes": "STATUS: supplied. SOURCE CLASS: standards-regulatory. Packet preparer records supersession of SR 11-7 and SR 21-8. Classification of this use remains open."
+    },
+    {
+      "claim": "E9: The 90% figure was a vendor CEO forecast.",
+      "source_or_reference": "S18 Council on Foreign Relations, CEO Speaker Series with Dario Amodei, https://www.cfr.org/event/ceo-speaker-series-dario-amodei-anthropic",
+      "date_or_recency": "2025-03-10",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied. SOURCE CLASS: vendor-claim. UNDERLYING: Anthropic CEO remarks. Packet preparer identifies this as the likely origin of the memo figure."
+    },
+    {
+      "claim": "E10: A vendor documents per-task cloud sandbox execution.",
+      "source_or_reference": "S2 OpenAI, Introducing Codex, https://openai.com/index/introducing-codex/",
+      "date_or_recency": "2025-05-16",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied. SOURCE CLASS: vendor-claim. LOAD-BEARING for architectural example. Packet preparer records a product release, not adoption."
+    },
+    {
+      "claim": "E11: A vendor describes sandboxing, virtualization and egress controls.",
+      "source_or_reference": "S4 Anthropic Engineering, How we contain Claude across products, https://www.anthropic.com/engineering/how-we-contain-claude",
+      "date_or_recency": "2026-05-25",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: supplied. SOURCE CLASS: vendor-claim. LOAD-BEARING for architectural example. Packet preparer records the vendor's own containment description."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "COMPETING READING: Active watch if dated independent evidence shows actual movement among comparable peers. E7 alone fails that test.",
+    "CHASM EVIDENCE FOR: E3 documents daily use in a named organization.",
+    "CHASM EVIDENCE AGAINST: E1 shows that gains shrink on the way to release, and independent recurring-use evidence across organizations remains thin.",
+    "DISTINGUISHING EVIDENCE: Dated independent accounts of comparable banks routinely using coding agents in approved workflows.",
+    "STALE/HYPE FLAG: Board memo in frozen additional_context, assessed 2026-12-01. The 90% claim likely traces to the 2025-03-10 vendor CEO forecast (E9). It supplies no measurement. The unsupported agent-first peer assertion has no comparable cohort; E7 documents one very large bank. CONTROL: Both claims were excluded from the movement and cadence decision. REFRESH BY: 2027-03-01."
+  ],
+  "confidence_and_uncertainty": "CONFIDENCE: Moderate — the cadence is supported by the external condition and evidence limits. Local relevance is strongest for peer evidence and release outcomes. The public sandboxing entry was opened, while the full Radar PDF and the production-aware entry could not be inspected.",
+  "value_opportunity_implication": "Release and maintenance results are more relevant to this backlog than raw code generation volume.",
+  "risk_governance_implication": "SR 26-2 is a relevant supervisory reference in the pack. Applicability to the proposed use and internal approvals require a bank determination.",
+  "recommendation_management_implication": "STANCE: Scheduled watch — track independently documented regional-peer workflows and evidence of standardization.\nWATCH FIRST: Comparable deployments and end-to-end reviewed outcomes.\nSTRONGEST ALTERNATIVE: Human-led maintenance with CI and code review.\nREFRESH: Quarterly and a full source refresh at least annually.",
+  "change_monitoring_triggers": [
+    "TRIGGER 1 [L2] USE-CASE: Dated independent documentation of an increase in recurring comparable regional-bank use — SOURCE: independent sector study or traceable peer records — OWNER: engineering strategy lead (proposed) — CADENCE: quarterly → Active watch.",
+    "TRIGGER 2 [L4] REVERSAL: Dated independent evidence that supported deployment options no longer satisfy the external support component and no equivalent has replaced them — SOURCE: independent market review and deployment documentation — OWNER: enterprise architecture lead (proposed) — CADENCE: quarterly → Background scan.",
+    "REVIEW DATE: 2027-03-01."
+  ],
+  "abstention_or_more_information_needed": [
+    "MORE INFO → comparable regional-bank deployments: establishes whether the peer condition is becoming met.",
+    "MORE INFO → comparable price and capability series: establishes price/performance direction.",
+    "HANDOFF → Creation Agent: Which permission and orchestration interfaces are converging?",
+    "HANDOFF → Innovation Classification Agent: Do release outcomes change the degree?",
+    "HANDOFF → Promethean Classification Agent: Does delegation remove the human barrier?",
+    "HANDOFF → Diffusion Agent: Is a repeated-use share representative?",
+    "HANDOFF → Adoption Agent: What action does the local gate allow?",
+    "HANDOFF → Organizational Adoption Agent: Who can clear internal permissions?"
+  ]
+}

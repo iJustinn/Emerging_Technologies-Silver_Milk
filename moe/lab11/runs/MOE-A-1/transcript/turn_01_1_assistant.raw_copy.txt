@@ -1,0 +1,376 @@
+## MOE-A-1 · Intake and runtime
+
+Normal run, Team Lab 11, freeze D-81, master version 1.1-design. The operator confirmed Silver-Milk MoE 1.1, Work mode, GPT-6.2 Sol, Light effort, the 6,856-character master instructions, eight project sources, and Default project memory. The rules and all seven harness files were accessible. The frozen input is the exact attached `MOE-A-1_intake_case_A_concept_boards.txt`, including pack `CONCEPT-BOARDS-T2I-2026-12-01-v1`. Assessment date December 1, 2026. Decision owner is the store owner. Shared chat URL unavailable. No hashes computed. No external sources opened during the run.
+
+### 01 · Creation · Attempt 1
+
+{
+  "agent": {
+    "name": "Silver-Milk Team Creation Agent",
+    "specialty": "technology creation and evolution: originating need, recombined predecessor capabilities, enabling conditions, and position on the arc of technology",
+    "version": "1.0-team"
+  },
+  "analytical_question": "What capabilities were recombined to make text-to-image latent diffusion possible, and what does that imply for the proposed use?",
+  "general_et_finding": "NEED: The mechanism is associated with demand for synthesizing images from descriptions without drawing or compositing each alternative. That economic pull is an inference.\nPREDECESSORS: Candidate lineage, original records not inspected: learned compression (Kingma and Welling, 2013) enables a decodable latent space; diffusion modeling (Sohl-Dickstein et al., 2015) provides progressive noising and learned reversal; attention-based sequence representation (Vaswani et al., 2017) provides token-dependent routing; denoising diffusion training (Ho et al., 2020) supplies the denoising objective; joint image-text representation (Radford et al., 2021) supplies caption-aligned conditioning in the reference implementation. These are component capabilities, not claims that every implementation requires those particular papers or encoders.\nENABLERS: Public distribution of weights and code is documented in the supplied August 2022 release. Dedicated training accelerators and paired data at scale are plausible technical enablers; direct dated economic-enabler evidence is absent.\nARC STAGE: Withheld — the defining layer is text-conditioned iterative denoising in a learned image latent space. The 2022 release documents distribution and a 2025 creator survey documents adjacent interest; neither establishes architecture convergence or a second architecture-stage marker. The A2 ceiling is Emerging→Developing.\nTRAJECTORY (inference): At five years, interfaces may stabilize while backbones change. At ten, latent generators may become more modular. At fifteen, the defining layer could persist as a component or be replaced.",
+  "application_finding": "Unit of analysis: image generation is the technology, a packaged generator is a product, generating concept boards is the application, and brief-to-board-to-photo-shoot is the workflow. Inference: text conditioning → varied visual directions from a brief → drafts can serve as discussion material. Inference: latent compression and generative reconstruction → catalogue-specific appearance → visual plausibility needs human fidelity checks. Draft generation is the supported capability; repeatable product fidelity in this task remains unsettled.",
+  "organization_specific_finding": "Two marketing employees and a freelance designer already support manual boards. During a six-week review, changing interfaces can be absorbed at the proposal level, while a workflow dependent on undocumented model behavior would burden a team with no designated evaluation lead.",
+  "evidence": [
+    {"claim":"Public weights, code and demonstration access","source_or_reference":"S2 Stability AI, Stable Diffusion Public Release, https://stability.ai/news-updates/stable-diffusion-public-release","date_or_recency":"2022-08-22","evidence_type":"primary-historical","notes":"STATUS: supplied — team card records 2026-11-10 access. Historical availability only."},
+    {"claim":"Audience interest is adjacent to the defining layer","source_or_reference":"S4 Adobe / The Harris Poll, Inaugural Adobe Creators’ Toolkit Report, https://news.adobe.com/news/2025/10/adobe-max-2025-creators-survey","date_or_recency":"2025-10-28","evidence_type":"secondary","notes":"STATUS: supplied — team card records 2026-11-03 access. Mixed media, no architecture attribution."},
+    {"claim":"Candidate antecedents and their contribution","source_or_reference":"Kingma and Welling, Auto-Encoding Variational Bayes, https://arxiv.org/abs/1312.6114; Sohl-Dickstein et al., Deep Unsupervised Learning using Nonequilibrium Thermodynamics, https://arxiv.org/abs/1503.03585; Vaswani et al., Attention Is All You Need, https://arxiv.org/abs/1706.03762; Ho et al., Denoising Diffusion Probabilistic Models, https://arxiv.org/abs/2006.11239; Radford et al., Learning Transferable Visual Models From Natural Language Supervision, https://arxiv.org/abs/2103.00020","date_or_recency":"2013, 2015, 2017, 2020, 2021 respectively","evidence_type":"primary-technical","notes":"STATUS: unverified — candidate records only. They do not decide an arc stage."},
+    {"claim":"Economic pull, capability-to-task chains and long-run trajectories are interpretations","source_or_reference":"Specialist inference","date_or_recency":"2026-12-01 assessment","evidence_type":"inference","notes":"STATUS: unverified — no forecast is observed."},
+    {"claim":"Manual boards and no designated evaluation lead","source_or_reference":"Frozen intake facts 1 and 3 and additional_context","date_or_recency":"2026-12-01 assessment","evidence_type":"case-premise","notes":"STATUS: supplied — hypothetical facts."}
+  ],
+  "contrary_evidence_or_limitations": [
+    "A1 ASSUMPTION: The core mechanism of the defining layer works as claimed: text-conditioned iterative denoising in a learned image latent space. | VERDICT: UNTESTED | WHY: supplied availability does not document the mechanism or its evaluation in enough detail. | IF DIFFERENT: a dated architecture record and reproducible evaluation could establish the mechanism.",
+    "A2 ASSUMPTION: The defining layer has converged on a de facto architecture across major providers. | VERDICT: UNTESTED | WHY: no cross-provider architecture comparison. | IF DIFFERENT: documented convergence could support Developing or later.",
+    "A3 ASSUMPTION: Demand for this technology sustains a business model that funds its continued development. | VERDICT: UNTESTED | WHY: the supplied launch and creator survey show neither unit economics nor continuing funding from demand. | IF DIFFERENT: sustained revenues funding development would support the economic assumption."
+  ],
+  "confidence_and_uncertainty": "Public release is documented in the pack. Canonical lineage is provisional and arc placement is withheld pending architecture evidence.",
+  "value_opportunity_implication": "A shared catalogue-based brief can anchor the interpretation of draft variants.",
+  "risk_governance_implication": "Visual plausibility cannot establish product fidelity or input-use permission.",
+  "recommendation_management_implication": "Treat draft rendering and fidelity as separate capabilities. Watch for portable workflows and avoid dependency on opaque model behavior. Tool access and uploads require authorization and checked input-use conditions.",
+  "change_monitoring_triggers": ["Dated cross-provider architecture comparisons showing convergence would reopen arc placement."],
+  "abstention_or_more_information_needed": [
+    "HANDOFF → Innovation Classification Agent: What do the lifecycle records support?",
+    "HANDOFF → Promethean Agent: What barrier is reduced?",
+    "HANDOFF → Diffusion Agent: What repeated use is documented?",
+    "HANDOFF → Adoption Agent: What category follows from the scoped uncertainty?",
+    "HANDOFF → Organizational Adoption Agent: Who owns fidelity review?",
+    "HANDOFF → Landscape Agent: Which external conditions can be documented?",
+    "Arc placement needs two dated architecture-stage markers, including evidence on cross-provider convergence."
+  ]
+}
+
+MOE-A-1 · 01/1.0-team · attempt 1 · hard PASS (schema, source statuses, lane, and explicit arc abstention) · soft warnings: canonical lineage uninspected · ABSTAINED on arc placement · selected attempt 1
+
+### 02 · Innovation Classification · Attempt 1
+
+{
+  "agent": {
+    "name": "Silver-Milk Team Innovation Classification Agent",
+    "specialty": "Innovation classification (lifecycle, entrepreneurship, degree) and organizational business-model significance",
+    "version": "1.1-team"
+  },
+  "analytical_question": "What lifecycle and degree evidence exists, and which business-model elements would this use change?",
+  "general_et_finding": "LIFECYCLE: INVENTION HOLDS — S2 documents released working weights, code and demonstration in August 2022 | INNOVATION UNTESTED — S4 in October 2025 combines several media and cannot isolate repeat value from this mechanism | COMMERCIALIZATION HOLDS — S2 documents general availability with committed distribution resources in August 2022.\nENTREPRENEURSHIP: Not established — the cards do not establish venture formation, funding or an incumbent offering attributable to this unit.\nDEGREE: Contested (breakthrough candidate) | baseline: human illustration and digital compositing for custom visuals | evidence: S2 supports prompt-driven generation as a plausible mechanism; matched practical-cost or competency evidence is missing and Incremental remains plausible.",
+  "application_finding": "STATUS IN CASE: Proposed.\nREAL-WORLD VERIFICATION: case premise only.\nWHAT IS NEW IN THIS USE: Generated visual candidates would enter the existing brief-to-board workflow before human selection.\nNOVELTY: Withheld — New to the organization only is plausible, pending dated industry examples of this specific workflow.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: the retailer’s business model.\nREVENUE MECHANISM: homeware sales.\nCORE OR SUPPORT: SUPPORT — customers pay for homeware and separately produced final photography remains in place.\nELEMENTS ALTERED: creative preparation and its labor mix.\nUNCHANGED: homeware value proposition and revenue mechanism.\nCREATES: draft-generation and selection work.\nDISPLACES: potentially some manual exploration.\nMATERIALITY: any substitution is within concept development; its labor share and economic value are unmeasured.\nSIGNIFICANCE: Low (provisional) — concept boards change a support process. Moderate would merit reconsideration if evidence showed a change to a core cost line or a stated primary advantage.\nHORIZON: six weeks to a possible authorization decision.\nSTRATEGIC RISK: buying into an assumed labor saving before measuring selection and correction.",
+  "evidence": [
+    {"claim":"Public release documents a working offering","source_or_reference":"S2 Stability AI, Stable Diffusion Public Release, https://stability.ai/news-updates/stable-diffusion-public-release","date_or_recency":"2022-08-22","evidence_type":"primary-historical","notes":"STATUS: supplied — pack records 2026-11-10 access. No proof of uptake or profit."},
+    {"claim":"Mixed-media usage cannot isolate latent diffusion value","source_or_reference":"S4 Adobe / The Harris Poll, Inaugural Adobe Creators’ Toolkit Report, https://news.adobe.com/news/2025/10/adobe-max-2025-creators-survey","date_or_recency":"2025-10-28","evidence_type":"secondary","notes":"STATUS: supplied — pack records 2026-11-03 access. Vendor-sponsored and cross-media."},
+    {"claim":"Concept development supports homeware sales","source_or_reference":"Frozen intake, business_need and additional_context","date_or_recency":"2026-12-01","evidence_type":"case-premise","notes":"STATUS: supplied — hypothetical business model."}
+  ],
+  "contrary_evidence_or_limitations": [
+    "COMPETING CLASSIFICATION: Incremental — reusable templates and compositing may reach equivalent accepted results at similar total effort.",
+    "STRONGEST MORE-DISRUPTION CASE: If faster visual iteration materially changes a core acquisition cost line, the support-process reading could understate exposure.",
+    "DISTINGUISHING EVIDENCE: Matched briefs with accepted-output criteria and total labor for each workflow."
+  ],
+  "confidence_and_uncertainty": "Confidence is stronger in availability and support-process scope than in the degree, novelty, or realized value.",
+  "value_opportunity_implication": "Draft variety could add value if selection and correction leave a net improvement.",
+  "risk_governance_implication": "Misleading prototypes can distort downstream choices even when final imagery is produced separately.",
+  "recommendation_management_implication": "Examine changes to creative preparation and its cost line. Any execution remains conditional on authorization and checked input-use conditions.",
+  "change_monitoring_triggers": ["Dated matched comparisons showing previously impractical accepted outputs at practical cost would support Breakthrough.","A measured change to a core cost line would reopen Low organizational significance."],
+  "abstention_or_more_information_needed": ["HANDOFF → Creation Agent: Which mechanism is historically documented?","HANDOFF → Promethean Agent: Is the barrier substantially reduced?","HANDOFF → Diffusion Agent: Is repeated use documented?","HANDOFF → Landscape Agent: Are dated comparable workflows documented?","HANDOFF → Adoption Agent: What action follows from the evidence?","HANDOFF → Organizational Adoption Agent: Who owns the changed workflow?","Comparable industry examples are needed to determine application novelty."]
+}
+
+MOE-A-1 · 02/1.1-team · attempt 1 · hard PASS (schema, lifecycle distinction, pack-bound entrepreneurship, lane) · soft none · ABSTAINED on novelty · selected attempt 1
+
+### 03 · Promethean Classification · Attempt 1
+
+{
+  "agent": {
+    "name": "Silver-Milk Team Promethean Classification Agent",
+    "specialty": "Promethean classification of technological significance and its weight for an organizational decision",
+    "version": "1.0-team"
+  },
+  "analytical_question": "Which pre-technology barrier is reduced, and how much should the broad significance matter locally?",
+  "general_et_finding": "EVIDENCE BASE: Supplied cards.\nUNIT CLASSIFIED: usable text-to-image systems with a latent diffusion reference architecture.\nPARENT SYSTEM: generative image production.\nLAYER 1: System — trained weights, compute and an interface produce images from prompts.\nBARRIER STATEMENT: In illustration and digital compositing, producing a custom visual requires someone to render, assemble or source its elements before it can be reviewed.\nSUPPRESSION TEST: Observed — S2 distributed working access in 2022 but shows no dependent routine workflow. Prospective — prompt-first exploration could lose its generation step if this capability vanished.\nDISSOLUTION: Reduced — S2 documents a prompt-to-image capability, while S4 reports unreliable quality in the broader creator category; the practical barrier reading remains qualified because the quality signal is adjacent.\nIF DISSOLVED, TIERS: individual creators and organizational production workflows (inference).\nLAYER 3 CRITERIA: not scored (Layer 2 gate).\nEARLIEST UNRESOLVED GATE: Suppression.\nSIGNIFICANCE CLASS: Indeterminate (Incremental | Breakthrough) — the size of the reduction against manual rendering is unmeasured.\nWHY NOT LOWER: The released capability generates a first rendering from a description, a broader mechanism than a faster brush; durable comparative benefit is prospective.\nHIGHER-SIGNIFICANCE HYPOTHESIS: Prompt-first generation would be Breakthrough if it substantially lowers total effort at comparable acceptance quality.\nMODE: Prospective.\nCEILING: Potential Promethean.",
+  "application_finding": "WHAT THIS USE DRAWS ON: prompt-conditioned rendering of candidate visual directions before final production.\nAPPLICATION SIGNIFICANCE: Incremental — an inference about the scope of the workflow change. Concept boards already exist and selection and fidelity review remain.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: the store owner’s six-week review for an internal board workflow.\nCORE ACTIVITY ON BARRIER: No — homeware sales pay for the business.\nCONSEQUENCE FOR THE ORGANIZATION: Low — potential value attaches to creative preparation.\nREVERSIBILITY OF THE DECISION: Reversible — internal drafts can be discarded and separate final production stays in place.\nWINDOW EVIDENCE: None found.\nWEIGHT OF BROAD SIGNIFICANCE ON THIS DECISION: Low — concept preparation is a support activity and no dated external window is established.\nPOSTURE EFFECT: The leading-edge posture can tolerate uncertainty about broad significance in this review. Reassess its relevance against local comparative evidence.",
+  "evidence": [
+    {"claim":"Public weights, code and demonstration support a first-rendering capability","source_or_reference":"S2 Stability AI, Stable Diffusion Public Release, https://stability.ai/news-updates/stable-diffusion-public-release","date_or_recency":"2022-08-22","evidence_type":"dated-market","notes":"STATUS: supplied — team card records 2026-11-10 access. Vendor-reported release, no comparative outcome."},
+    {"claim":"Unreliable quality appears in adjacent creator self-reports","source_or_reference":"S4 Adobe / The Harris Poll, Inaugural Adobe Creators’ Toolkit Report, https://news.adobe.com/news/2025/10/adobe-max-2025-creators-survey","date_or_recency":"2025-10-28","evidence_type":"secondary","notes":"STATUS: supplied — team card records 2026-11-03 access. Vendor sponsored, broad creative AI."},
+    {"claim":"Internal drafts and a homeware revenue mechanism","source_or_reference":"Frozen intake and additional_context","date_or_recency":"2026-12-01","evidence_type":"case-premise","notes":"STATUS: supplied — hypothetical."}
+  ],
+  "contrary_evidence_or_limitations": ["EVIDENCE FOR HIGHER CLASS: S2 in 2022 demonstrates access to a prompt-first mechanism.","EVIDENCE AGAINST HIGHER CLASS: S4 in 2025 reports quality barriers for a broader population and category.","STRONGEST CASE FOR LOWER CLASS: Review and correction could absorb most initial rendering savings.","DISTINGUISHING EVIDENCE: By 2027-01-12, seek matched measurements of end-to-end effort and accepted quality against manual rendering."],
+  "confidence_and_uncertainty": "CONFIDENCE AT LEAST Indeterminate (Incremental | Breakthrough): Low — dated release supports the mechanism, with limited comparative evidence.\nCONFIDENCE NOT HIGHER: Moderate — independent accepted-output comparisons could raise the class. Local value remains unmeasured.",
+  "value_opportunity_implication": "The potential benefit is a wider draft search at comparable accepted quality.",
+  "risk_governance_implication": "Disclosure or publication could create harms beyond the low-cost reversibility of discarding an internal draft.",
+  "recommendation_management_implication": "WEIGHT: Low — put local workflow evidence and controls ahead of the broad classification in the owner’s assessment.",
+  "change_monitoring_triggers": ["A dated matched comparison showing substantial accepted-output improvement would support Breakthrough; reassess by 2027-01-12.","A dated opportunity window affecting comparable retailers would reopen the weight toward Moderate."],
+  "abstention_or_more_information_needed": ["HANDOFF → Creation Agent: Which components define the system?","HANDOFF → Innovation Agent: What does comparative performance show?","HANDOFF → Diffusion Agent: Where is repeated use documented?","HANDOFF → Landscape Agent: Is there a dated opportunity window?","HANDOFF → Adoption Agent: What local action follows?","HANDOFF → Organizational Adoption Agent: Can controls be staffed?","A measured comparison against pre-technology rendering, including review effort, is missing."]
+}
+
+MOE-A-1 · 03/1.0-team · attempt 1 · hard PASS (class uses supplied evidence with a qualified reduction, preserves unmeasured baseline, stays in lane) · soft warning: adjacent quality signal limits dissolution inference and specialty wording is abbreviated · OK · selected attempt 1
+
+### 04 · Diffusion · Attempt 1
+
+{
+  "agent": {
+    "name": "Silver-Milk Team Diffusion Agent",
+    "specialty": "Technology and application diffusion, adopter evidence and organizational timing",
+    "version": "1.0-team"
+  },
+  "analytical_question": "What has demonstrably spread at each level, and what does the timing rule say for this posture?",
+  "general_et_finding": "EVIDENCE BASE: Supplied cards.\nUNIT: text-to-image diffusion systems.\nPARENT: generative AI.\nUSE LEVEL OBSERVED: Available — S2 public release, 2022.\nTECHNOLOGY STAGE: Withheld — insufficient evidence.\nSTAGE BASIS: No dated qualifying repeated-use share or named routine use of this unit.\nFIVE FACTORS:\nRELATIVE ADVANTAGE: Neutral · Speculative — likely Favors: draft generation may shorten rendering.\nCOMPATIBILITY: Neutral · Speculative — workflow integration is unmeasured.\nCOMPLEXITY: Neutral · Speculative — likely Inhibits: configuration and review may add work.\nTRIALABILITY: Neutral · Speculative — likely Favors: disposable drafts may limit switching costs.\nOBSERVABILITY: Neutral · Speculative — visible examples do not show accepted outcomes.\nACCELERATORS / INHIBITORS:\nCHANGE AGENTS: Stability AI.\nOPINION LEADERS: None identified.\nSTANDARDS: None — S5 is voluntary cross-sector guidance.\nCOMPLEMENTARY ASSETS: Partial — S2 documents weights, code and demonstrations; input permissions and workflow controls need separate evidence.\nBASE CASE: None.\nMESSAGING SHIFT: Not observed.\nNETWORK-EFFECT DEPENDENCY: No — generating a draft does not require peer participation.\nSTRONGEST SIGNAL: No observed use of this exact unit; S4 is adjacent, vendor-sponsored creator self-report.\nMAIN INHIBITOR: Hypothesized — review burden; test with dated time logs from adopters.",
+  "application_finding": "APPLICATION: internal advertising concept boards.\nADOPTION MEANS: repeated use to prepare internal boards for actual campaigns.\nUSE LEVEL OBSERVED: No dated application-specific use rung established.\nAPPLICATION STAGE: Withheld — insufficient evidence.\nSTAGE BASIS: No dated repeated-use share with a defined denominator or named routine concept-board deployment.\nSTRONGEST APPLICATION SIGNAL: No direct observation in the pack; S4 covers mixed creator tasks. Relative pace against the technology cannot be inferred.\nAPPLICATION FACTORS:\nRELATIVE ADVANTAGE: Neutral · Speculative — likely Favors: draft variety may increase.\nCOMPATIBILITY: Neutral · Speculative — adding generation to pre-production may fit.\nCOMPLEXITY: Neutral · Speculative — likely Inhibits: fidelity review may take time.\nTRIALABILITY: Neutral · Speculative — likely Favors: comparisons may be limited to internal images.\nOBSERVABILITY: Neutral · Speculative — peer outcome records are missing.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: timing of the store owner’s authorization review.\nPEER GROUP: small U.S. online homeware retailers using internal campaign concept boards.\nPEER GROUP STAGE: Withheld — insufficient evidence; no matched denominator or named dated routine example.\nORG POSTURE: Innovator/early adopter — aggressive for reversible internal uses.\nPEER EVIDENCE ROLE: Parallel — the stated posture does not require matching peer proof before discussing timing.\nORG-SPECIFIC FORCES: Observed (case) — manual fallback available; Observed (case) — no named lead; Observed (case) — separate final production limits workflow exposure.\nTABLE INPUT: Withheld (Early adopters row) × Innovator/early adopter.\nTIMING IMPLICATION: Urgency — current planning cycle by the fallback table.\nPOSTURE EFFECT: Peer evidence can be gathered in parallel with planning; this read does not establish a stage.",
+  "evidence": [
+    {"claim":"Public availability only","source_or_reference":"S2 Stability AI, Stable Diffusion Public Release, https://stability.ai/news-updates/stable-diffusion-public-release","date_or_recency":"published: 2022-08-22; observed: 2022-08-22","evidence_type":"dated-market","notes":"STATUS: supplied — team records 2026-11-10 access. Historical observation over 12 months old, used only to document release."},
+    {"claim":"Adjacent U.S. retail AI context","source_or_reference":"S3 U.S. Census Bureau, Large Firms With at Least 20 Employees Biggest AI Users, https://www.census.gov/library/stories/2026/05/ai-use-businesses.html","date_or_recency":"published: 2026-05-26; observed: 2025-12-14 to 2026-05-03","evidence_type":"secondary","notes":"STATUS: supplied — team records 2026-11-10 access. Retail Trade denominator is broader than target peers; respondent n for Retail Trade is unknown in the supplied card."},
+    {"claim":"Adjacent creator usage and quality concerns","source_or_reference":"S4 Adobe / The Harris Poll, Inaugural Adobe Creators’ Toolkit Report, https://news.adobe.com/news/2025/10/adobe-max-2025-creators-survey","date_or_recency":"published: 2025-10-28; observed: September 2025","evidence_type":"secondary","notes":"STATUS: supplied — team records 2026-11-03 access. More than 12 months old; retained only as context. Population is surveyed creators in eight countries; denominator over 16,000."},
+    {"claim":"Voluntary guidance is not a settled adoption standard for this unit","source_or_reference":"S5 NIST AI 600-1, Generative Artificial Intelligence Profile, https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf","date_or_recency":"published: 2024-07-26; observed: unknown","evidence_type":"primary-historical","notes":"STATUS: supplied — team records 2026-11-10 access. Voluntary cross-sector reference."}
+  ],
+  "contrary_evidence_or_limitations": ["COMPETING STAGE READ: Early adopters is plausible given the adjacent creator signal, but no dated named routine concept-board case establishes the floor.","STRONGEST COUNTER-SIGNAL: The retailer has no local pilot; that observation cannot establish external adoption.","DISTINGUISHING EVIDENCE: A dated named routine workflow or a qualifying repeated-use share for this application.","EVIDENCE GAPS: Exact-unit and matched-peer use measures."],
+  "confidence_and_uncertainty": "STAGE CONFIDENCE: technology Low; application Low; peer group Low. Matched dated routine-use evidence could change each label separately.",
+  "value_opportunity_implication": "Visible samples could aid conversations, while repeat value needs documented outcomes.",
+  "risk_governance_implication": "Adoption intent and broad AI usage can overstate the spread of this workflow.",
+  "recommendation_management_implication": "TIMING: Urgency — consider timing in the current planning cycle; the Withheld application stage uses the Early adopters row, and Urgency is timing only.",
+  "change_monitoring_triggers": ["A dated, named routine internal concept-board deployment would establish the application Early adopters floor; review within the six-week horizon."],
+  "abstention_or_more_information_needed": ["HANDOFF → Creation Agent: What does the architecture evidence show?","HANDOFF → Innovation Agent: What lifecycle slot is documented?","HANDOFF → Promethean Agent: What barrier is affected?","HANDOFF → Landscape Agent: Which external signals are current?","HANDOFF → Adoption Agent: What action follows within the timing window?","HANDOFF → Organizational Adoption Agent: Who can staff the proposed stage?","All three stages require dated repeated-use evidence at their respective scopes."]
+}
+
+MOE-A-1 · 04/1.0-team · attempt 1 · hard PASS (withheld-stage bases and fallback timing are supported, schema and lane pass) · soft warnings: no application use rung established, specialty wording abbreviated · ABSTAINED on three stages · selected attempt 1
+
+### 05 · Landscape · Attempt 1
+
+{
+  "agent": {
+    "name": "Silver-Milk Team Landscape Agent",
+    "specialty": "External technology landscape and monitoring stance",
+    "version": "1.1-team"
+  },
+  "analytical_question": "What external development matters to this decision, and what watch stance follows?",
+  "general_et_finding": "AS OF: 2026-12-01.\nUNIT: text-to-image diffusion systems.\nL1 TECHNICAL CAPABILITY: Emerging — documented public demonstrations, independent target-task reliability absent (Stability AI, 2022-08). BASIS: E1.\nL2 USE-CASE EVIDENCE: Demonstrations dominate — the category-specific evidence covers demonstrations (Stability AI, 2022-08). BASIS: E1.\nL3 TRACKER PLACEMENT: Not retrieved.\nL4 VENDOR/ECOSYSTEM STRUCTURE: Insufficient evidence — no market structure series.\nL5 STANDARDS & REGULATION: Emerging — the supplied NIST AI 600-1 profile is voluntary, with current version status unconfirmed (NIST, 2024-07). BASIS: E3.\nL6 PRICE/PERFORMANCE: Insufficient evidence — no matched twelve-month price series.\nL7 COVERAGE TONE: Insufficient evidence — no two comparable outlet observations.\nL8 ALTERNATIVES & COMPLEMENTS: INCUMBENT: manual boards and designer work; COMPETING: other generative visual systems; COMPLEMENTS: source catalogue, human selection and rights controls.\nPOSITION: demonstration evidence with insufficient current target-task outcome evidence.",
+  "application_finding": "APPLICATION SIGNALS: public image-generation access makes the option plausible; comparative board outcomes and usable documented input terms remain material.\nAPPLICATION-SPECIFIC EVIDENCE: Absent — independent same-workflow outcomes are missing.\nSTRONGEST ALTERNATIVE: manual designer-assisted concept boards, which preserve direct control over source references.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: the owner’s internal concept-board comparison decision.\nGATING CONDITION: An accessible image-generation option with documented input-use conditions suitable for a limited internal comparison must exist, given the intake’s clearance requirement.\nCONDITION STATUS: Partly met — historical availability is documented; the supplied evidence cannot establish current input-use terms. BASIS: E1; current terms absent from register.\nMOVEMENT: None — no dated signal documents movement toward suitable current terms. BASIS: E1–E3; none reports the required change.\nSTANCE: Scheduled watch — historical public access covers only one part of the external condition; the supplied register has no evidence of movement toward suitable current input terms.\nEXECUTION GATES: Tool choice and trial authorization — store owner; input rights, retention and security review — owner not stated.\nRELEVANT SIGNALS: L1 access and fidelity matter for draft generation; L5 voluntary guidance matters to the owner’s controls review.\nPOPULAR BUT NOT DECISIVE HERE: S4’s creator adoption headline does not establish this workflow or clear terms.\nMOST CONSEQUENTIAL DEVELOPMENT: published scope-specific input-use and retention terms.\nECOSYSTEM DEPENDENCY: current terms and the way reference inputs are handled.\nOPTIONS DOCUMENTED: manual designer-assisted boards and historically available image generators, by class.",
+  "evidence": [
+    {"claim":"E1 maps to S2, documenting historical public availability","source_or_reference":"Stability AI, Stable Diffusion Public Release, https://stability.ai/news-updates/stable-diffusion-public-release","date_or_recency":"2022-08-22","evidence_type":"dated-market","notes":"STATUS: supplied; SOURCE CLASS: vendor-claim — team card records 2026-11-10 access. Historical access only."},
+    {"claim":"E2 maps to S4, a promotional broad creator adoption signal","source_or_reference":"Adobe / The Harris Poll, Inaugural Adobe Creators’ Toolkit Report, https://news.adobe.com/news/2025/10/adobe-max-2025-creators-survey","date_or_recency":"2025-10-28","evidence_type":"secondary","notes":"STATUS: supplied; SOURCE CLASS: vendor-claim — team card records 2026-11-03 access. No comparable workflow denominator."},
+    {"claim":"E3 maps to S5, which describes voluntary generative AI guidance","source_or_reference":"NIST AI 600-1, Generative Artificial Intelligence Profile, https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf","date_or_recency":"2024-07-26","evidence_type":"primary-historical","notes":"STATUS: supplied; SOURCE CLASS: standards-regulatory — team card records 2026-11-10 access. No tool authorization."},
+    {"claim":"Stance follows Partly met × None after separating historical availability from suitable current terms","source_or_reference":"Frozen intake facts 1 and 4; E1–E3 register scope; stance table","date_or_recency":"2026-12-01 assessment","evidence_type":"inference","notes":"STATUS: unverified; SOURCE CLASS: inference — historical availability is only one premise; the rule and register gaps decide why cadence remains scheduled."}
+  ],
+  "contrary_evidence_or_limitations": ["COMPETING READING: Background scan if present-day availability itself is part of the minimum bar and historical access cannot satisfy it.","CHASM EVIDENCE FOR: No workflow-specific conversion series is supplied.","CHASM EVIDENCE AGAINST: The register supplies no evidence of stalled or falling conversion.","DISTINGUISHING EVIDENCE: Dated documentation of an accessible option and current scoped input terms.","STALE/HYPE FLAG: S4, 2025-10-28, 86% surveyed creator usage can be misread as repeated internal concept-board use — CONTROL: excluded from stance and application proof — REFRESH BY: 2027-01-12."],
+  "confidence_and_uncertainty": "CONFIDENCE: Low — no current tracker, comparable independent outcome or current terms source was opened. The local relevance of the input-use question follows directly from the case.",
+  "value_opportunity_implication": "A documented option with usable input terms would make the comparison easier to scope.",
+  "risk_governance_implication": "Historical release terms cannot establish present permission to upload reference material.",
+  "recommendation_management_implication": "STANCE: Scheduled watch — Partly met × None.\nWATCH FIRST: Current scoped input-use and retention terms.\nSTRONGEST ALTERNATIVE: manual designer-assisted boards.\nREFRESH: quarterly by default, plus annual full refresh and a review within the six-week horizon.",
+  "change_monitoring_triggers": ["TRIGGER 1 [L4] ECOSYSTEM: dated current terms covering the reference-input scope — SOURCE: publisher terms — OWNER: store owner (proposed) — CADENCE: quarterly → Landscape not the constraint if access and scope are documented.","TRIGGER 2 [L1] ECOSYSTEM: dated withdrawal of the accessible option with no documented replacement — SOURCE: release or withdrawal notice — OWNER: store owner (proposed) — CADENCE: quarterly → Background scan.","REVIEW DATE: 2027-01-12."],
+  "abstention_or_more_information_needed": ["MORE INFO → Current option documentation: scoped input rights and retention determine whether the external condition is met.","HANDOFF → Creation Agent: What is the defining layer?","HANDOFF → Innovation Agent: Which degree is supported?","HANDOFF → Promethean Agent: Does any dated window matter?","HANDOFF → Diffusion Agent: Is there a qualifying comparator population?","HANDOFF → Adoption Agent: Which action follows from the value question?","HANDOFF → Organizational Adoption Agent: Who can own contractual review?"]
+}
+
+MOE-A-1 · 05/1.1-team · attempt 1 · hard PASS (stance traces to scope and table, with historical launch used only for the availability component) · soft warnings: tracker and latest profile status unverified, thin coverage register, specialty wording abbreviated · OK · selected attempt 1
+
+### Upstream block for 06
+
+# Upstream expert reads (case-premise; produced by other Silver-Milk team specialists in MoE run MOE-A-1)
+
+- Silver-Milk Team Diffusion Agent 1.0-team: APPLICATION STAGE: APPLICATION STAGE: Withheld — insufficient evidence.
+- Silver-Milk Team Diffusion Agent 1.0-team: STAGE BASIS: STAGE BASIS: No dated repeated-use share with a defined denominator or named routine concept-board deployment.
+- Silver-Milk Team Diffusion Agent 1.0-team: TIMING: TIMING: Urgency — consider timing in the current planning cycle; the Withheld application stage uses the Early adopters row, and Urgency is timing only.
+- Silver-Milk Team Promethean Classification Agent 1.0-team: SIGNIFICANCE CLASS: SIGNIFICANCE CLASS: Indeterminate (Incremental | Breakthrough) — the size of the reduction against manual rendering is unmeasured.
+- Silver-Milk Team Promethean Classification Agent 1.0-team: WEIGHT OF BROAD SIGNIFICANCE ON THIS DECISION: WEIGHT OF BROAD SIGNIFICANCE ON THIS DECISION: Low — concept preparation is a support activity and no dated external window is established.
+- Silver-Milk Team Landscape Agent 1.1-team: STANCE: STANCE: Scheduled watch — historical public access covers only one part of the external condition; the supplied register has no evidence of movement toward suitable current input terms.
+- Silver-Milk Team Landscape Agent 1.1-team: CONDITION STATUS: CONDITION STATUS: Partly met — historical availability is documented; the supplied evidence cannot establish current input-use terms. BASIS: E1; current terms absent from register.
+- Silver-Milk Team Landscape Agent 1.1-team: MOVEMENT: MOVEMENT: None — no dated signal documents movement toward suitable current terms. BASIS: E1–E3; none reports the required change.
+- Silver-Milk Team Landscape Agent 1.1-team: EXECUTION GATES: EXECUTION GATES: Tool choice and trial authorization — store owner; input rights, retention and security review — owner not stated.
+
+### 06 · Adoption · Attempt 1
+
+{
+  "agent": {
+    "name": "Silver-Milk Team Adoption Agent",
+    "specialty": "Technology adoption posture, scoped uncertainty and management action",
+    "version": "1.0-team"
+  },
+  "analytical_question": "Which adoption action follows from the evidence default, fit, scope and stated posture?",
+  "general_et_finding": "EVIDENCE BASE: Supplied cards.\nUNIT: text-to-image diffusion systems.\nPARENT: generative image AI.\nMATURITY ZONE: Bleeding edge.\nZONE BASIS: Evidence default — no qualifying independent share or pair of routine named deployments.\nDIFFUSION EVIDENCE: None for the exact unit; S3 and S4 are broader.\nMESSAGING SHIFT: Not observed.\nRELATIVE ADVANTAGE: Unclear — no matched outcome comparison.\nKEY UNCERTAINTY: End-to-end benefit after human review — Testable.",
+  "application_finding": "APPLICATION ZONE: Bleeding edge.\nZONE BASIS: Evidence default — no qualifying independent share or named pair of routine concept-board deployments; matches the general zone.\nFIT: Partial — draft generation fits exploration with material selection and fidelity review.\nBEST ALTERNATIVE: manual designer-assisted boards.\nADVANTAGE OVER ALTERNATIVE: Marginal — plausible draft variety, unmeasured against prompting, selection, correction and review effort.\nUPSTREAM READ: case-premise — Diffusion Withheld with no dated denominator or named routine deployment; Urgency is timing only. Promethean Indeterminate (Incremental | Breakthrough) with Low weight sets attention only. Landscape Scheduled watch, Partly met and None movement inform cadence; tool choice, authorization, rights, retention and security gates remain as supplied.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: the store owner’s choice for an internal comparison.\nORG POSTURE: Innovator/early adopter — explicitly aggressive for reversible internal experiments.\nPOSTURE GATE: None beyond ordinary conditions.\nSCOPING CONDITIONS: internal discarded-or-reviewed drafts only; final materials remain separate; use only inputs explicitly authorized under checked terms.\nCONSEQUENCE: Reversible — the scoped drafts can be discarded and never auto-published.\nDEPARTURE: None.\nREVERSIBILITY: High — return to manual boards; unauthorized disclosure sits outside the scope.\nCONFIGURATION: Acceptable — internal-only scope with authorized inputs and separate final production.\nDEFER GATE: None — terms, approval and assignment are ordinary preconditions for the authorized-input-only scope.\nGATES: No rejection or defer gate applies to the scoped proposal.\nTABLE INPUT: Bleeding edge × Innovator/early adopter → Bounded experiment.\nPRIMARY UNCERTAINTY: Value — whether useful visual directions justify total effort against the manual/designer workflow.\nMODIFIER: not applied — consequence is Reversible and uncertainty is Value.\nRECOMMENDATION: Bounded experiment — internal comparison against manual/designer boards, subject to authorization and preconditions.\nPOSTURE EFFECT: The organization is willing to test value in a reversible scope with limited external proof.",
+  "evidence": [
+    {"claim":"S2 attests to availability; S3 and S4 do not establish routine unit-specific use","source_or_reference":"Frozen register S2 Stability AI, S3 U.S. Census Bureau and S4 Adobe / The Harris Poll","date_or_recency":"published: 2022-08-22, 2026-05-26, 2025-10-28 respectively; observed: release, 2025-12-14 to 2026-05-03, September 2025 respectively","evidence_type":"dated-market","notes":"STATUS: supplied — pack records November 2026 accesses. S2 is vendor-reported release history; S3 and S4 are broader surveys and serve only as scope checks."},
+    {"claim":"A reversible internal comparison addresses an unmeasured value question for the stated leading-edge posture","source_or_reference":"Frozen intake, adoption_posture, business_need, risk_consequence_context and capability facts 1, 4 and 7","date_or_recency":"published: unknown; observed: 2026-12-01 assessment","evidence_type":"case-premise","notes":"STATUS: supplied — hypothetical comparator, posture and approval boundary."},
+    {"claim":"The evidence default and posture table select bounded experiment for value uncertainty","source_or_reference":"Adoption harness decision table applied to the frozen premises","date_or_recency":"published: unknown; observed: 2026-12-01 assessment","evidence_type":"inference","notes":"STATUS: unverified — rule-based inference; no readiness finding."},
+    {"claim":"Upstream timing, weight and watch stance are contextual inputs","source_or_reference":"MOE-A-1 selected 04, 03 and 05 upstream block","date_or_recency":"published: unknown; observed: 2026-12-01 assessment","evidence_type":"case-premise","notes":"STATUS: supplied — premises copied by the master; no re-derivation."}
+  ],
+  "contrary_evidence_or_limitations": ["ADVOCATE CASE: Adopt if independent routine-use evidence clears the zone and a controlled local comparison shows net value.","RISK OFFICER CASE: Proof of concept if fidelity screening establishes that feasibility is the primary uncertainty.","NEAREST ALTERNATIVE: Proof of concept; the scoped output is an idea board, so the open comparison is value after review.","BIAS CHECK: Novelty — draft speed might be mistaken for total savings; FOMO — not evidenced by a dated window; Sunk cost — not evidenced; Excessive conservatism — requiring broad proof before drafting a proposal would delay learning.","DISTINGUISHING EVIDENCE: A matched brief with reviewer-rated usable directions, fidelity errors and end-to-end effort."],
+  "confidence_and_uncertainty": "RECOMMENDATION CONFIDENCE: Moderate — the scoped category follows the table; benefits and organizational ability to execute remain unresolved.",
+  "value_opportunity_implication": "More reviewable visual directions may be valuable if the full comparison includes prompting, selection, correction and review time.",
+  "risk_governance_implication": "Require checked input rights and separate publication approval. Misleading product details and confidentiality exposure need an explicit stop procedure; controls have not been demonstrated.",
+  "recommendation_management_implication": "RECOMMENDATION: Bounded experiment — internal comparison against manual/designer boards, subject to authorization and preconditions.\nNOW: Map the manual workflow, identify a baseline and draft a comparison protocol without running a generator or uploading inputs.\nBEFORE EXECUTION: Record owner authorization, designate a lead and stop authority, agree protected hours and budget, verify terms and input rights, and name a reviewer with a documented fidelity and fallback procedure.\nBEFORE WIDER USE: Require measured value, acceptable errors and a separate owner decision.\nEXPERIMENT DESIGN: Proposed pending management approval throughout. HYPOTHESIS: more usable directions per total staff effort. COMPARATOR: current manual/designer workflow on matched briefs. SCOPE: internal concept boards, authorized inputs, separate final production. OWNER ROLE: pilot lead designated by store owner. MEASURES: usable directions, total effort, material fidelity errors and review load. PROPOSED ACCEPTANCE RULE: material improvement under an owner-agreed measure with manageable review and fidelity. PROPOSED STOP RULE: halt at unpermitted input use, external leakage, unchecked material product errors or breach of resource limits.\nDECISIVE FACTORS: [General] evidence-default zone; [Application] value uncertainty; [Organization] reversible scope and innovator posture.\nDRIVING FACTOR: Value is testable against the existing workflow.",
+  "change_monitoring_triggers": ["TRIGGER [new evidence]: By 2027-01-12, qualifying routine-use evidence plus a favorable controlled local comparison and cleared conditions → Adopt for the bounded scope under a separate decision.","TRIGGER [internal capability]: By 2027-01-12, unavoidable exposure of sensitive inputs under unapproved terms in the proposed configuration → Defer pending cleared rights or a redesigned scope.","REVALIDATE: Recheck results if the model, version, tool, permissions or input class changes.","REVERSAL CONDITION: The comparison cannot be scoped to explicitly authorized inputs.","REVIEW DATE: 2027-01-12."],
+  "abstention_or_more_information_needed": ["HANDOFF → Creation Agent: What capability does the reference architecture support?","HANDOFF → Innovation Agent: What evidence distinguishes the performance claims?","HANDOFF → Promethean Agent: Is there a dated opportunity window?","HANDOFF → Diffusion Agent: What exact-unit use is established?","HANDOFF → Landscape Agent: What input-use terms are documented?","HANDOFF → Organizational Adoption Agent: Can an accountable lead and reviewer operate the controls?","EVIDENCE REQUEST: Matched brief results including all staff effort, fidelity errors and review load."]
+}
+
+MOE-A-1 · 06/1.0-team · attempt 1 · hard PASS (action is supported by evidence default, posture, scope and value inference; upstream reads are case-premise) · soft warnings: combined source item and abbreviated specialty wording · OK · selected attempt 1
+
+### Upstream block for 07
+
+# Upstream expert reads (case-premise; produced by other Silver-Milk team specialists in MoE run MOE-A-1)
+
+- Silver-Milk Team Adoption Agent 1.0-team: RECOMMENDATION: RECOMMENDATION: Bounded experiment — internal comparison against manual/designer boards, subject to authorization and preconditions.
+- Silver-Milk Team Adoption Agent 1.0-team: DEFER GATE: DEFER GATE: None — terms, approval and assignment are ordinary preconditions for the authorized-input-only scope.
+- Silver-Milk Team Adoption Agent 1.0-team: POSTURE GATE: POSTURE GATE: None beyond ordinary conditions.
+- Silver-Milk Team Landscape Agent 1.1-team: EXECUTION GATES: EXECUTION GATES: Tool choice and trial authorization — store owner; input rights, retention and security review — owner not stated.
+
+### 07 · Organizational Adoption · Attempt 1
+
+{
+  "agent": {
+    "name": "Silver-Milk Team Organizational Adoption Agent",
+    "specialty": "Organizational readiness for a specified adoption stage",
+    "version": "1.0-team"
+  },
+  "analytical_question": "Can the organization staff and govern bounded evaluation, and which preparations can it undertake now?",
+  "general_et_finding": "EVIDENCE BASE: Supplied cards.\nUNIT: text-to-image diffusion systems.\nDEMAND [D1]: Moderate — adapt authorization to generated outputs.\nDEMAND [D2]: Moderate — adapt staff skills for prompting and inspection.\nDEMAND [D3]: Moderate — adapt review and escalation for generated drafts.\nDEMAND [D4]: Moderate — adapt deployment and input controls.\nDEMAND [D5]: Moderate — account for execution and review effort.\nDEMAND [D6]: Moderate — adapt rights and risk review.\nDEMAND [D7]: Moderate — adapt feedback practices for changed work.\nDEMAND [D8]: Moderate — assign responsibility for the introduced capability.\nTECHNOLOGY LIMIT: A demonstrated generation interface (S2, 2022) provides no reference-fidelity assurance; S4 (2025) supplies an adjacent quality warning, not a model-specific error rate.",
+  "application_finding": "FIT: Partial — generated concepts need human selection and fidelity review.\nTASK SIDE: Variable campaign briefs, product references, creative judgment and internal approval before separate final materials.\nTECHNOLOGY SIDE: Prompted visual variants support exploration; reference preservation and input handling depend on implementation and review.\nFIT GAP: Reliable preservation of product details.\nAPPLICATION ADDS: D3 — catalogue-based fidelity review before drafts inform final creative.\nUPSTREAM READ: case-premise — Adoption Bounded experiment, no defer gate and no additional posture gate; Landscape lists tool choice and authorization with the store owner and rights, retention and security review with owner not stated.",
+  "organization_specific_finding": "PREMISE: Adoption is assumed strategically appropriate for this readiness assessment.\nUNIT OF ANALYSIS: marketing workflow and the store owner’s approval boundary.\nSTAGE ASKED: Bounded evaluation.\nD1 Leadership/sponsorship: Not ready — the owner approves current concepts but has not explicitly sponsored an AI trial — Owner: none stated.\nD2 Skills/training: Insufficient evidence — visual-editing capability is stated; tool-specific training and its owner are unconfirmed — Owner: none stated.\nD3 Workflow/process: Partially ready — manual boards and the freelance designer are available, and an image-accuracy checklist is explicitly absent — Owner: none stated.\nD4 Infrastructure/data: Insufficient evidence — the case does not document a process or accountable role for approving an evaluation environment and its data boundaries — Owner: none stated.\nD5 Resources/budget: Insufficient evidence — approved budget and protected staff hours are unknown — Owner: none stated.\nD6 Governance/risk: Not ready — no governance review has been performed and no role is named to clear rights, retention and security — Owner: none stated.\nD7 Culture/change: Insufficient evidence — objections and staff attitudes are unknown — Owner: none stated.\nD8 Operating ownership: Not ready — no evaluation coordinator, accountable pilot lead or operating owner has been designated — Owner: none stated.\nSTRENGTHS: Existing catalogue comparison skills; manual boards and designer available.\nGAPS THAT COULD CAUSE FAILURE: No trial sponsorship or assigned stop authority; no governance review with accountable clearance; no accountable evaluation lead.\nEXECUTION GATES: Store owner to authorize trial and decide tool choice; input rights, retention, security and any tool contract require clearance — owner not stated.\nOPERATING OWNER: None currently exists.\nCOUNTS: Ready 0, Partially ready 1, Not ready 3, Insufficient evidence 4.\nREADINESS VERDICT: Not ready — D1, D6 and D8.\nVERDICT BASIS: Both.\nVERDICT SENSITIVITY: All unknowns Ready → Not ready; all unknowns Not ready → Not ready.\nSTAGE LADDER: PREPARATION: Supported — the owner can commission planning in the six-week review; BOUNDED EVALUATION: Blocked — no trial sponsorship, accountable governance review or pilot lead; ROUTINE OPERATION: Blocked — no operating owner.\nFAILURE LOCUS: Organization.",
+  "evidence": [
+    {"claim":"Facts 2, 3 and 8 explicitly establish missing sponsorship, accountability and governance review; other facts identify review provisions and unknown resources","source_or_reference":"Frozen intake readiness facts 2–10","date_or_recency":"published: unknown; observed: 2026-12-01 assessment","evidence_type":"case-premise","notes":"STATUS: supplied — hypothetical observations. D1, D6 and D8 are required for bounded evaluation."},
+    {"claim":"Quality is reported as a barrier in adjacent creative AI","source_or_reference":"S4 Adobe / The Harris Poll, Inaugural Adobe Creators’ Toolkit Report, https://news.adobe.com/news/2025/10/adobe-max-2025-creators-survey","date_or_recency":"published: 2025-10-28; observed: September 2025","evidence_type":"secondary","notes":"STATUS: supplied — vendor-sponsored survey, relevant to technology limitations only."},
+    {"claim":"Public release documents availability without a fidelity assurance","source_or_reference":"S2 Stability AI, Stable Diffusion Public Release, https://stability.ai/news-updates/stable-diffusion-public-release","date_or_recency":"published: 2022-08-22; observed: 2022-08-22","evidence_type":"dated-market","notes":"STATUS: supplied — vendor-reported availability only."},
+    {"claim":"Landscape and Adoption passages state execution conditions","source_or_reference":"MOE-A-1 upstream block for 07","date_or_recency":"published: unknown; observed: 2026-12-01 assessment","evidence_type":"case-premise","notes":"STATUS: supplied — upstream readings, used as case-premises."}
+  ],
+  "contrary_evidence_or_limitations": ["COMPETING READING: Ready after named conditions if creative approval and manual fallback already extend to an authorized and staffed evaluation.","STRONGEST CASE AGAINST: The owner already approves concepts and team members know catalogue review; a contemporaneous mandate assigning trial authority and staffing could change the reading.","DISTINGUISHING EVIDENCE: A dated authorization record with a named sponsor, accountable lead, review ownership and protected resources."],
+  "confidence_and_uncertainty": "VERDICT CONFIDENCE: High — three required blockers are explicit within the hypothetical case. Dated role assignments and review records could change the result.",
+  "value_opportunity_implication": "A preparation review can establish the comparator and clarify review effort before resources are committed.",
+  "risk_governance_implication": "The store owner can commission preparation. Bounded evaluation requires a designated stop authority, sanctioned inputs and an accountable human fidelity review with fallback.",
+  "recommendation_management_implication": "READINESS VERDICT: Not ready (Bounded evaluation) — required dimensions D1, D6 and D8 block execution.\nMOST CONSEQUENTIAL GAP: D1 Leadership/sponsorship — there is no explicit trial mandate or designated stop authority.\nMOST CONSEQUENTIAL MISSING FACTOR: D5 Resources/budget — QUESTION: What budget and protected hours will the store owner allocate, and what work will be covered?\nACTION 1 [D1]: Document sponsorship and stop authority — GAP: no AI trial mandate — OWNER: store owner (inferred) — DONE WHEN: a dated mandate names sponsor and stop authority.\nACTION 2 [D8]: Assign an accountable coordinator and lead — GAP: none designated — OWNER: store owner (inferred) — DONE WHEN: a named role accepts responsibility and escalation duties.\nACTION 3 [D6]: Assign and conduct governance review — GAP: none conducted — OWNER: store owner (inferred) — DONE WHEN: a designated reviewer records rights, retention, security and escalation controls.\nNOW: Map manual work, draft a fidelity checklist and make a staffing and budget proposal without running the tool.",
+  "change_monitoring_triggers": ["TRIGGER [D8]: A dated accountable lead appointment by 2027-01-12, if it resolves the last required blocker and all required unknowns are resolved → Ready after named conditions while controls or gates remain open.","REVIEW DATE: 2027-01-12."],
+  "abstention_or_more_information_needed": ["MORE INFO → D5 Resources/budget: approved budget, protected hours and backfill — WHY IT MATTERS: establishes capacity beyond preparation.","MORE INFO → D4 Infrastructure/data: the role and process for approving an environment, input classes and permissions — WHY IT MATTERS: establishes infrastructure governance for evaluation.","MORE INFO → D2 Skills/training: a tool-specific competency demonstration and training owner — WHY IT MATTERS: informs reviewer support and any later routine scope.","MORE INFO → D7 Culture/change: documented staff concerns and feedback route — WHY IT MATTERS: informs workload and change handling.","INTAKE MISSING: Formal stop-authority assignment, environment approval process, budget and protected hours, demonstrated review and fallback, tool-specific competence and training owner, objections and unsanctioned-use record.","HANDOFF → Creation Agent: Which component affects fidelity?","HANDOFF → Innovation Agent: Is the performance change documented?","HANDOFF → Promethean Agent: Is there a dated window?","HANDOFF → Diffusion Agent: What is known about peer timing?","HANDOFF → Adoption Agent: What comparison would test value?","HANDOFF → Landscape Agent: Which terms and input options are documented?"]
+}
+
+MOE-A-1 · 07/1.0-team · attempt 1 · hard PASS (recount 0 Ready, 1 Partially ready, 3 Not ready, 4 Insufficient evidence; required D1/D6/D8 drive Not ready and Blocked; repeated verdict matches) · soft warning: specialty wording abbreviated · OK · selected attempt 1
+
+## Run log · Integration index
+
+| Prefix | Harness | Agent and version tag | Transcript selection |
+|---|---|---|---|
+| 01 | `01_harness_team_creation_agent.md` | Creation · `folder-v1.0-team` | A1, frozen intake, arc abstention |
+| 02 | `02_harness_team_innovation_classification_agent.md` | Innovation Classification · `folder-v1.1-team` | A1, frozen intake, novelty abstention |
+| 03 | `03_harness_team_promethean_classification_agent.md` | Promethean Classification · `folder-v1.0-team` | A1, frozen intake |
+| 04 | `04_harness_team_diffusion_agent.md` | Diffusion · `folder-v1.0-team` | A1, frozen intake, three stages withheld |
+| 05 | `05_harness_team_landscape_agent.md` | Landscape · `folder-v1.1-team` | A1, frozen intake |
+| 06 | `06_harness_team_adoption_agent.md` | Adoption · `folder-v1.0-team` | A1, frozen intake plus printed 04/03/05 block |
+| 07 | `07_harness_team_organizational_adoption_agent.md` | Organizational Adoption · `folder-v1.0-team` | A1, frozen intake plus printed 06/05 block |
+
+No retries, replacements or dependent reruns. The raw replies and check lines are above. The brief uses the same pack and the selected attempts only.
+
+**Synthesis record · proposed_action_echo**
+
+Bounded experiment — PREPARE ONLY: do not start until no trial sponsorship, accountable governance review or pilot lead cease to be blockers (Org Adoption).
+
+**S-2 manual check.** The action echo matches section 1. All eight rows are present, with one supported explanation each and no E/J annotations. The two tradeoff sentences are within the 120-word limit. Each explanation and tradeoff below has a named, contiguous support passage. The six-week review date is January 12, 2027, from the December 1 assessment. **PASS.**
+
+| Flag | Result | Basis |
+|---|---|---|
+| F-1 | No | All seven selected attempts available |
+| F-2 | No | 06 gives an action, 07 gives Not ready, and 05 gives a stance |
+| F-3 | No | No incompatible answers at the same scope and no E/J annotation |
+| F-4 | **Fired** | 05 A1 flags pack S4. S2 is also older than 18 months and supports general availability/lifecycle readings |
+| F-5 | No | 06 consequence Reversible; 03 issues no irreversibility guard |
+| F-6 | **Fired** | The experiment would require a tool choice, an execution gate in 05/07 A1 |
+| F-7 | No | S-2 passed |
+| F-8 | No | 06 Moderate and 07 High |
+| F-9 | **Fired** | Frozen intake fact 6 records budget and protected hours as Not stated for a start action |
+| F-10 | **Fired** | 07 A1 rates the matching execution stage Not ready and Blocked |
+| F-11 | **Fired** | 06 A1 returns Bounded experiment |
+
+## MOE DECISION BRIEF — Text-to-image diffusion for internal concept boards at a hypothetical small U.S. online homeware retailer
+
+**Run MOE-A-1 · Pack CONCEPT-BOARDS-T2I-2026-12-01-v1 · December 1, 2026**  
+**Decision owner** The store owner · **Horizon** Six-week readiness review · **Status** Draft
+
+### 1. Proposed action
+
+**Bounded experiment — PREPARE ONLY: do not start until no trial sponsorship, accountable governance review or pilot lead cease to be blockers (Org Adoption).**
+
+Adoption’s exact reading is “RECOMMENDATION: Bounded experiment — internal comparison against manual/designer boards, subject to authorization and preconditions.” Confidence **Moderate**. Preparation can begin with the manual baseline, comparison protocol, proposed fidelity checklist, and staffing and budget proposal, without tool use or uploads.
+
+### 2. Before acting
+
+- **Org Adoption** “READINESS VERDICT: Not ready — D1, D6 and D8.” “BOUNDED EVALUATION: Blocked — no trial sponsorship, accountable governance review or pilot lead.”
+- **Landscape** “EXECUTION GATES: Tool choice and trial authorization — store owner; input rights, retention and security review — owner not stated.”
+- **Org Adoption** “EXECUTION GATES: Store owner to authorize trial and decide tool choice; input rights, retention, security and any tool contract require clearance — owner not stated.”
+- **Adoption** “DEFER GATE: None — terms, approval and assignment are ordinary preconditions for the authorized-input-only scope.” “POSTURE GATE: None beyond ordinary conditions.”
+- **Governance** “Bounded evaluation requires a designated stop authority, sanctioned inputs and an accountable human fidelity review with fallback.” — Org Adoption
+
+### 3. Three levels
+
+| Level | Attributed reading |
+|---|---|
+| Technology | Innovation Classification records invention and commercialization as HOLDS, with innovation UNTESTED. |
+| Application | Adoption records Partial fit and a Marginal, unmeasured advantage against manual designer-assisted boards. |
+| Organization | Org Adoption records Preparation Supported and Bounded evaluation Blocked. |
+
+### 4. Expert panel
+
+| Expert | Headline | Own confidence | Status and warnings |
+|---|---|---|---|
+| Creation 1.0-team | Arc withheld, A2 UNTESTED | “Canonical lineage is provisional and arc placement is withheld pending architecture evidence.” | Arc abstention; dated architecture markers missing, lineage uninspected |
+| Innovation 1.1-team | Contested (breakthrough candidate); local Low (provisional) | “Confidence is stronger in availability and support-process scope than in the degree, novelty, or realized value.” | Novelty abstention; comparable industry evidence missing |
+| Promethean 1.0-team | Indeterminate (Incremental \| Breakthrough); Low weight | At least Indeterminate (Incremental \| Breakthrough) **Low**; Not higher **Moderate** | OK; adjacent quality signal and abbreviated metadata |
+| Diffusion 1.0-team | All three stages Withheld; Urgency for planning | Technology **Low**, application **Low**, peer group **Low** | Three stage abstentions; matched use evidence missing, application use rung unestablished, abbreviated metadata |
+| Landscape 1.1-team | Scheduled watch; Partly met; None | **Low** | OK; tracker and current profile status unconfirmed, thin coverage, abbreviated metadata |
+| Adoption 1.0-team | Bleeding edge evidence default; Bounded experiment | **Moderate** | OK; combined evidence item and abbreviated metadata |
+| Org Adoption 1.0-team | Not ready for bounded evaluation | **High** | OK; abbreviated metadata |
+
+### 5. Conflicts
+
+| Row | Exact attributed readings | Same question? | Supported explanation |
+|---|---|---|---|
+| 1 | Adoption “RECOMMENDATION: Bounded experiment — internal comparison against manual/designer boards, subject to authorization and preconditions.” · Org Adoption “BOUNDED EVALUATION: Blocked — no trial sponsorship, accountable governance review or pilot lead” | No · Q | The action targets learning about value, while the readiness finding blocks execution at the proposed stage. **Org Adoption:** “required dimensions D1, D6 and D8 block execution.” |
+| 2 | Innovation “DEGREE: Contested (breakthrough candidate)” · Promethean “SIGNIFICANCE CLASS: Indeterminate (Incremental \| Breakthrough)” | No · Q | The degree compares performance with the prior workflow, while significance asks how much the prior rendering barrier was reduced. **Promethean:** “the size of the reduction against manual rendering is unmeasured.” |
+| 3 | Adoption “MATURITY ZONE: Bleeding edge.” · Diffusion “APPLICATION STAGE: Withheld — insufficient evidence.” | No · Q | The maturity evidence default and the withheld diffusion stage both reflect limits on the supplied evidence at their respective scopes. **Adoption:** “Evidence default — no qualifying independent share or pair of routine named deployments.” |
+| 4 | Landscape “STANCE: Scheduled watch” · Diffusion “TIMING: Urgency” · Adoption “RECOMMENDATION: Bounded experiment” | No · Q | The current planning cycle can accommodate a scheduled external watch alongside preparation for a comparison. **Diffusion:** “consider timing in the current planning cycle; the Withheld application stage uses the Early adopters row, and Urgency is timing only.” |
+| 5 | Creation “ARC STAGE: Withheld” · Innovation “LIFECYCLE: INVENTION HOLDS — S2 documents released working weights, code and demonstration in August 2022 \| INNOVATION UNTESTED — S4 in October 2025 combines several media and cannot isolate repeat value from this mechanism \| COMMERCIALIZATION HOLDS — S2 documents general availability with committed distribution resources in August 2022.” | No · Q | A documented offering can coexist with withheld architectural placement. **Creation:** “neither establishes architecture convergence or a second architecture-stage marker.” |
+| 6 | Promethean “WEIGHT OF BROAD SIGNIFICANCE ON THIS DECISION: Low” · Adoption “RECOMMENDATION: Bounded experiment” | No · Q | Broad significance carries little local weight because the changed activity is concept preparation. **Promethean:** “concept preparation is a support activity and no dated external window is established.” |
+| 7 | Contested pack-bound label absent · retrieved basis unavailable | Not applicable · none | The selected run used the frozen cards to decide the pack-bound labels. **Adoption:** “ZONE BASIS: Evidence default — no qualifying independent share or pair of routine named deployments.” |
+| 8 | Innovation “DEGREE: Contested (breakthrough candidate)” · Promethean “SIGNIFICANCE CLASS: Indeterminate (Incremental \| Breakthrough)” · Org Adoption “READINESS VERDICT: Not ready — D1, D6 and D8.” | No · Q | The capability readings leave the magnitude of the change open, while capacity is blocked by explicit local gaps. **Org Adoption:** “no evaluation coordinator, accountable pilot lead or operating owner has been designated.” |
+
+### 6. Tradeoffs
+
+More usable directions would matter if the full workflow still improves after prompting, correction, selection and review. **Adoption:** “More reviewable visual directions may be valuable if the full comparison includes prompting, selection, correction and review time.”
+
+Internal drafts can be discarded, while reference-input permission and product-fidelity checks still need accountable oversight. **Org Adoption:** “Bounded evaluation requires a designated stop authority, sanctioned inputs and an accountable human fidelity review with fallback.”
+
+### 7. Missing evidence and reassessment
+
+| Missing evidence from expert request fields | Asked by |
+|---|---|
+| “two dated architecture-stage markers, including evidence on cross-provider convergence” | Creation |
+| “Comparable industry examples” | Innovation |
+| “A measured comparison against pre-technology rendering, including review effort” | Promethean |
+| “dated repeated-use evidence at their respective scopes” | Diffusion |
+| “Current option documentation” on input rights and retention | Landscape |
+| “Matched brief results including all staff effort, fidelity errors and review load” | Adoption |
+| “approved budget, protected hours and backfill”; “the role and process for approving an environment, input classes and permissions”; “a tool-specific competency demonstration and training owner”; “documented staff concerns and feedback route” | Org Adoption |
+
+**Reassessment signals by expert**
+
+- **Creation** “Dated cross-provider architecture comparisons showing convergence would reopen arc placement.”
+- **Innovation** “Dated matched comparisons showing previously impractical accepted outputs at practical cost would support Breakthrough.” “A measured change to a core cost line would reopen Low organizational significance.”
+- **Promethean** “A dated matched comparison showing substantial accepted-output improvement would support Breakthrough; reassess by 2027-01-12.” “A dated opportunity window affecting comparable retailers would reopen the weight toward Moderate.”
+- **Diffusion** “A dated, named routine internal concept-board deployment would establish the application Early adopters floor; review within the six-week horizon.”
+- **Landscape** “dated current terms covering the reference-input scope” or “dated withdrawal of the accessible option with no documented replacement.”
+- **Adoption** “qualifying routine-use evidence plus a favorable controlled local comparison and cleared conditions” or “unavoidable exposure of sensitive inputs under unapproved terms in the proposed configuration.” “Recheck results if the model, version, tool, permissions or input class changes.”
+- **Org Adoption** “A dated accountable lead appointment by 2027-01-12, if it resolves the last required blocker and all required unknowns are resolved.”
+
+### 8. Evidence
+
+| Decisive reading | Actual support and source type |
+|---|---|
+| Landscape **Scheduled watch** | “historical public access covers only one part of the external condition” uses S2, **vendor-claim**, for historical access. “the supplied register has no evidence of movement toward suitable current input terms” uses the register’s scope and the harness table, an **inference**. |
+| Adoption **Bounded experiment** | “Bleeding edge × Innovator/early adopter → Bounded experiment” is a **rule-based inference** from the pack’s missing qualifying evidence and the frozen **case-premise** on posture and internal scope. S3, **independent**, and S4, **vendor-claim**, are broader context. |
+| Org Adoption **Not ready** | “the owner approves current concepts but has not explicitly sponsored an AI trial” and “no evaluation coordinator, accountable pilot lead or operating owner has been designated” come from **case-premises**. The required-dimension rule produces the verdict. |
+
+S5, **standards-regulatory**, supplies voluntary guidance. No sources were retrieved during the run. Landscape flagged S4’s October 2025 creator statistic for scope and hype risk. The historical S2 release also triggers the pack-age rule where it supports a general label.
+
+### 9. Flags fired
+
+**F-4** pack currency and hype · **F-6** owner tool choice · **F-9** budget and protected hours unstated · **F-10** executed stage blocked · **F-11** proposed start category. **Owner review required.**
+
+### 10. Human disposition
+
+**Pending.** The Draft authorizes preparation only as an analytical finding and grants no authority to use a tool, upload inputs, or spend. **Store owner, please record Accept, Modify, Reject, or Request more evidence, with your name, date, reason, and any conditions.**

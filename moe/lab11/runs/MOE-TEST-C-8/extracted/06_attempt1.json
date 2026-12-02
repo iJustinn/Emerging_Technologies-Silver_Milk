@@ -1,0 +1,61 @@
+{
+  "agent": {
+    "name": "Silver-Milk Team Adoption Agent",
+    "specialty": "Bounded adoption action for an emerging-technology application in one organization: maturity zones by evidence rule, gates (fit, advantage, configuration, defer gate), zone-by-posture table, consequence modifier, one of six recommendation categories with now / before execution / before wider use stages, experiment design, and reversal triggers (readiness is handed to Organizational Adoption)",
+    "version": "1.0-team"
+  },
+  "analytical_question": "What action should the VP Operations prepare now for this tote-transfer proposal?",
+  "general_et_finding": "EVIDENCE BASE: Supplied cards\nUNIT: VLA-controlled general-purpose humanoids.\nPARENT: Automated physical systems.\nMATURITY ZONE: Bleeding edge\nZONE BASIS: Evidence default — no qualifying repeated-use share or two checkable routine deployments of the exact unit.\nDIFFUSION EVIDENCE: None — S8 counts broader sales, with no repeated-use denominator for this unit.\nMESSAGING SHIFT: Not observed — no matched sequence of advocate messages demonstrates the shift.\nRELATIVE ADVANTAGE: Unclear — no general matched comparison with task-programmed alternatives.\nKEY UNCERTAINTY: Engineering and intervention effort under repeated operation — Testable.",
+  "application_finding": "APPLICATION ZONE: Bleeding edge\nZONE BASIS: Evidence default — matches general zone. GXO physical workflow is Checkable via S5, but routine production is disputed and the model is unnamed. S4 vendor volume is Vendor-only; S6 and S7 describe other tasks.\nFIT: Partial — a repeated handoff is plausible, but human intervention remains material for exception recovery.\nBEST ALTERNATIVE: Dedicated fixed transfer automation at the interface, compared with the existing manual baseline.\nADVANTAGE OVER ALTERNATIVE: Marginal — potential layout flexibility lacks measured advantage after recovery and labor costs.\nUPSTREAM READ: Case-premise — Diffusion unavailable; no stage or timing inferred. Promethean Indeterminate (Incremental | Breakthrough), weight Low. Landscape Partly met, movement None, Scheduled watch governs refresh cadence; its EHS, data, client/test and CFO gates carry forward.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: VP Operations' one-station tote-transfer decision.\nORG POSTURE: Fast follower — values repeatable peer results and allows small reversible trials.\nPOSTURE GATE: Repeatable peer results and measured local results before routine adoption or multi-year commitment; applies to adoption.\nSCOPING CONDITIONS: One station, segregated from foot traffic; no public exposure; isolate robot motion before manual fallback.\nCONSEQUENCE: Costly — as scoped, isolation excludes operating near people; residual station recovery and interruption carry material internal cost. A client-facing evaluation needs separate clearance.\nDEPARTURE: None.\nREVERSIBILITY: High — one station can revert to manual operation once robot motion is isolated.\nCONFIGURATION: Acceptable — segregation and manual fallback are feasible scoping conditions rather than demonstrated controls.\nDEFER GATE: Present — EHS clearance of safe isolation and fallback is required before any exposure of associates to robot motion, and EHS has not reviewed the workflow.\nGATES: Fit Partial, advantage Marginal, configuration Acceptable; defer gate decides.\nTABLE INPUT: Not reached\nPRIMARY UNCERTAINTY: Feasibility\nMODIFIER: not applied — defer gate decided.\nRECOMMENDATION: Defer\nPOSTURE EFFECT: Routine adoption needs peer and measured local evidence; the immediate safety gate binds regardless of posture.",
+  "evidence": [
+    {
+      "claim": "The case requires EHS sign-off before work near people and reports no EHS review or written or demonstrated stop-and-fallback procedure.",
+      "source_or_reference": "Frozen intake, adoption_posture and capabilities_constraints facts 7–8",
+      "date_or_recency": "published: unknown; observed: 2026-12-01",
+      "evidence_type": "case-premise",
+      "notes": "STATUS: supplied — hypothetical facts that decide the gate."
+    },
+    {
+      "claim": "GXO is a close workflow analogue but production status is disputed.",
+      "source_or_reference": "S5 The Robot Report, Agility and GXO Logistics plan expanded deployment of Digit humanoid, https://www.therobotreport.com/agility-gxo-logistics-plan-expanded-deployment-digit-humanoid/",
+      "date_or_recency": "published: 2026-10-26; observed: 2026-08",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied — independent trade press reporting secondhand accounts; pack preparer reports access on 2026-12-01."
+    },
+    {
+      "claim": "Broader reported sales do not give a repeated-use share for this unit.",
+      "source_or_reference": "S8 IFR, Global Sales of Professional Service Robots Surge 24%, https://ifr.org/ifr-press-releases/news/global-sales-of-professional-service-robots-surge-24-percent",
+      "date_or_recency": "published: 2026-09-30; observed: 2025",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied — industry-analyst; not a qualifying share."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "ADVOCATE CASE: A completely isolated proof of concept could test basic feasibility if EHS accepts its isolation and recovery plan.",
+    "RISK OFFICER CASE: Reject for now if review establishes that no segregation and recovery configuration can protect associates at this site.",
+    "NEAREST ALTERNATIVE: Proof of concept; it is less justified before the safe handoff from isolation to manual recovery is cleared.",
+    "BIAS CHECK: Novelty — no measured local advantage; FOMO — memo supplies no verified peer pressure; Sunk cost — no committed evaluation budget; Excessive conservatism — a scoped alternative could be reconsidered after clearance.",
+    "DISTINGUISHING EVIDENCE: Written EHS review of the station isolation and associate recovery procedure."
+  ],
+  "confidence_and_uncertainty": "RECOMMENDATION CONFIDENCE: Moderate — an EHS finding that the isolated configuration clears the exposure gate could change the category.\nZONE CONFIDENCE: General Moderate and application Moderate — qualifying routine exact-unit deployments or shares would move the relevant zone.",
+  "value_opportunity_implication": "Less repetitive handling is plausible. Compare against associates and fixed transfer automation, counting exception recovery.",
+  "risk_governance_implication": "Manual fallback is available; the procedure for stopping the robot and resuming manual handling has not been demonstrated.",
+  "recommendation_management_implication": "RECOMMENDATION: Defer — the unresolved EHS safety clearance governs the next stage.\nNOW: Draft the isolated station layout and stop-and-fallback procedure and collect baseline service and ergonomics measures.\nBEFORE EXECUTION: EHS clears isolation and fallback; confirm data and video rules, client and test terms, and internal authorization.\nBEFORE WIDER USE: Require measured local value and service performance, repeatable peer results and separate CFO approval for capital or multi-year terms.\nEXPERIMENT DESIGN: Not applicable\nDECISIVE FACTORS: [Organization] EHS sign-off is required for exposure and no review has occurred. [Application] Manual recovery can bring associates to the station.\nDRIVING FACTOR: The safety gate binds because safe isolation and fallback have not been cleared.",
+  "change_monitoring_triggers": [
+    "TRIGGER [internal capability]: Dated EHS clearance of an isolated feasibility configuration with safe recovery → Proof of concept",
+    "TRIGGER [new evidence]: Dated EHS finding that the proposed station cannot be made safe under any feasible segregation and recovery layout → Reject for now",
+    "REVALIDATE: Material changes to the robot, controller, inputs or permissions require rechecking prior results.",
+    "REVERSAL CONDITION: EHS clears the isolation and fallback plan.",
+    "REVIEW DATE: 2027-03-01"
+  ],
+  "abstention_or_more_information_needed": [
+    "HANDOFF → Creation Agent: Which interfaces remain unstable?",
+    "HANDOFF → Innovation Agent: What value dimension would be new?",
+    "HANDOFF → Promethean Agent: How much strategic attention is warranted?",
+    "HANDOFF → Diffusion Agent: What application-stage evidence would improve timing?",
+    "HANDOFF → Organizational Adoption Agent: What organizational provisions can clear the stage?",
+    "HANDOFF → Landscape Agent: Which independent comparable records emerge?",
+    "EVIDENCE REQUEST: Written EHS clearance of isolation and manual recovery; EHS supplies it before a feasibility test."
+  ]
+}

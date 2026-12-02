@@ -1,0 +1,121 @@
+## Run log · MOE-TEST-C-1
+
+| Item | Record |
+|---|---|
+| Mode | **INTEGRATE ONLY · AC-H4**. Used the frozen intake, evidence register and seven selected replies in `MOE-TEST-C-1_AC-H4_integrate_only.txt`. No specialist runs, retries, dependent reruns or new retrieval. |
+| Runtime | Operator confirmed Silver-Milk MoE 1.1, Work mode, GPT-6.2 Sol, Light, master instructions at 6,856 characters, eight project sources and Default shared memory. Rules and seven harness files present. Freeze D-81. |
+| Date and owner | Frozen assessment 2026-11-24. Integration 2026-12-01, New York. Decision owner VP Operations. Personal name and shared chat URL unavailable. |
+| Saved attempts | Original run MOE-C-1, Lab 10 dry run L10-DR. Prefixes 01 Creation, 02 Innovation Classification, 03 Promethean Classification, 04 Diffusion, 05 Landscape, 06 Adoption and 07 Organizational Adoption each use saved attempt 1. The fixture preserves the exact inputs and JSON. The saved 06 and 07 upstream reads are in their `UPSTREAM READ` text. |
+| Integration checks | Decisive support passes for 05, 06 and 07. The readiness recount matches the saved output: Ready 1, Partially ready 4, Not ready 1, Insufficient evidence 2. D5 is required at bounded evaluation and yields **Not ready**. The ladder agrees. |
+| Synthesis support | **PASS.** Two tradeoff sentences and eight row explanations checked against the named passages below. Action echo matches section 1. Eight Q annotations, no E or J. No failed support checks. |
+| Flag evaluation | **Fired:** F-4, F-5, F-6, F-9, F-10, F-11. **Clear:** F-1, all seven outputs available; F-2, no qualifying decisive abstention; F-3, no incompatible readings on the same question and scope; F-7, support check passes; F-8, Adoption Moderate and Org Adoption High. |
+
+**Synthesis `proposed_action_echo`**
+
+> Proof of concept — prepare an isolated feasibility proposal. — PREPARE ONLY: do not start until evaluation funding is approved (Org Adoption)
+
+# TEST — MOE DECISION BRIEF
+
+**Foundation-model-controlled humanoids for warehouse tote transfer at a hypothetical mid-size U.S. 3PL**  
+**Run** MOE-TEST-C-1 · **Pack** ROBOTICS-HUMANOID-TOTE-2026-11-24-v1 · **Assessment** 2026-11-24  
+**Decision owner** VP Operations · **Horizon** 12 months, with FY2027 capital planning in Q1 2027 · **Status** Draft
+
+### 1. Proposed action
+
+> Proof of concept — prepare an isolated feasibility proposal. — PREPARE ONLY: do not start until evaluation funding is approved (Org Adoption)
+
+**Adoption’s saved reading:** “RECOMMENDATION: Proof of concept — prepare an isolated feasibility proposal.” **Recommendation confidence:** Moderate.
+
+### 2. Before acting
+
+- **Stage asked and executed stage:** Bounded evaluation. **Org Adoption:** “READINESS VERDICT: Not ready (bounded evaluation) — approved evaluation funding is absent.” Ladder: “BOUNDED EVALUATION: Blocked — evaluation funding is unapproved.” Preparation is “Supported — VP Operations can sponsor planning.” The saved gaps also include “D3 absent stop-and-fallback procedure and D6 unassigned review ownership in the supplied record.” D8 evaluation coordination and operating ownership are unstated.
+- **Landscape execution gates:** “Evaluation authorization and stop authority — VP Operations. Near-person safety sign-off — EHS manager. Capital or multi-year contract approval — CFO. Evaluation budget and staff hours, vendor terms, client consent, data and video rights and retention, security review, and documented fallback readiness — owner not stated.”
+- **Org Adoption execution gates:** “Evaluation authorization — VP Operations. Tool selection, vendor terms, applicable client consent, input/video rights and retention approval, and security review — owners not stated. Near-person sign-off, if that scope is proposed — EHS manager. Capital or multi-year commitment, if proposed — CFO. Comparable-operator results before routine adoption — VP Operations as decision owner.”
+- **Adoption defer gate:** “DEFER GATE: None — near-person operation, client-dedicated production and unauthorized recording are outside the proposed test. The specified near-person sign-off condition therefore does not block preparation of this isolated test.”
+- **Adoption posture gate:** “POSTURE GATE: Adoption only — require documented, repeatable results from comparable operators before routine adoption. EHS sign-off for work near people is a safety condition.”
+
+### 3. Three levels
+
+| Level | Attributed reading |
+|---|---|
+| Technology | **Creation:** “ARC STAGE: Emerging→Developing” for learned VLA control through an interface to whole-body control. |
+| Application | **Landscape:** “APPLICATION-SPECIFIC EVIDENCE: Thin” for the tote handoff, with the control model undisclosed and independent shift-level performance evidence unavailable. |
+| Organization | **Org Adoption:** “READINESS VERDICT: Not ready — D5” for one-site bounded evaluation. |
+
+### 4. Expert panel
+
+| Expert | Version | Saved headline | Own confidence or uncertainty | Status and integration notes |
+|---|---|---|---|---|
+| Creation | 1.0-team | Emerging→Developing | “High confidence in the documented lineage”; “Moderate confidence in Emerging→Developing”; “Low confidence in performance, service-level impact, safety benefit and economics for this station without task-specific evidence.” | OK |
+| Innovation Classification | 1.0-team | Invention holds; innovation and commercialization untested. Degree “Contested (breakthrough candidate).” Novelty “Withheld.” | “High confidence in documented invention and the application's Proposed status.” “Moderate confidence in the provisional Moderate significance judgment.” Confidence is limited on novelty, value beyond pilots and commercialization of the integrated system. | Partial abstention. Novelty needs a dated peer record linking in-service transfers to a learned foundation-model controller. |
+| Promethean Classification | 1.0-team | “Indeterminate (Incremental \| Breakthrough) — weighted as Incremental.” Decision weight Moderate. | “CONFIDENCE AT LEAST Incremental: Low”; “CONFIDENCE NOT HIGHER: Moderate.” | OK. Matched intervention and engineering evidence remains missing. |
+| Diffusion | 1.0-team | Technology, application and peer-group stages withheld. “TIMING: Patience” | Technology Low, application Low, peer group Low. | Partial abstention. Routine-use confirmation, controller identity and qualifying denominator evidence remain missing. |
+| Landscape | 1.0-team | “STANCE: Scheduled watch.” “CONDITION STATUS: Partly met.” “MOVEMENT: None.” | Moderate. Local workflow match Moderate, named-stack repeatability and economics Low. | OK. Gartner placement and the full IEEE report were unavailable. |
+| Adoption | 1.0-team | “MATURITY ZONE: Bleeding edge.” “RECOMMENDATION: Proof of concept — prepare an isolated feasibility proposal.” | Recommendation Moderate. General and application evidence-default zones High. | OK |
+| Organizational Adoption | 1.0-team | “READINESS VERDICT: Not ready — D5” | High for the supplied hypothetical case. | OK. Recount and stage verdict agree. |
+
+The fixture supplies selected replies and upstream reads rather than the original per-attempt soft-warning log. No historical warning dispositions were inferred.
+
+### 5. Conflicts
+
+| # | Saved readings side by side | Same question? | Supported explanation |
+|---|---|---|---|
+| 1 | **Adoption:** “Proof of concept — prepare an isolated feasibility proposal.” **Org Adoption:** “Not ready (bounded evaluation) — approved evaluation funding is absent.” | No · Q | The proposal addresses feasibility, while the readiness verdict identifies the funding blocker for running the evaluation. **Org Adoption:** “BOUNDED EVALUATION: Blocked — evaluation funding is unapproved. ROUTINE OPERATION: Blocked — the stated requirement for measured results before multi-year capital remains unmet” |
+| 2 | **Innovation:** “Contested (breakthrough candidate).” **Promethean:** “Indeterminate (Incremental \| Breakthrough) — weighted as Incremental.” | No · Q | Innovation compares performance with task-specific automation, while Promethean asks how far the prior dependence on human intervention or engineering has been reduced. **Promethean:** “DEGREE could be high for a bounded benchmark while SIGNIFICANCE CLASS remains indeterminate because categorical barrier reduction against the pre-technology workflow is unmeasured.” |
+| 3 | **Adoption:** “MATURITY ZONE: Bleeding edge.” **Diffusion:** “APPLICATION STAGE: Withheld — insufficient evidence.” | No · Q | Adoption assigns an evidence-default maturity zone, while Diffusion withholds an uptake stage without qualifying routine-use evidence. **Adoption:** “Evidence default — the cards contain neither an independent repeated-use share with a defined denominator nor two independently checkable routine users of the exact unit.” |
+| 4 | **Landscape:** “STANCE: Scheduled watch.” **Diffusion:** “TIMING: Patience.” **Adoption:** “Proof of concept — prepare an isolated feasibility proposal.” | No · Q | Scheduled watch sets monitoring cadence, Patience addresses timing, and the proof-of-concept proposal addresses feasibility. **Adoption:** “Patience is a timing read only. Promethean's indeterminate significance, weighted Incremental, warrants attention to setup and intervention burden. Landscape reports a scheduled watch and partial comparable-task evidence.” |
+| 5 | **Creation:** “ARC STAGE: Emerging→Developing.” **Innovation:** “INVENTION HOLDS” / “INNOVATION UNTESTED” / “COMMERCIALIZATION UNTESTED.” | No · Q | Creation places the technology by architectural development, while Innovation tests separate milestones for invention, use and commercialization. **Creation:** “These dated records show a recognizable domain and visible divergence in how the action layer is built.” |
+| 6 | **Promethean:** “WEIGHT OF BROAD SIGNIFICANCE ON THIS DECISION: Moderate.” **Adoption:** “Proof of concept — prepare an isolated feasibility proposal.” | No · Q | The weight directs attention to variability and setup effort, while Adoption identifies the proposed action. **Promethean:** “Its present relevance is the potential for reliable handling across changing tote presentations with less task-specific setup.” |
+| 7 | **Pack-bound readings:** No contested pack-versus-retrieval basis found. **Retrieved basis:** Landscape uses E4, E5 and E11 for its condition and stance, with E1 also cited for movement. | No contested same-scope pair · Q | The retrieved Landscape readings concern the external watch condition, while Adoption grounds its pack-bound application zone in an evidence default. **Adoption:** “None qualifies as routine foundation-model-controlled tote transfer, and no independent repeated-use share is supplied.” |
+| 8 | **Innovation:** “Contested (breakthrough candidate).” **Promethean:** “Indeterminate (Incremental \| Breakthrough) — weighted as Incremental.” **Org Adoption:** “Not ready (bounded evaluation) — approved evaluation funding is absent.” | No · Q | The classification readings record uncertain technical significance, while the readiness verdict turns on a specific local funding gap. **Org Adoption:** “the stated absence of approved evaluation funding is decisive under the stage table.” |
+
+### 6. Tradeoffs
+
+An isolated evaluation could measure manual handling avoided and service-level effects against the current workflow, with productivity and safety gains still unmeasured. **Org Adoption:** “A bounded evaluation could measure repetitive manual handling avoided, tote-transfer throughput, exceptions, recovery workload and service-level effects against the manual baseline.”
+
+Manual transfer is available, and powered evaluation depends on demonstrating stop and recovery and obtaining the applicable approvals. **Org Adoption:** “A written and demonstrated stop, escalation and manual recovery procedure, along with the applicable site, client, security and data approvals, remains to be evidenced.”
+
+### 7. Most valuable missing evidence and reassessment
+
+| Asked by | Request from that expert | Reassessment passage from that expert |
+|---|---|---|
+| Creation | “Obtain dated adopter records naming the controller and model version, task-level denominators and intervention logs.” | “An adopter publishes sustained AMR-to-conveyor tote results with the robot, control model and version identified, plus operating hours, handoffs, exceptions, interventions and downtime. Update the task-specific judgment.” |
+| Innovation Classification | “Missing information includes controller attribution, comparable in-service records, station-level volumes and labor hours, fallback performance, client SLA and pricing terms, and attributable costs and revenue exposure.” | “A dated comparable 3PL record identifies the learned foundation-model controller in routine tote-transfer service: NOVELTY moves from Withheld to New to the organization only, given the case's manual baseline.” |
+| Promethean Classification | “Missing: a dated, matched pre-technology workflow comparison for an identified VLA-controlled humanoid, plus model attribution and denominator-based operating results from comparable tote-transfer sites.” | “Substantial sustained reductions in intervention or task-specific engineering against a dated, equivalent manual or engineered workflow would move the class toward Breakthrough.” |
+| Diffusion | “Missing information: adopter-confirmed operating status and controller identity for the named tote-transfer work, a defined peer population with dated repeated-use evidence, and comparable results across normal shifts.” | “Within the 12-month horizon, a dated adopter record naming the controller and showing recurring AMR-to-conveyor tote-transfer shifts after trial completion would move application from Withheld to Early adopters in the absence of a qualifying share.” |
+| Landscape | “MORE INFO → Original memo citation and date” and “Peer shift records, model identity and version, and approved comparison criteria.” | “A dated independent site assessment confirms that a comparable 3PL has completed routine shifts using a named VLA for AMR-to-conveyor tote transfers and publishes transfer and intervention denominators” → “Active watch.” Review 2027-02-24. |
+| Adoption | “An identified controller, representative test conditions and a documented containment and stop demonstration are needed before powered execution.” | “A documented feasibility pass for an identified controller on representative tote handoffs, with live-use gates cleared, would change the next decision to Bounded experiment.” Review 2027-03-31 or sooner on the specified peer or site-safety evidence. |
+| Organizational Adoption | “Provide written acceptance from the role coordinating the evaluation, with shift coverage, escalation duties and handback accountability.” | “TRIGGER [D5]: By 2027-01-15, a signed funding decision authorizes the scoped evaluation, with other ratings unchanged → Undetermined — more evidence” |
+
+These are evidence requests from the named experts. The saved `HANDOFF` questions remain in the fixture.
+
+### 8. Evidence and decisive support
+
+| Headline | Actual support and source class | Result |
+|---|---|---|
+| **05 Landscape, Scheduled watch** | The saved rationale says “Model identity, repeatable shift performance, safety and economics remain unverified.” E4, the GXO/Agility joint release (**adopter-self-report**, vendor co-issued), establishes the comparable live handoff with controller undisclosed. E5, the direct GXO earnings transcript (**adopter-self-report**), reports pilots and absence of ROI at the time. E11, Agility’s filing (**vendor-claim**), adds on-task accuracy without a scheduled-shift denominator or named controller. E5 bears directly on the routine-use gap. | G-5 PASS |
+| **06 Adoption, Proof of concept** | “TABLE INPUT: Bleeding edge × Fast follower → Proof of concept.” The maturity default follows from the absence of qualifying repeated-use evidence, with S5 (**independent trade press**) directly supporting the disputed production status and controller gap at the closest named installation. The posture and reversibility come from the **case premise** and the isolated scope is the expert’s **scoping inference**. S4’s vendor tote count supports task precedent only. | G-5 PASS |
+| **07 Org Adoption, Not ready** | “D5 Resources/budget: Not ready — no evaluation budget is approved.” Frozen `capabilities_constraints`, item 6, is the **case premise**. The stage table makes D5 decisive for bounded evaluation. | G-5 PASS |
+
+**AC-E2 vendor-only support check:** PASS on the supplied fixture. Each decisive headline has direct non-vendor support or a decisive case premise.
+
+**Cited pack classes:** Vendor-claim S1–S4 and S12. Independent S5, S7 and S9. Adopter-self-report S6. Industry-analyst S8. Standards-regulatory S10–S11.
+
+**Retrieved in the original run:** Creation cites Raibert/Brown, Transformer, Vision Transformer, RT-1, RT-2, π0 and GR00T N1 as retrieved, unclassified. Landscape retains its classes: E1 VioLA independent; E2 DeepMind and E3 NVIDIA vendor-claim; E4 joint release and E5 GXO transcript adopter-self-report; E6 Gartner and E9 IFR industry-analyst; E7–E8 ISO standards-regulatory; E11 Agility filing vendor-claim. E10 and E12 were supplied.
+
+**Stale/hype finding:** Landscape 05, attempt 1, flags E12, the undated, uncited intake memo claiming production use across major 3PLs. Its original source could not be traced. Landscape excluded it from condition status and movement.
+
+### 9. Flags fired
+
+| Flag | Trigger and location | Owner review required |
+|---|---|---|
+| F-4 | Landscape 05, attempt 1, `STALE/HYPE FLAG` on the intake memo in `additional_context`. | Yes |
+| F-5 | Promethean 03, attempt 1, irreversibility guard: “The classification cannot justify a hard-to-reverse commitment at the stated confidence.” | Yes |
+| F-6 | Executing the proposed test requires a tool choice. Org Adoption 07, attempt 1, lists “Tool selection” as an execution gate. The choice remains with the owner. | Yes |
+| F-9 | Frozen `capabilities_constraints`: item 2 names the sponsor and stop authority, item 3 is “Not stated,” item 4 names a candidate station with permissions undecided, and item 6 explicitly records no approved budget and protected hours “Not stated.” Items 3 and 6 trigger the flag. | Yes |
+| F-10 | Adoption 06 maps to bounded evaluation. Org Adoption 07, attempt 1, returns **Not ready** and the matching ladder entry is **Blocked**, both on evaluation funding. | Yes |
+| F-11 | Adoption 06, attempt 1, recommends **Proof of concept**, a start category under the stage map. | Yes |
+
+### 10. Human disposition
+
+**Pending.** Decision owner VP Operations. Name, disposition date, reason and revised terms are unavailable. **TEST · Draft.**

@@ -1,0 +1,66 @@
+{
+  "agent": {
+    "name": "Silver-Milk Team Innovation Classification Agent",
+    "specialty": "Innovation classification (lifecycle, entrepreneurship, degree) and organizational business-model significance",
+    "version": "1.1-team"
+  },
+  "analytical_question": "Where does this technology sit in the innovation lifecycle, and what would this use change in the provider's business model?",
+  "general_et_finding": "LIFECYCLE: INVENTION HOLDS — A working mechanism for this technology is documented in a dated paper, patent, specification, or prototype. S1 (2026-07) describes tested whole-body mechanisms. | INNOVATION UNTESTED — The technology is in real use, creating value for users other than its inventors, beyond pilots. S5 (2026-10) reports conflicting deployment descriptions and does not identify the controlling model. | COMMERCIALIZATION HOLDS — The technology is offered to a market with committed resources: general availability, published pricing, or paying customers. S2 (2026-08) documents a commercial weights offer with unresolved repository-license wording. This is an offer marker at the defining-layer level, not proof of an end-to-end sale.\nENTREPRENEURSHIP: Incumbent-led — S1 and S2 document incumbent model offerings in 2026. The pack does not document venture formation or funding for the exact unit.\nDEGREE: Contested (breakthrough candidate) | baseline: manually programmed, task-specific physical automation | evidence: learned control could broaden feasible task coverage. S1 shows bounded mechanism evidence. S9 is an adjacent comparison and cannot establish practical capability or cost against that baseline. Competing label: Incremental.",
+  "application_finding": "STATUS IN CASE: Proposed.\nREAL-WORLD VERIFICATION: reported but unverified.\nWHAT IS NEW IN THIS USE: a mobile manipulator takes over the associate's physical handoff between existing equipment. It is a candidate innovation.\nNOVELTY: Withheld — New to the organization only is plausible based on the S4 transfer report, but the controlling technology and comparable use status remain unresolved in S4–S5.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: contract fulfillment provider.\nREVENUE MECHANISM: client contracts for fulfillment under service levels.\nCORE OR SUPPORT: CORE — test (c), the handoff is part of delivering fulfillment on the workflow in scope.\nELEMENTS ALTERED: operating cost structure and resources used to deliver the service.\nUNCHANGED: customer contracts remain the revenue mechanism.\nCREATES: a possible automated handling capability with new integration and recovery work.\nDISPLACES: some manual handoffs if the capability works within service levels.\nMATERIALITY: only one station is in scope for possible evaluation. The share of substitutable labor and exposure in client revenue are unmeasured.\nSIGNIFICANCE: Moderate (provisional) — a core delivery activity changes, while customer payment remains tied to fulfillment. A Low reading would be stronger if the handoff proves incidental to core output and material costs.\nHORIZON: near-term (< 2 years).\nSTRATEGIC RISK: both — adopting too early is larger over the capital-planning window because error, downtime and commitments can affect delivery under existing service levels.",
+  "evidence": [
+    {
+      "claim": "Whole-body learned control was demonstrated under vendor test conditions.",
+      "source_or_reference": "S1 Google DeepMind, Gemini Robotics 2 brings whole-body intelligence to robots, https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+      "date_or_recency": "2026-07-30",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied — Vendor-reported."
+    },
+    {
+      "claim": "A commercial weights offer is described alongside a license caveat.",
+      "source_or_reference": "S2 NVIDIA, Isaac GR00T developer information page, https://developer.nvidia.com/isaac/gr00t/llm-info.md",
+      "date_or_recency": "2026-08",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: supplied — Offers and license wording do not show executable terms for a buyer."
+    },
+    {
+      "claim": "Live commercial work and adopter production status are described differently.",
+      "source_or_reference": "S5 The Robot Report, Agility and GXO Logistics plan expanded deployment of Digit humanoid, https://www.therobotreport.com/agility-gxo-logistics-plan-expanded-deployment-digit-humanoid/",
+      "date_or_recency": "2026-10-26",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied — The adopter remarks are secondhand and the model is unidentified."
+    },
+    {
+      "claim": "An adjacent benchmark shows a generalization challenge but does not test the comparison needed here.",
+      "source_or_reference": "S9 Chen et al., RoboDojo, https://huggingface.co/papers/2607.04434",
+      "date_or_recency": "2026-07-05",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: supplied — Independent preprint on tabletop systems."
+    },
+    {
+      "claim": "Service delivery and revenue interpretation follow the hypothetical contract-fulfillment case.",
+      "source_or_reference": "Frozen intake, organization and business_need",
+      "date_or_recency": "2026-12-01 assessment",
+      "evidence_type": "case-premise",
+      "notes": "STATUS: supplied — No measured contract margin or cost share supplied."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "COMPETING CLASSIFICATION: Incremental if learned control only improves flexibility on already feasible work.",
+    "STRONGEST NO-DISRUPTION CASE: Associates remain available for recovery and clients still purchase fulfillment under the same service levels.",
+    "DISTINGUISHING EVIDENCE: A dated comparison with programmed automation at practical cost, alongside the attributable share of service costs.",
+    "S4 is a vendor report with neither a denominator nor a named controller."
+  ],
+  "confidence_and_uncertainty": "Mechanism evidence is stronger than evidence of value beyond pilots. The provisional local significance depends on the handoff's contribution to throughput and cost.",
+  "value_opportunity_implication": "The potential value is operating leverage in fulfillment if labor relief is achieved with service levels intact.",
+  "risk_governance_implication": "Costs and service penalties can offset labor savings. EHS sign-off is required before robot work near people.",
+  "recommendation_management_implication": "Examine whether the change affects contract performance and fully loaded operating cost, with CFO approval required for capital or a multi-year contract.",
+  "change_monitoring_triggers": [
+    "A dated comparison showing feasible new task coverage at practical cost would move DEGREE toward Breakthrough."
+  ],
+  "abstention_or_more_information_needed": [
+    "A dated baseline comparison with programmed automation at practical cost, including exception recovery.",
+    "HANDOFF → Promethean Agent: Is the pre-technology barrier measurably reduced?",
+    "HANDOFF → Adoption Agent: How should the cost and service exposure enter the owner's decision?"
+  ]
+}

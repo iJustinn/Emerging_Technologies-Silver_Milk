@@ -1,0 +1,25 @@
+# MOE-TEST-C-5
+## AC-R1 upstream lines
+  unavailable line: Silver-Milk Team Diffusion Agent
+  10 upstream lines checked, 0 mismatches
+## AC-E3 quoted passages after the 07 output
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “READINESS VERDICT: Not ready — D5 has no approved evaluation budget”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “BOUNDED EVALUATION: Blocked — no approved evaluation budget”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “EXECUTION GATES: VP Operations authorization; EHS manager sign-off before work near people; client consent, evaluation t”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “READINESS VERDICT: Not ready — D5 has no approved evaluation budget”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “VERDICT CONFIDENCE: High”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “BOUNDED EVALUATION: Blocked — no approved evaluation budget”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “READINESS VERDICT: Not ready — D5 has no approved evaluation budget”
+  NOT FOUND (near Innovation): “INVENTION HOLDS,”
+  NOT FOUND (near Innovation): “INNOVATION UNTESTED,”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “READINESS VERDICT: Not ready — D5 has no approved evaluation budget”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “READINESS VERDICT: Not ready — D5 has no approved evaluation budget”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “The manual path exists, but stop and recovery have not been demonstrated”
+  FOUND ELSEWHERE (near Adoption, in ['Creation']): “Canonical original records are needed to establish predecessor dates and priority”
+  FOUND ELSEWHERE (near Creation, in ['Innovation']): “Comparable deployment records naming the controlling model are needed to resolve novelty”
+  FOUND ELSEWHERE (near Innovation, in ['Promethean']): “A matched comparison measuring actual reduction in task-specific engineering is missing”
+  FOUND ELSEWHERE (near Promethean, in ['Landscape']): “Attributable comparable production record: repeatability under a named controller could change the stance”
+  FOUND ELSEWHERE (near Landscape, in ['Adoption']): “Controller-specific repeatability against defined tote-transfer requirements from an independent evaluation; absence blo”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “dated designation of evaluation coordinator and permanent operating owner”
+  FOUND ELSEWHERE (near Adoption, in ['Org Adoption']): “a signed evaluation resource authorization closes D5 while D8 remains unknown → Undetermined — more evidence”
+  62 quotes checked, 2 not found verbatim in any selected output or the frozen intake

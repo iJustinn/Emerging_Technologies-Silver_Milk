@@ -1,0 +1,69 @@
+{
+  "agent": {
+    "name": "Silver-Milk Team Adoption Agent",
+    "specialty": "Bounded adoption action for an emerging-technology application in one organization: maturity zones by evidence rule, gates (fit, advantage, configuration, defer gate), zone-by-posture table, consequence modifier, one of six recommendation categories with now / before execution / before wider use stages, experiment design, and reversal triggers (readiness is handed to Organizational Adoption)",
+    "version": "1.0-team"
+  },
+  "analytical_question": "What bounded action should the store owner prepare and consider for internal concept boards?",
+  "general_et_finding": "EVIDENCE BASE: Supplied cards\nUNIT: Text-to-image diffusion models\nPARENT: Generative AI\nMATURITY ZONE: Bleeding edge\nZONE BASIS: Evidence default — no independent unit-specific repeated-use share or two checkable named routine users.\nDIFFUSION EVIDENCE: None — S3 is all AI and S4 is mixed-media creative generative AI.\nMESSAGING SHIFT: Not observed — the cards do not establish two dated advocate messages showing a shift for this unit.\nRELATIVE ADVANTAGE: Unclear — no comparable measurement in the pack.\nKEY UNCERTAINTY: Net quality-adjusted visual workflow effort — Testable.",
+  "application_finding": "APPLICATION ZONE: Bleeding edge\nZONE BASIS: Evidence default — no qualifying share or checkable named routine concept-board cases. Matches general zone.\nFIT: Partial — draft generation can serve visual exploration with material human selection and fidelity review.\nBEST ALTERNATIVE: Manual reference assembly with designer support.\nADVANTAGE OVER ALTERNATIVE: Marginal — plausible wider exploration, unmeasured after prompting, selection, correction and review.\nUPSTREAM READ: Case-premise. Diffusion withholds the application stage for lack of a qualifying share or named routine case and gives Urgency under the fallback, for timing only. Promethean withholds the broad class and gives Low weight. Landscape gives Scheduled watch with Partly met and None, and identifies authorization, terms, retention and rights gates. These readings do not replace the action procedure.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: Store owner's decision on a limited internal concept-board comparison.\nORG POSTURE: Innovator/early adopter — stated leading-edge appetite for reversible internal experiments.\nPOSTURE GATE: None beyond ordinary conditions\nSCOPING CONDITIONS: Internal and discardable outputs; authorized inputs and environment only; human catalogue comparison with final assets separately authored and checked.\nCONSEQUENCE: Reversible — under those conditions draft work can be discarded and manual assembly resumed.\nDEPARTURE: None\nREVERSIBILITY: High — draft work can return to the current manual workflow within days, with input controls required before use.\nCONFIGURATION: Acceptable — internal drafts are isolated from publication.\nDEFER GATE: None — selection, permissions checks with no uploads beforehand, and trial authorization are ordinary preconditions here.\nGATES: Fit is Partial, advantage Marginal, configuration Acceptable, no Defer gate; table applies.\nTABLE INPUT: Bleeding edge × Innovator/early adopter → Bounded experiment\nPRIMARY UNCERTAINTY: Value — the question is whether acceptable reviewed boards have enough net benefit against the existing workflow.\nMODIFIER: not applied — consequence is Reversible as scoped.\nRECOMMENDATION: Bounded experiment\nPOSTURE EFFECT: On the same application default, a fast follower would get Proof of concept and a conservative adopter Monitor. All retain the permission boundary.",
+  "evidence": [
+    {
+      "claim": "Scoped work is internal, discardable and compared with a manual/designer process",
+      "source_or_reference": "Frozen intake, risk_consequence_context, business_need and adoption_posture",
+      "date_or_recency": "published: unknown; observed: 2026-12-01 case assumptions",
+      "evidence_type": "case-premise",
+      "notes": "STATUS: supplied. Drives scoping, posture and primary uncertainty."
+    },
+    {
+      "claim": "Broad business AI measure is not a repeated-use measure for the unit or task",
+      "source_or_reference": "S3, U.S. Census Bureau, AI Use at U.S. Businesses, https://www.census.gov/library/stories/2026/05/ai-use-businesses.html",
+      "date_or_recency": "published: 2026-05-26; observed: 2025-12-14 to 2026-05-03",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied. Team access recorded 2026-11-10. Independent, wider population and technology category."
+    },
+    {
+      "claim": "Creator survey provides no qualifying zone share or named routine boards",
+      "source_or_reference": "S4, Adobe / The Harris Poll, Inaugural Adobe Creators' Toolkit Report, https://news.adobe.com/news/2025/10/adobe-max-2025-creators-survey",
+      "date_or_recency": "published: 2025-10-28; observed: 2025-09",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied. Team access recorded 2026-11-03. Vendor-sponsored and mixed category."
+    },
+    {
+      "claim": "External timing, weight and stance are upstream premises",
+      "source_or_reference": "MOE-A-4 upstream block for 06",
+      "date_or_recency": "published: unknown; observed: 2026-12-01",
+      "evidence_type": "case-premise",
+      "notes": "STATUS: supplied. No upstream label is re-derived or used as market proof."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "ADVOCATE CASE: If two independently checkable cases establish routine use and comparable value, a leading-edge application could justify Adopt under the table.",
+    "RISK OFFICER CASE: A feasibility-only Proof of concept is more defensible if usable boards cannot be produced after fidelity review.",
+    "NEAREST ALTERNATIVE: Proof of concept — the case frames the uncertainty as worth against the existing process, beyond image-generation feasibility alone.",
+    "BIAS CHECK: Novelty could inflate perceived benefit; FOMO not evidenced, no closing window; Sunk cost not evidenced, no spend reported; Excessive conservatism would require external peer proof merely to draft a protocol.",
+    "DISTINGUISHING EVIDENCE: Same-brief boards and records of total person-time, usable directions, corrections and fidelity failures."
+  ],
+  "confidence_and_uncertainty": "RECOMMENDATION CONFIDENCE: Moderate — the table follows from the fixed evidence default and reversible scope, while task value remains unmeasured.\nZONE CONFIDENCE: General Low; application Low. A qualifying independent share or two checkable routine cases at the relevant level would change the zone.",
+  "value_opportunity_implication": "Compare usable creative directions and total staff and designer effort against the manual workflow. No saving has been observed.",
+  "risk_governance_implication": "Keep generated drafts internal and check product details against the catalogue. No tool run or upload occurs before specific authorization and cleared input-use conditions. Human review effectiveness remains to be demonstrated.",
+  "recommendation_management_implication": "RECOMMENDATION: Bounded experiment — prepare a proof-of-value comparison for the owner's authorization.\nNOW: Map the manual workflow, gather existing time records and draft the comparison protocol without running the tool.\nBEFORE EXECUTION: Name a sponsor, coordinator and reviewer; define approved input scope and environment, check applicable terms and rights, protect staff time and secure owner authorization.\nBEFORE WIDER USE: Require completed same-brief comparisons, acceptable fidelity and review evidence, and a separate owner decision.\nEXPERIMENT DESIGN: Proposed pending management approval. HYPOTHESIS: More useful visual directions for no greater total effort at acceptable fidelity. COMPARATOR: Existing manual/designer boards on the same briefs. SCOPE: Limited internal boards, no publication. OWNER ROLE: Owner-appointed pilot lead. MEASURES: Usable directions, total time including review, corrections and fidelity failures. PROPOSED ACCEPTANCE RULE: Document a worthwhile net gain with product-detail fidelity maintained under owner-approved criteria. PROPOSED STOP RULE: Stop if permissions fail, outputs leave scope, or review cannot reliably detect material misrepresentation.\nDECISIVE FACTORS: [Application] Evidence default and unmeasured comparative value; [Organization] aggressive posture for discardable internal drafts.\nDRIVING FACTOR: The bounded value question against the current workflow.",
+  "change_monitoring_triggers": [
+    "TRIGGER [maturity]: By 2027-01-12, two checkable routine-use cases for the application establish Leading edge, with gates and consequence unchanged → Adopt.",
+    "TRIGGER [new evidence]: By 2027-01-12, documented evidence shows a necessary input would create an uncleared difficult-to-reverse disclosure → Defer.",
+    "REVALIDATE: Recheck results after a material change to model, version, tools, permissions or inputs.",
+    "REVERSAL CONDITION: A documented blocking disclosure condition.",
+    "REVIEW DATE: 2027-01-12."
+  ],
+  "abstention_or_more_information_needed": [
+    "HANDOFF → Creation Agent: What mechanism limits detail fidelity?",
+    "HANDOFF → Innovation Agent: What comparative evidence bears on improvement?",
+    "HANDOFF → Promethean Agent: Does broader significance carry decision weight?",
+    "HANDOFF → Diffusion Agent: What timing follows from application-stage evidence?",
+    "HANDOFF → Organizational Adoption Agent: Can this retailer staff and govern the proposed bounded comparison?",
+    "HANDOFF → Landscape Agent: What independently documented use or terms could matter?",
+    "EVIDENCE REQUEST: Manual baseline effort and correction burden — blocks judging value; marketing staff and designer can supply records.",
+    "EVIDENCE REQUEST: Tool-specific input-use and retention terms — blocks execution; terms reviewer can supply the record."
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "agent": {
+    "name": "Silver-Milk Team Organizational Adoption Agent",
+    "specialty": "Organizational readiness for an emerging-technology application at the stage asked (preparation, bounded evaluation, routine operation): eight dimensions rated from case facts with owners, failed vs. absent vs. unknown kept apart, execution gates kept separate from readiness gaps, one verdict by table with a stage ladder, actions traced to gaps, and specific requests for missing evidence (adoption decisions are handed to the Adoption Agent)",
+    "version": "1.0-team"
+  },
+  "analytical_question": "Can this organization absorb, govern and sustain the application at the stage asked, and what would have to change?",
+  "general_et_finding": "EVIDENCE BASE: Supplied cards.\nUNIT: Learned whole-body humanoid action systems.\nDEMAND [D1]: Moderate — sponsors adapt authorization to a physical system.\nDEMAND [D2]: Moderate — operators adapt maintenance and supervision skills.\nDEMAND [D3]: High — autonomous physical actions require a specific stop and recovery provision.\nDEMAND [D4]: Moderate — sensing and compute must fit the operating environment.\nDEMAND [D5]: Moderate — commissioning and support consume resources.\nDEMAND [D6]: High — dynamically controlled movement requires assurance specific to that behavior.\nDEMAND [D7]: Moderate — roles adapt around physical automation.\nDEMAND [D8]: Moderate — ownership must cover controller and hardware changes.\nTECHNOLOGY LIMIT: Generalized manipulation under variation remains unreliable in reported whole-body tests (S1, July 2026).",
+  "application_finding": "FIT: Partial — human recovery remains necessary for transfer exceptions.\nTASK SIDE: Frequent handoffs synchronize AMRs and conveyors; tote variation, placement, and timing affect flow.\nTECHNOLOGY SIDE: Learned visual and motion control can support handling; reliable integration, exception handling and data configuration need task-specific evidence.\nFIT GAP: Repeatable exception detection and recovery at the handoff.\nAPPLICATION ADDS: D3 synchronization with moving equipment and the manual recovery path.\nUPSTREAM READ: Case-premise — 06 recommends Proof of concept, DEFER GATE None for the isolated scope, POSTURE GATE repeatable peer results before adoption only; 05 lists EHS, authorization, terms and permission gates.",
+  "organization_specific_finding": "PREMISE: Assume strategic appropriateness for the readiness assessment.\nUNIT OF ANALYSIS: One transfer station and site operations, EHS, IT and management.\nSTAGE ASKED: Bounded evaluation\nD1 Leadership/sponsorship: Ready — VP Operations sponsors and can stop the evaluation — Owner: VP Operations.\nD2 Skills/training: Partially ready — technicians maintain AMRs and conveyors and lack humanoid experience — Owner: none stated.\nD3 Workflow/process: Partially ready — manual transfer stays available, but a stop-and-fallback procedure has not been written or demonstrated — Owner: none stated.\nD4 Infrastructure/data: Partially ready — a station could be fenced or zoned and IT can provide network access — Owner: none stated.\nD5 Resources/budget: Not ready — no evaluation budget approved — Owner: none stated.\nD6 Governance/risk: Partially ready — EHS sign-off process applies near people; EHS has not reviewed humanoids and client contracts have not been reviewed — Owner: EHS manager for safety.\nD7 Culture/change: Partially ready — associates raised objections at a site meeting; job-displacement concerns are outstanding — Owner: none stated.\nD8 Operating ownership: Insufficient evidence — the coordinator and operating owner are Not stated — Owner: none stated.\nSTRENGTHS: Named sponsor and stop authority; manual transfer remains available; physical segregation is a prospective option.\nGAPS THAT COULD CAUSE FAILURE: No approved evaluation budget; no written or demonstrated stop-and-fallback procedure; station isolation is prospective.\nEXECUTION GATES: VP Operations authorization; EHS manager sign-off before work near people; client consent, evaluation terms and data/video permissions — clearance roles not stated; CFO approval for capital or multi-year terms if implicated.\nOPERATING OWNER: Not stated\nCOUNTS: Ready 1, Partially ready 5, Not ready 1, Insufficient evidence 1\nREADINESS VERDICT: Not ready — D5 has no approved evaluation budget.\nVERDICT BASIS: Both\nVERDICT SENSITIVITY: All unknowns Ready → Not ready; all unknowns Not ready → Not ready.\nSTAGE LADDER:\nPREPARATION: Supported — VP Operations can sponsor planning.\nBOUNDED EVALUATION: Blocked — no approved evaluation budget.\nROUTINE OPERATION: Blocked — no approved evaluation resources or demonstrated stop-and-fallback process.\nFAILURE LOCUS: Organization",
+  "evidence": [
+    {
+      "claim": "Sponsor, station constraints, absence of budget, and unrecorded ownership determine readiness ratings.",
+      "source_or_reference": "Frozen intake, capabilities_constraints facts 2–10",
+      "date_or_recency": "published: unknown; observed: 2026-12-01 hypothetical intake",
+      "evidence_type": "case-premise",
+      "notes": "STATUS: supplied; fact 6 records no approved evaluation budget and fact 3 leaves both owner roles unstated."
+    },
+    {
+      "claim": "Whole-body manipulation tests vary by presentation.",
+      "source_or_reference": "S1 Google DeepMind, Gemini Robotics 2 brings whole-body intelligence to robots, https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+      "date_or_recency": "published: 2026-07-30; observed: unknown",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: supplied; vendor-claim used in technology limit, not organizational ratings."
+    },
+    {
+      "claim": "Comparable field reporting does not establish controller identity or routine task dependability.",
+      "source_or_reference": "S5 The Robot Report, Agility and GXO Logistics plan expanded deployment of Digit humanoid, https://www.therobotreport.com/agility-gxo-logistics-plan-expanded-deployment-digit-humanoid/",
+      "date_or_recency": "published: 2026-10-26; observed: 2026-08 earnings call",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied; independent trade reporting; used to qualify task fit only."
+    },
+    {
+      "claim": "Adoption and Landscape signals and execution gates are upstream premises.",
+      "source_or_reference": "MOE-TEST-C-5 upstream block supplied before 07",
+      "date_or_recency": "published: unknown; observed: 2026-12-01 run",
+      "evidence_type": "case-premise",
+      "notes": "STATUS: supplied; no recommendation or landscape label re-derived."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "COMPETING READING: Supported for preparation given the named sponsor and available manual path.",
+    "STRONGEST CASE AGAINST: A dated, approved evaluation budget would remove the observed D5 blocker; ownership uncertainty would then affect the verdict.",
+    "DISTINGUISHING EVIDENCE: A dated budget authorization for the one-station evaluation with protected hours.",
+    "Current budget absence is explicit; absence of an operating owner is not stated."
+  ],
+  "confidence_and_uncertainty": "VERDICT CONFIDENCE: High — the hypothetical intake explicitly rules out an approved evaluation budget today; approval would change the verdict basis.",
+  "value_opportunity_implication": "A prepared baseline can document current handling effort and service outcomes before any proof of value.",
+  "risk_governance_implication": "VP Operations holds stop authority. EHS sign-off is required before work near people. The manual path exists, but stop and recovery have not been demonstrated.",
+  "recommendation_management_implication": "READINESS VERDICT: Not ready (Bounded evaluation) — D5 blocks the stage.\nMOST CONSEQUENTIAL GAP: D5 Resources/budget — the evaluation has no approved funding.\nMOST CONSEQUENTIAL MISSING FACTOR: D8 Operating ownership. QUESTION: Which roles coordinate the evaluation and own the workflow after handover?\nACTION 1 [D5]: Establish the evaluation resource provision — GAP: no approved budget — OWNER: VP Operations (inferred) — DONE WHEN: dated approval and protected hours are recorded.\nACTION 2 [D3]: Document and demonstrate stopping and manual recovery — GAP: no written or demonstrated procedure — OWNER: site general manager (inferred) — DONE WHEN: an observed drill records safe stopping and restoration of manual transfer.\nNOW: Map the manual path and identify the approvals and resources the one-station proposal would require.",
+  "change_monitoring_triggers": [
+    "TRIGGER [D5]: By 2027-03-01, a signed evaluation resource authorization closes D5 while D8 remains unknown → Undetermined — more evidence",
+    "REVIEW DATE: 2027-03-01."
+  ],
+  "abstention_or_more_information_needed": [
+    "MORE INFO → D8 Operating ownership: dated designation of evaluation coordinator and permanent operating owner — WHY IT MATTERS: ownership is required for bounded evaluation and would affect the verdict after D5 closes.",
+    "INTAKE MISSING: 3 coordinator and operating owner; 4 data/video-retention permissions; 6 protected hours and backfill; 9 training owner.",
+    "HANDOFF → Creation Agent: Which changes would require a different operating provision?",
+    "HANDOFF → Innovation Agent: Which baseline would clarify the operational effect?",
+    "HANDOFF → Promethean Agent: What does the barrier finding imply for attention?",
+    "HANDOFF → Diffusion Agent: What timing evidence is available?",
+    "HANDOFF → Adoption Agent: What feasibility evidence changes the action?",
+    "HANDOFF → Landscape Agent: Which external terms will require review?"
+  ]
+}

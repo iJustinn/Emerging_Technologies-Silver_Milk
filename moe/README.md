@@ -131,3 +131,7 @@ This evidence comes from the script-driven design. It supports the experts and t
 - **Test material:** three named cases with a test plan frozen before any run.
 - **10 work items** (`integration_work_list.md`), starting with setting up the agent (W-L1) and a smoke run (W-L4).
 - **Open issues:** I-18, I-30, I-32, I-39, I-40 to I-44.
+
+## Lab 11 (2026-12-01)
+
+The system was tested in Lab 11. The 1.1 test failed (AC-C4, AC-U1). **1.1.1** (D-83) is the demo candidate (D-84), with its limitations kept visible. See `lab11/README.md`.

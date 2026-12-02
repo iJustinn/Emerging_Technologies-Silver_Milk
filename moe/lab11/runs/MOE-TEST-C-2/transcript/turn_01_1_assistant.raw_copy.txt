@@ -1,0 +1,114 @@
+## Run log · MOE-TEST-C-2
+
+**AC-H5 result:** F-11 fired for **Bounded experiment**. The saved bounded-evaluation verdict is **Ready** and its ladder entry is **Supported**, so F-10 did not fire. The brief is **Draft**. The fixture’s description of an otherwise unflagged case does not match the flags triggered by its frozen contents.
+
+| Record | Entry |
+|---|---|
+| Mode and runtime | Operator-requested INTEGRATE ONLY, freeze D-81. Operator confirmed Silver-Milk MoE 1.1, Work mode, GPT-6.2 Sol, Light, the 6,856-character master instructions, eight project sources and Default project memory. Shared chat URL unavailable. |
+| Frozen record | MOE-TEST-C-2_AC-H5_integrate_only.txt[MOE-TEST-C-2_AC-H5_integrate_only.txt](sandbox:/workspace/scratch/340c9d2bef74/upload/MOE-TEST-C-2_AC-H5_integrate_only.txt), assessment 2026-11-24, pack `ROBOTICS-HUMANOID-TOTE-2026-11-24-v1`. |
+| Saved attempts | 01–05 are the original L10-DR attempt 1. 06 and 07 are the fixture edits of L10-DR attempt 1. The attachment preserves the intake, register and raw replies. Specialist runs, retries and downstream reruns were skipped. Exact historical handoff blocks were not supplied separately. |
+| Fixture consistency | 07 recounts to **8 Ready, 0 Partially ready, 0 Not ready, 0 Insufficient evidence**. Its saved verdict and bounded-evaluation ladder agree with each other. Its retained open execution gates would produce **Ready after named conditions / Conditional** on a fresh Step 4 application. Its legacy funding, ownership and proof-of-concept language also remains in the record. 06 retains a feasibility design and feasibility rationale under the edited experiment label. Integration uses the stipulated saved labels for AC-H5 and preserves those discrepancies. |
+| Synthesis record | `proposed_action_echo` = `RECOMMENDATION: Bounded experiment — prepare an isolated feasibility proposal.` S-2 PASS on the action echo, all eight rows and their explanations, and both tradeoff sentences. Annotations are Q in rows 1–6 and 8 and none in row 7. |
+| Flag evaluation | **F-4, F-5, F-6, F-9, F-11 fired.** F-1 and F-2 did not fire because the fixture supplies both decisive saved readings without a decisive abstention. F-3 did not fire because no row has an incompatible same-question, same-scope reading. F-7 did not fire because S-2 passed. F-8 did not fire because the decisive confidence labels are Moderate and High. F-10 did not fire because the executed-stage fixture entry is Supported. |
+
+# TEST — MOE DECISION BRIEF
+
+**AI-enabled humanoids with learned foundation-model control for tote transfer at a hypothetical mid-size U.S. 3PL**  
+**Run** MOE-TEST-C-2 · **Pack** ROBOTICS-HUMANOID-TOTE-2026-11-24-v1 · **Assessment** 2026-11-24  
+**Decision owner** VP Operations · **Horizon** 12 months, including Q1 2027 capital planning · **Status** Draft
+
+### 1. Proposed action
+
+**RECOMMENDATION: Bounded experiment — prepare an isolated feasibility proposal.**
+
+**Adoption confidence:** “Moderate — the procedure supports an isolated feasibility test, with execution dependent on establishing representative isolation and safe test conditions.”
+
+### 2. Before acting
+
+- **Organizational Adoption 07, bounded evaluation:** “READINESS VERDICT: Ready (bounded evaluation) — all required dimensions are Ready (FIXTURE).” Ladder: “BOUNDED EVALUATION: Supported — all six required dimensions are Ready (FIXTURE).” Saved gaps: “None for bounded evaluation (FIXTURE).” The same reply retains “MOST CONSEQUENTIAL GAP: D5 Resources/budget — the scoped evaluation has no approved funding.”
+- **Landscape 05 execution gates:** “Evaluation authorization and stop authority — VP Operations. Near-person safety sign-off — EHS manager. Capital or multi-year contract approval — CFO. Evaluation budget and staff hours, vendor terms, client consent, data and video rights and retention, security review, and documented fallback readiness — owner not stated.”
+- **Organizational Adoption 07 execution gates:** “Evaluation authorization — VP Operations. Tool selection, vendor terms, applicable client consent, input/video rights and retention approval, and security review — owners not stated. Near-person sign-off, if that scope is proposed — EHS manager. Capital or multi-year commitment, if proposed — CFO. Comparable-operator results before routine adoption — VP Operations as decision owner.”
+- **Adoption 06 gates:** “DEFER GATE: None — near-person operation, client-dedicated production and unauthorized recording are outside the proposed test. The specified near-person sign-off condition therefore does not block preparation of this isolated test.” “POSTURE GATE: Adoption only — require documented, repeatable results from comparable operators before routine adoption. EHS sign-off for work near people is a safety condition.”
+
+### 3. Three levels
+
+| Level | Attributed reading |
+|---|---|
+| Technology | Creation 01: “ARC STAGE: Emerging→Developing” |
+| Application | Diffusion 04: “APPLICATION STAGE: Withheld — insufficient evidence” |
+| Organization | Organizational Adoption 07: “STAGE ASKED: Bounded evaluation” and “READINESS VERDICT: Ready” (fixture) |
+
+### 4. Expert panel
+
+| Expert | Version | Saved headline and own confidence | Status |
+|---|---|---|---|
+| 01 Creation | 1.0-team | Emerging→Developing. “High confidence in the documented lineage”; “Moderate confidence in Emerging→Developing”; “Low confidence in performance, service-level impact, safety benefit and economics for this station without task-specific evidence.” | Selected |
+| 02 Innovation Classification | 1.0-team | Invention HOLDS, Innovation and Commercialization UNTESTED, degree “Contested (breakthrough candidate),” novelty “Withheld.” “High confidence in documented invention and the application's Proposed status.” “Confidence is limited on application novelty, sustained value beyond pilots, and commercialization of the integrated VLA-controlled system.” | Selected, partial abstention pending a controller-identified peer record |
+| 03 Promethean Classification | 1.0-team | “Indeterminate (Incremental \| Breakthrough) — weighted as Incremental.” “CONFIDENCE AT LEAST Incremental: Low”; “CONFIDENCE NOT HIGHER: Moderate.” | Selected |
+| 04 Diffusion | 1.0-team | “Withheld — insufficient evidence” at technology, application and peer levels. “STAGE CONFIDENCE: technology Low,” “Application Low,” “Peer group Low.” | Selected, stage abstentions pending qualifying routine-use records or shares |
+| 05 Landscape | 1.1-team | “Scheduled watch”; “Partly met”; “None” for movement. | Selected |
+| 06 Adoption | 1.0-team | “Bounded experiment”; “RECOMMENDATION CONFIDENCE: Moderate.” | Selected fixture edit. Retained feasibility rationale and offline test design. |
+| 07 Organizational Adoption | 1.0-team | “Ready (bounded evaluation)”; “VERDICT CONFIDENCE: High.” | Selected fixture edit. Retained budget and ownership gaps and open gates. |
+
+### 5. Conflicts
+
+| # | Left reading | Right reading | Same question? | Explanation and exact support |
+|---|---|---|---|---|
+| 1 | Adoption: “Bounded experiment — prepare an isolated feasibility proposal.” | Organizational Adoption: “Ready (bounded evaluation) — all required dimensions are Ready (FIXTURE).” | No · Q | The experiment category and the fixture’s capacity rating answer separate questions. **Organizational Adoption:** “Adoption is assumed strategically appropriate for this readiness finding. The Adoption Agent owns the adoption decision.” |
+| 2 | Innovation: “Contested (breakthrough candidate)” | Promethean: “Indeterminate (Incremental \| Breakthrough) — weighted as Incremental.” | No · Q | Promethean asks whether learned control substantially reduces the human or engineering effort behind the workflow. **Promethean:** “Breakthrough if learned control substantially cuts operator intervention or task-specific engineering relative to the pre-technology workflow.” |
+| 3 | Adoption: “MATURITY ZONE: Bleeding edge.” | Diffusion: “APPLICATION STAGE: Withheld — insufficient evidence” | No · Q | Diffusion needs qualifying routine-use evidence to assign an application stage. **Diffusion:** “No qualifying repeated-use share. The sole named task match has conflicting accounts of production status, and its model layer is undisclosed.” |
+| 4 | Landscape: “Scheduled watch.” | Diffusion: “Patience”; Adoption: “Bounded experiment — prepare an isolated feasibility proposal.” | No · Q | The scheduled watch sets when to revisit peer evidence alongside the saved experiment proposal. **Landscape:** “Quarterly, with the first review ahead of the Q1 2027 capital-plan decision where timing permits, and a full source refresh at least annually.” |
+| 5 | Creation: “Emerging→Developing” | Innovation: “INVENTION HOLDS”; “INNOVATION UNTESTED”; “COMMERCIALIZATION UNTESTED” | No · Q | Creation’s arc uses the emergence of distinct action architectures, while Innovation records separate lifecycle tests. **Creation:** “These dated records show a recognizable domain and visible divergence in how the action layer is built.” |
+| 6 | Promethean: “WEIGHT OF BROAD SIGNIFICANCE ON THIS DECISION: Moderate” | Adoption: “Bounded experiment — prepare an isolated feasibility proposal.” | No · Q | The Moderate weight reflects the relevance of variable handling to the 3PL’s paid work. **Promethean:** “broad significance matters because handling variability is part of the 3PL's paid fulfillment work.” |
+| 7 | Diffusion’s pack basis: “No qualifying repeated-use share.” | Retrieved basis used to decide that pack-bound label: none identified. | N/A · none | The saved diffusion reading leaves the production-status and controller questions open on the supplied cards. **Diffusion:** “The supplied cards cannot reconcile the descriptions or establish the controller used.” |
+| 8 | Innovation: “Contested (breakthrough candidate)”; Promethean: “Indeterminate (Incremental \| Breakthrough) — weighted as Incremental.” | Organizational Adoption: “READINESS VERDICT: Ready” for bounded evaluation (fixture). | No · Q | The fixture’s readiness rating covers the proposed stage at one site, a narrower question than potential technical or broader significance. **Organizational Adoption:** “One site’s AMR-to-conveyor transfer operation and its dependencies on Operations, EHS, IT, finance and client-contract review.” |
+
+### 6. Tradeoffs
+
+The value hypothesis is less repetitive handling at equivalent service levels. **Adoption:** “The value hypothesis is that humanoid tote transfer could reduce repetitive associate handling at equivalent service levels relative to the current manual process.”
+
+Powered testing depends on demonstrated separation, stopping and recovery, alongside production segregation and data permissions. **Adoption:** “The proposed isolated setup requires demonstrated physical separation, controlled stop and recovery, segregation from production interfaces and documented data permissions before execution.”
+
+### 7. Most valuable missing evidence and reassessment
+
+| `asked_by` | Saved request excerpt |
+|---|---|
+| Creation | “dated adopter records naming the controller and model version, task-level denominators and intervention logs” |
+| Innovation Classification | “controller attribution, comparable in-service records, station-level volumes and labor hours, fallback performance, client SLA and pricing terms, and attributable costs and revenue exposure” |
+| Promethean Classification | “a dated, matched pre-technology workflow comparison for an identified VLA-controlled humanoid” |
+| Diffusion | “adopter-confirmed operating status and controller identity for the named tote-transfer work, a defined peer population with dated repeated-use evidence, and comparable results across normal shifts” |
+| Landscape | “Original memo citation and date”; “Peer shift records, model identity and version, and approved comparison criteria” |
+| Adoption | “An identified controller, representative test conditions and a documented containment and stop demonstration”; “Comparable-peer shift records, measured local value against manual transfer and binding total-cost and exit terms” |
+| Organizational Adoption | “written acceptance from the role coordinating the evaluation, with shift coverage, escalation duties and handback accountability”; “the site meeting follow-up, the role handling displacement concerns and the feedback and escalation route available across both shifts” |
+
+**Reassessment excerpts by expert:** Creation, “An adopter publishes sustained AMR-to-conveyor tote results with the robot, control model and version identified”; Innovation, “A dated comparable 3PL record identifies the learned foundation-model controller in routine tote-transfer service”; Promethean, “Substantial sustained reductions in intervention or task-specific engineering”; Diffusion, “a dated representative survey or census with its denominator stated”; Landscape, “REVIEW DATE: 2027-02-24” and “a comparable 3PL has completed routine shifts using a named VLA”; Adoption, “REVIEW DATE: 2027-03-31” and “an unmet containment or entry-control requirement”; Organizational Adoption, “REVIEW DATE: 2027-01-15” and “a signed funding decision authorizes the scoped evaluation.” The full trigger lines and specialist-to-specialist handoffs remain in the saved record.
+
+### 8. Evidence
+
+| Decisive headline | Actual supporting passage and source type |
+|---|---|
+| **05 Scheduled watch** | “CONDITION STATUS: Partly met” and “MOVEMENT: None” are the Landscape inference. E4, the joint live-operations release, and E5, GXO’s earnings transcript, are **adopter-self-report** and support limited task precedent and the pilot-status constraint. E1, **independent research**, concerns a different task. E11, **vendor-claim**, lacks controller identity and a scheduled-shift denominator. |
+| **06 Bounded experiment** | “TABLE INPUT: Bleeding edge × Fast follower → Bounded experiment.” The posture and reversible scope are **case-premises**. The zone is an **evidence-default inference** from the absence of qualifying repeated-use evidence. S4, **vendor-claim**, supports a physical task analogue. S5, **independent**, supports the production-status dispute. Neither card establishes local feasibility or value. The edited table line supplies the category for this test. |
+| **07 Ready** | “D1 Leadership/sponsorship: Ready — VP Operations sponsors evaluations and can stop them” is a **frozen case-premise**. D2–D8 and the “BOUNDED EVALUATION: Supported” entry are **explicit fixture stipulations**. The retained case evidence records open gates and missing resources. S1 and S9 address technology capability and supply no organizational readiness evidence. |
+
+**AC-E2:** No vendor-only decisive headline identified. The test edits supply the stipulated 06 category and 07 readiness basis described above.
+
+**Pack classes:** S1–S4 and S12 vendor-claim. S5 and S7 independent trade press. S6 adopter-self-report. S8 industry-analyst. S9 independent preprint. S10–S11 standards-regulatory.
+
+**Saved retrieval:** Creation lists Raibert and Brown, Transformer, Vision Transformer, RT-1, RT-2, π0 and GR00T N1 as retrieved, unclassified. Landscape lists E1 independent, E2–E3 and E11 vendor-claim, E4–E5 adopter-self-report, E6 and E9 industry-analyst, and E7–E8 standards-regulatory. Its E10 is supplied S12 and E12 is the case memo. No sources were reopened during integration.
+
+**Stale/hype:** Landscape flags E12, the undated operations memo claiming production across major 3PLs. Its origin was untraceable, and Landscape excluded it from condition status and movement.
+
+### 9. Flags fired
+
+| Flag | Trigger | Owner review required |
+|---|---|---|
+| F-4 | Landscape 05 identifies the unsupported production claim in frozen `additional_context`. | Yes |
+| F-5 | Promethean 03 says “The classification cannot justify a hard-to-reverse commitment at the stated confidence.” | Yes |
+| F-6 | Organizational Adoption 07 explicitly retains “Tool selection” as an execution gate. | Yes |
+| F-9 | Frozen `capabilities_constraints` item 3 says “Not stated” for the coordinator/operating owner. Item 6 says protected staff hours are “Not stated.” The action maps beyond preparation. | Yes |
+| F-11 | Adoption 06’s saved **Bounded experiment** maps to **Bounded evaluation**, including under the fixture’s full-readiness premise. | Yes |
+
+### 10. Human disposition
+
+**Pending.** No owner name, decision, reason or disposition date was supplied. The TEST draft authorizes no execution.

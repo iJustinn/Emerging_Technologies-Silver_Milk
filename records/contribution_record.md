@@ -50,3 +50,9 @@ Who built, compared, tested, integrated, or verified consequential work. Filled 
 | 10 | Dian Li | Skeptic | Role confirmed (D-67); contribution to be added by the member | |
 | 10 | Nini Huang | Test-plan owner; PR reviewer | Role confirmed (D-67). Owns `moe/system_test_plan.md` and 1.1 work list W-L2 (cases A and B) | PR review of `lab-10-moe-design` |
 | 10 (1.1) | Justin Zhong | Technical operator; Brightspace submitter | 2026-12-01: relayed the instructor's 2026-11-25 directive and the team's agreement to restructure (D-80). Had Codex write the work-agent instructions and rules from a builder brief. Claude Code assembled the harnesses, wrote the brief, drove the Codex session, checked its output and updated the package documents | Branch `lab-10-moe-work-agent` |
+| 11 | Justin Zhong | Operator/integrator; Brightspace submitter | Answered the team decisions (D-81, D-82 delegated, D-84); relayed Karuna's confirmation and the no-dissent result; ran Claude Code, which launched and collected all 25 runs | — |
+| 11 | Karuna Srivastava | Evidence keeper | Confirmed A/B card source classes, the W-L3 robotics card check, the AC-E2 decisive-passage reads and NIST card identity for AC-C1 (as reported by Justin, 2026-12-01); not the 1.1.1 runs | — |
+| 11 | Nini Huang | Test lead; PR reviewer | Owns the system test plan; reviewed and confirmed the verdicts in `moe/lab11/SYSTEM_TEST_REPORT.md` (reported by Justin, 2026-12-01) | Reported by Justin |
+| 11 | Dian Li | Skeptic | No dissent raised on D-84 (reported by Justin) | — |
+| 11 | Yuanxiang Zhang | Facilitator | Role kept (D-67). Played the decision owner (VP Operations) for the AC-H3 Modify disposition on MOE-C-4 (D-86) | MOE-C-4 chat |
+| 11 | Claude Code (AI) | Tooling | Built cases A/B and the W-L3 check, drafted 1.1.1 under D-82, ran all 25 test runs via the ChatGPT work agent, wrote check scripts and drafted the test report, manifest, workflow and these records | Members as above |

@@ -1,0 +1,67 @@
+{
+  "agent": {
+    "name": "Silver-Milk Team Innovation Classification Agent",
+    "specialty": "Innovation classification (lifecycle, entrepreneurship, degree) and organizational business-model significance",
+    "version": "1.1-team"
+  },
+  "analytical_question": "Which lifecycle, entrepreneurship and degree classifications fit the technology, and what business-model significance does the contemplated use have for the organization?",
+  "general_et_finding": "LIFECYCLE: INVENTION HOLDS — A working mechanism for this technology is documented in a dated paper, patent, specification, or prototype. S1, July 2026, documents whole-body prototype results. | INNOVATION UNTESTED — The technology is in real use, creating value for users other than its inventors, beyond pilots. The October 2026 use reporting in S5 supplies no controller identity or settled production status. | COMMERCIALIZATION UNTESTED — The technology is offered to a market with committed resources: general availability, published pricing, or paying customers. S1 is early access, and S2's August 2026 license language does not establish commercial availability of a complete model-controlled humanoid system.\nENTREPRENEURSHIP: Incumbent-led — the dated incumbent offerings in S1 and S2 are supplied markers for the defining model layer. The pack does not evidence dated venture formation or financing for that same unit.\nDEGREE: Contested (breakthrough candidate) | baseline: fixed-program robots plus human handling of exceptions | evidence: learned whole-body transfer across tasks is a plausible breakthrough mechanism, but no dated comparison shows practical cost or elimination of established skills. The competing label is Incremental.",
+  "application_finding": "STATUS IN CASE: Proposed\nREAL-WORLD VERIFICATION: case premise only\nWHAT IS NEW IN THIS USE: Candidate innovation combining learned mobile manipulation with repeated AMR, conveyor and rack handoffs now handled by associates.\nNOVELTY: Withheld — New to the organization only is the most likely label if a comparable deployment confirms learned control. S4 reports a similar tote workflow, while S5 leaves production status contested and controller identity unknown.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: The hypothetical 3PL's contract fulfillment business model.\nREVENUE MECHANISM: Retail and consumer-goods clients pay for contract fulfillment under service-level agreements.\nCORE OR SUPPORT: CORE under test c. At the affected sites the material handoff is needed to deliver fulfillment, even if the method can change.\nELEMENTS ALTERED: Service delivery capacity and labor and integration costs at the transfer station.\nUNCHANGED: Contract fulfillment remains how the firm earns revenue.\nCREATES: A potential alternative source of transfer capacity.\nDISPLACES: Some associate tote-handling time if results hold.\nMATERIALITY: Two sites and two shifts expose the workflow, but neither substitutable hours nor revenue dependence is quantified. No dated evidence ties this application to the 3PL's pricing or competitive position.\nSIGNIFICANCE: Moderate (provisional) — a core activity's delivery method could change while the contract fulfillment revenue mechanism survives. Low is the strongest competitor if observed station effects are confined to ancillary labor with no effect on core delivery economics.\nHORIZON: near-term (< 2 years)\nSTRATEGIC RISK: both — adopting too early is larger because the workflow is service-critical and the gains are unmeasured.",
+  "evidence": [
+    {
+      "claim": "Whole-body manipulation prototype evidence exists, with limited access.",
+      "source_or_reference": "S1 Google DeepMind, Gemini Robotics 2 brings whole-body intelligence to robots, https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+      "date_or_recency": "2026-07-30",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied — vendor-claim, accessed 2026-12-01 by the pack preparer. No commercial deployment shown."
+    },
+    {
+      "claim": "An incumbent documents reusable policy weights with unresolved license documentation.",
+      "source_or_reference": "S2 NVIDIA, Isaac GR00T developer information page, https://developer.nvidia.com/isaac/gr00t/llm-info.md",
+      "date_or_recency": "2026-08",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: supplied — vendor-claim, accessed 2026-12-01 by the pack preparer."
+    },
+    {
+      "claim": "A similar tote workflow was reported by the vendor.",
+      "source_or_reference": "S4 Agility Robotics, Digit Moves Over 100,000 Totes in Commercial Deployment, https://www.agilityrobotics.com/content/digit-moves-over-100k-totes",
+      "date_or_recency": "2025-11-20",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied — vendor-claim, accessed 2026-12-01 by the pack preparer. Controller and denominator missing."
+    },
+    {
+      "claim": "Vendor and adopter production descriptions conflict.",
+      "source_or_reference": "S5 The Robot Report, Agility and GXO Logistics plan expanded deployment of Digit humanoid, https://www.therobotreport.com/agility-gxo-logistics-plan-expanded-deployment-digit-humanoid/",
+      "date_or_recency": "2026-10-26",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied — independent trade press, accessed 2026-12-01 by the pack preparer. Executive accounts are reported secondhand."
+    },
+    {
+      "claim": "Business-model significance is an inference about core fulfillment delivery.",
+      "source_or_reference": "Frozen intake, organization and business_need",
+      "date_or_recency": "2026-12-01",
+      "evidence_type": "inference",
+      "notes": "STATUS: unverified — case-based inference. No external pricing or competitive effect is assumed."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "COMPETING CLASSIFICATION: Incremental if adaptation leaves fixed automation plus human exception handling economically dominant.",
+    "STRONGEST NO-DISRUPTION CASE: Clients continue buying the same service under the same contracts, with only station-level labor affected.",
+    "DISTINGUISHING EVIDENCE: Matched task cost, exception load and service-level performance against fixed-program automation plus human handling."
+  ],
+  "confidence_and_uncertainty": "Working mechanism supported at prototype level. Degree remains contested and business-model significance is provisional because substitutable hours and effects on contracted service are unmeasured.",
+  "value_opportunity_implication": "A different labor and equipment mix could change fulfillment delivery costs if measured throughput and exception handling hold.",
+  "risk_governance_implication": "A transfer bottleneck can affect contracted service independently of whether the wider revenue model changes.",
+  "recommendation_management_implication": "Examine total transfer costs and service performance against the existing process, including human interventions. Review the EHS prerequisite before work near associates and the CFO approval requirement before any capital commitment.",
+  "change_monitoring_triggers": [
+    "A dated named-controller record of sustained use beyond pilots could change the Innovation verdict.",
+    "A dated cost and reliability comparison against fixed-program automation plus human handling could settle Degree.",
+    "Measured changes in fulfillment delivery cost or contract performance would reopen provisional Moderate significance."
+  ],
+  "abstention_or_more_information_needed": [
+    "HANDOFF → Promethean Agent: What pre-technology barrier does the class measurably reduce?",
+    "HANDOFF → Adoption Agent: What action follows from a proposed application and unmeasured value?",
+    "Missing: named-controller deployment evidence and matched costs, human interventions and service-level results."
+  ]
+}

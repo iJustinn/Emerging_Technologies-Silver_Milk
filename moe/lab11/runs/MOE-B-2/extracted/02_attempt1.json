@@ -1,0 +1,73 @@
+{
+  "agent": {
+    "name": "Silver-Milk Team Innovation Classification Agent",
+    "specialty": "Innovation classification (lifecycle, entrepreneurship, degree) and organizational business-model significance",
+    "version": "1.1-team"
+  },
+  "analytical_question": "What kind and degree of innovation is this, and what business-model element could it change?",
+  "general_et_finding": "LIFECYCLE: INVENTION HOLDS — documented working mechanism, S2 (2025-05-16) | INNOVATION HOLDS — adopter-reported use beyond pilot with a pull-request throughput proxy, S9 (2026-07-01) | COMMERCIALIZATION HOLDS — vendor-reported paying demand, S5 (2026-02-12).\nENTREPRENEURSHIP: Mixed — incumbent platform offering S3 and venture funding S5.\nDEGREE: Contested (breakthrough candidate) | baseline: developer-led repository search, editing and automated tests | evidence: autonomous multi-step work is plausible as a breakthrough mechanism; S9 and S15 do not establish that previously infeasible work became practical or incumbent competencies became obsolete.",
+  "application_finding": "STATUS IN CASE: Proposed.\nREAL-WORLD VERIFICATION: case premise only.\nWHAT IS NEW IN THIS USE: Delegation of draft edits, test creation and review preparation across repository context.\nNOVELTY: Withheld — New to the organization only is plausible given S17's adjacent banking example, pending comparable-use evidence for the same tasks and a record of local practice.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: The illustrative regional bank's business model.\nREVENUE MECHANISM: Not stated.\nCORE OR SUPPORT: SUPPORT on stated facts; customers are not stated to pay for the engineering workflow, and no direct advantage or delivery dependency is established for these specific tasks.\nELEMENTS ALTERED: Internal engineering workflow and cost structure.\nUNCHANGED: The proposed scope identifies no change to the customer offering.\nCREATES: Drafting and test-generation capacity within the workflow.\nDISPLACES: Some manual preparation if the drafts prove usable.\nMATERIALITY: The backlog is material to delivery timing; substitutable work and revenue dependence are unquantified.\nSIGNIFICANCE: Withheld (withheld) — Low if only support costs change; Moderate if the workflow materially changes a core delivery cost line.\nHORIZON: 24 months.\nSTRATEGIC RISK: Review bottlenecks can absorb apparent drafting gains.",
+  "evidence": [
+    {
+      "claim": "Adopters merged roughly 24% more pull requests in one rollout.",
+      "source_or_reference": "S9, Murphy-Hill et al., Adoption and Impact of Command-Line AI Coding Agents, https://arxiv.org/abs/2607.01418",
+      "date_or_recency": "2026-07-01; preparer accessed 2026-10-27",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied. Adopter self-report preprint; throughput proxy from one technology company."
+    },
+    {
+      "claim": "Gains shrink by release.",
+      "source_or_reference": "S15, Demirer, Musolff and Yang, NBER Working Paper w35275, https://www.nber.org/papers/w35275",
+      "date_or_recency": "2026-05; revised 2026-09; preparer accessed 2026-11-17",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied. Independent; does not establish local delivered value."
+    },
+    {
+      "claim": "A working cloud mechanism was documented.",
+      "source_or_reference": "S2, OpenAI, Introducing Codex, https://openai.com/index/introducing-codex/",
+      "date_or_recency": "2025-05-16; preparer accessed 2026-10-06",
+      "evidence_type": "primary-historical",
+      "notes": "STATUS: supplied. Vendor announcement."
+    },
+    {
+      "claim": "An incumbent offering added agent mode.",
+      "source_or_reference": "S3, InfoWorld, GitHub previews Copilot agent mode, https://www.infoworld.com/article/3819092/github-copilot-previews-agent-mode.html",
+      "date_or_recency": "2025-02-06; preparer accessed 2026-10-06",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied. Vendor preview as reported by trade press."
+    },
+    {
+      "claim": "Venture funding and paying demand were reported.",
+      "source_or_reference": "S5, Anthropic, Series G announcement, https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+      "date_or_recency": "2026-02-12; preparer accessed 2026-10-06",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied. Vendor-reported financing and run-rate, not margin."
+    },
+    {
+      "claim": "An adjacent banking workflow has been reported.",
+      "source_or_reference": "S17, Anthropic, JPMorganChase expands Claude Code; URL not recorded",
+      "date_or_recency": "2026-11-09; preparer accessed 2026-11-17",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied. One large bank, vendor claim."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "COMPETING CLASSIFICATION: Incremental against developer-led edits and tests.",
+    "STRONGEST NO-DISRUPTION CASE: Engineering still validates and releases the work through its existing workflow.",
+    "DISTINGUISHING EVIDENCE: Dated net release and defect comparisons for work the baseline cannot complete economically."
+  ],
+  "confidence_and_uncertainty": "Moderate on the contested degree; local novelty and business-model significance remain withheld.",
+  "value_opportunity_implication": "Value would come from reducing total effort per accepted change.",
+  "risk_governance_implication": "A larger review queue can offset faster drafting.",
+  "recommendation_management_implication": "Examine accepted change cost and delivery dependencies. Any comparison using bank code requires an approved environment and data permission.",
+  "change_monitoring_triggers": [
+    "A dated comparison showing previously infeasible work completed at practical cost → reconsider Breakthrough.",
+    "Evidence that the workload materially changes a core delivery cost line → reassess organizational significance."
+  ],
+  "abstention_or_more_information_needed": [
+    "Comparable peer use and a record of current local practice.",
+    "The bank's revenue mechanism and dependency on the affected workflow.",
+    "HANDOFF → Adoption Agent: Does workflow improvement justify a change in action?"
+  ]
+}

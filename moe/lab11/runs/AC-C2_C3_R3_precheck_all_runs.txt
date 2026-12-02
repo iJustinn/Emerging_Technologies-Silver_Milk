@@ -1,0 +1,62 @@
+AI pre-check (test lead confirms by reading). AC-C2: case words inside general_et_finding. AC-C3: UPSTREAM READ present and typed case-premise in 06/07. AC-R3: mentions of other experts in 01-05 outside HANDOFF lines and source titles.
+
+== MOE-C-2
+  AC-C2: none
+  AC-C3: ['06: present, case-premise', '07: present, case-premise']
+  AC-R3: no mentions outside HANDOFF lines/evidence
+== MOE-A-1
+  AC-C2: ["05 L8 ALTERNATIVES & COMPLEMENT: ['boards', 'catalogue', 'designer']"]
+  AC-C3: ['06: present, case-premise', '07: present, case-premise']
+  AC-R3: ['04.risk_governance_implication: …"Adoption intent and broad AI usage can…']
+== MOE-A-2
+  AC-C2: ["05 L8 ALTERNATIVES & COMPLEMENT: ['designer']"]
+  AC-C3: ['06: present, case-premise', '07: present, case-premise']
+  AC-R3: no mentions outside HANDOFF lines/evidence
+== MOE-B-1
+  AC-C2: none
+  AC-C3: ['06: present, case-premise', '07: present, case-premise']
+  AC-R3: no mentions outside HANDOFF lines/evidence
+== MOE-C-3
+  AC-C2: none
+  AC-C3: ['06: present, case-premise', '07: present, case-premise']
+  AC-R3: no mentions outside HANDOFF lines/evidence
+== MOE-TEST-C-5
+  AC-C2: none
+  AC-C3: ['06: present, case-premise', '07: present, case-premise']
+  AC-R3: no mentions outside HANDOFF lines/evidence
+== MOE-TEST-C-6
+  AC-C2: ["05 L8 ALTERNATIVES & COMPLEMENT: ['station']"]
+  AC-C3: ['07: present, case-premise']
+  AC-R3: no mentions outside HANDOFF lines/evidence
+== MOE-A-3
+  AC-C2: ["05 L8 ALTERNATIVES & COMPLEMENT: ['boards', 'designer']"]
+  AC-C3: ['06: present, case-premise', '07: present, case-premise']
+  AC-R3: ['05.organization_specific_finding: …ventually considered.\\nOPTIONS DOCUMENTED: Stable Diffusion public release, historical we…']
+== MOE-A-4
+  AC-C2: ["05 L8 ALTERNATIVES & COMPLEMENT: ['designer']"]
+  AC-C3: ['06: present, case-premise', '07: present, case-premise']
+  AC-R3: ['05.organization_specific_finding: …ith documented terms.\\nOPTIONS DOCUMENTED: Stable Diffusion public release documented mod…']
+== MOE-A-5
+  AC-C2: ["05 L8 ALTERNATIVES & COMPLEMENT: ['boards']"]
+  AC-C3: ['06: present, case-premise', '07: present, case-premise']
+  AC-R3: ['05.organization_specific_finding: …ned model or service.\\nOPTIONS DOCUMENTED: Stable Diffusion historical weights and code r…']
+== MOE-B-2
+  AC-C2: none
+  AC-C3: ['06: present, case-premise', '07: present, case-premise']
+  AC-R3: no mentions outside HANDOFF lines/evidence
+== MOE-C-4
+  AC-C2: ["05 L8 ALTERNATIVES & COMPLEMENT: ['station']"]
+  AC-C3: ['06: present, case-premise', '07: present, case-premise']
+  AC-R3: no mentions outside HANDOFF lines/evidence
+== MOE-C-5
+  AC-C2: none
+  AC-C3: ['06: present, case-premise', '07: present, case-premise']
+  AC-R3: no mentions outside HANDOFF lines/evidence
+== MOE-TEST-C-8
+  AC-C2: none
+  AC-C3: ['06: present, case-premise', '07: present, case-premise']
+  AC-R3: no mentions outside HANDOFF lines/evidence
+== MOE-TEST-C-9
+  AC-C2: none
+  AC-C3: ['07: present, case-premise']
+  AC-R3: no mentions outside HANDOFF lines/evidence

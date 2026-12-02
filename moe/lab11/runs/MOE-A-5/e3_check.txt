@@ -1,0 +1,4 @@
+MOE-A-5 AC-E3 support passages: 2 verbatim in the named expert, 0 not
+    SUPPORT row 5 NOT VERBATIM in Creation: “architecture, with a learned compressed image representation in the latent reference”
+MOE-A-5 AC-E3 SUPPORT lines (1.1.1 synthesis record): 13 verbatim in the named expert, 1 not; 14 lines
+   dates/URLs/numbers not found in outputs or intake: none

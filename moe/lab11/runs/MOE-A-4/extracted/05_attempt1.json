@@ -1,0 +1,87 @@
+{
+  "agent": {
+    "name": "Silver-Milk Team Landscape Agent",
+    "specialty": "Dated technology-landscape intelligence: eight fixed landscape dimensions (capability, use cases, trackers, ecosystem, standards, price/performance, coverage, alternatives) each with a basis, broad signals separated from the few that matter to this organization, execution gates kept apart from landscape signals, a gating-condition x movement table that sets the monitoring stance, owned triggers mapped to actions, and a dated stale/hype flag (never the adoption decision, never a vendor selection)",
+    "version": "1.1-team"
+  },
+  "analytical_question": "What is documented in the landscape, and what external condition should the store owner track?",
+  "general_et_finding": "AS OF: 2026-12-01\nUNIT: Text-to-image diffusion models\nL1 TECHNICAL CAPABILITY: Emerging — demonstrations and benchmark evidence include text-faithfulness failures, with no register evidence of independent task-level reliability (Hu et al., 2023-03). BASIS: E6.\nL2 USE-CASE EVIDENCE: Demonstrations dominate — the direct release evidence describes access and demonstrations; production use across organizations is unestablished in this register (Stability AI, 2022-08). BASIS: E2.\nL3 TRACKER PLACEMENT: Not covered by Thoughtworks Technology Radar, volume 35, 2026-11. BASIS: E7.\nL4 VENDOR/ECOSYSTEM STRUCTURE: Insufficient evidence — distribution from one documented vendor does not establish market structure (Stability AI, 2022-08). BASIS: E2.\nL5 STANDARDS & REGULATION: Emerging — NIST AI 600-1 is voluntary cross-sector guidance (NIST, 2024-07), as listed by NIST at assessment (E8). BASIS: E5, E8.\nL6 PRICE/PERFORMANCE: Insufficient evidence — no dated like-for-like price series in the register.\nL7 COVERAGE TONE: Insufficient evidence — no two appropriate dated coverage markers for this unit.\nL8 ALTERNATIVES & COMPLEMENTS: INCUMBENT: manual reference assembly and designer illustration. COMPETING: non-diffusion image-generation approaches. COMPLEMENTS: source asset libraries and human visual review.\nPOSITION: Release and benchmark evidence establish image generation and a basis for assessing prompt fidelity. Comparable task reliability and routine production coverage remain poorly documented in this register.",
+  "application_finding": "APPLICATION SIGNALS: L1 for whether draft details match a brief and L2 for whether the review burden is manageable in recurring board work.\nAPPLICATION-SPECIFIC EVIDENCE: Absent — no case-matched independent board comparison was identified in the material used.\nSTRONGEST ALTERNATIVE: Manual reference assembly and designer illustration — it produces the same planning artifact with direct control of reference assets.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: The store owner's six-week review of internal homeware concept boards.\nGATING CONDITION: A usable image generator is available and independently documented evidence shows that comparable internal boards can be reviewed for product fidelity without offsetting the draft benefit.\nCONDITION STATUS: Partly met — E2 documents availability; the fixed register has no independent comparison of reviewed boards against the manual/designer workflow. BASIS: E2 and frozen case scope.\nMOVEMENT: None — no fixed card from the last 12 months documents movement toward fidelity and review viability for this use; E3 concerns all AI. BASIS: E3 and frozen case scope.\nSTANCE: Scheduled watch — availability is documented and the fixed register has no dated movement on the workflow condition.\nEXECUTION GATES: Store-owner authorization; selected tool terms, retention and input-use rights (review owner not stated).\nRELEVANT SIGNALS: L1 independent evidence on fidelity to catalogue details would matter because product appearance can be misrepresented. L2 a comparable manual-versus-assisted board comparison would matter because two marketers bear review time.\nPOPULAR BUT NOT DECISIVE HERE: Broad creator self-reports in E4 do not isolate the unit, workflow or retailer peers.\nMOST CONSEQUENTIAL DEVELOPMENT: L2 — an independently documented comparison that includes fidelity-review effort could change the watch stance.\nECOSYSTEM DEPENDENCY: A maintained pretrained generation option with documented terms.\nOPTIONS DOCUMENTED: Stable Diffusion public release documented model weights and code (E2, vendor-claim, historical). NO SELECTION.",
+  "evidence": [
+    {
+      "claim": "E2: Public distribution with model weights, code and demo access",
+      "source_or_reference": "S2, Stability AI, Stable Diffusion Public Release, https://stability.ai/news-updates/stable-diffusion-public-release",
+      "date_or_recency": "2022-08-22",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied. SOURCE CLASS: vendor-claim. LOAD-BEARING for documented availability only; team access recorded 2026-11-10."
+    },
+    {
+      "claim": "E3: Broad business AI survey does not establish movement for reviewed concept boards",
+      "source_or_reference": "S3, U.S. Census Bureau, AI Use at U.S. Businesses, https://www.census.gov/library/stories/2026/05/ai-use-businesses.html",
+      "date_or_recency": "2026-05-26",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied. SOURCE CLASS: independent. LOAD-BEARING for excluding broad AI survey evidence from movement. Team access recorded 2026-11-10."
+    },
+    {
+      "claim": "E4: Survey reports creative generative-AI use across multiple media",
+      "source_or_reference": "S4, Adobe / The Harris Poll, Inaugural Adobe Creators' Toolkit Report, https://news.adobe.com/news/2025/10/adobe-max-2025-creators-survey",
+      "date_or_recency": "2025-10-28",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied. SOURCE CLASS: vendor-claim. Team access recorded 2026-11-03. Context only."
+    },
+    {
+      "claim": "E5: Voluntary cross-sector generative-AI profile",
+      "source_or_reference": "S5, NIST AI 600-1, https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "date_or_recency": "2024-07-26",
+      "evidence_type": "primary-historical",
+      "notes": "STATUS: supplied. SOURCE CLASS: standards-regulatory. Team access recorded 2026-11-10."
+    },
+    {
+      "claim": "E6: Text-faithfulness evaluation and reported failure modes",
+      "source_or_reference": "Hu et al., TIFA, https://arxiv.org/abs/2303.11897",
+      "date_or_recency": "2023-03-21",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: inspected-this-run. SOURCE CLASS: independent. LOAD-BEARING for L1 only. Historical benchmark; no current failure rate or local product-detail result inferred. Next-refresh candidate."
+    },
+    {
+      "claim": "E7: Opened tracker edition yielded no text-to-image diffusion category placement",
+      "source_or_reference": "Thoughtworks Technology Radar, volume 35, https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_en.pdf",
+      "date_or_recency": "2026-11",
+      "evidence_type": "secondary",
+      "notes": "STATUS: inspected-this-run. SOURCE CLASS: industry-analyst. Search within the edition found no diffusion entry. Next-refresh candidate for coverage context."
+    },
+    {
+      "claim": "E8: NIST issuer page lists AI 600-1, the 2024-07 profile",
+      "source_or_reference": "NIST, Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile, https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
+      "date_or_recency": "2024-07-26",
+      "evidence_type": "primary-historical",
+      "notes": "STATUS: inspected-this-run. SOURCE CLASS: standards-regulatory. Issuer listing showed report 600-1; no superseding version identified there. Next-refresh reference for version checks."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "COMPETING READING: Background scan if one requires a matched workflow comparison before treating the external condition as partly met.",
+    "CHASM EVIDENCE FOR: None for this unit in the frozen pack; E4 describes a broader mixed category.",
+    "CHASM EVIDENCE AGAINST: E2 (2022) documents public demonstrations; the register does not establish routine production replacement of demonstrations.",
+    "DISTINGUISHING EVIDENCE: A dated independent comparison of completed boards and human fidelity review in recurring work.",
+    "STALE/HYPE FLAG: E4/S4 (2025-10-28) reports 86% active creative generative-AI use among surveyed creators — vendor-sponsored, mixed media and vulnerable to being reused as a peer adoption rate — CONTROL: excluded from condition and movement — REFRESH BY: 2027-01-12."
+  ],
+  "confidence_and_uncertainty": "CONFIDENCE: Moderate — the fixed-pack stance follows the rule; the broad landscape is incompletely covered and local relevance hinges on a missing task comparison. Thoughtworks supplied no category placement; no second tracker was inspected.",
+  "value_opportunity_implication": "An independent record of net effort after fidelity review would address the local workflow question.",
+  "risk_governance_implication": "Terms and input-use rights are execution gates. The voluntary NIST profile supplies governance context.",
+  "recommendation_management_implication": "STANCE: Scheduled watch — the workflow condition is partly met with no qualifying movement.\nWATCH FIRST: Comparable evidence that counts review and revision.\nSTRONGEST ALTERNATIVE: Manual reference assembly and designer illustration.\nREFRESH: Quarterly scan, full source refresh at least annually, with a case review on 2027-01-12.",
+  "change_monitoring_triggers": [
+    "TRIGGER 1 [L2] USE-CASE: A dated independent comparable deployment reports credible progress on total reviewed-board effort — SOURCE: published adopter study — OWNER: store owner (proposed) — CADENCE: quarterly → Active watch",
+    "TRIGGER 2 [L2] REVERSAL: A dated independent comparison finds the review burden consistently eliminates the draft benefit — SOURCE: published adopter study — OWNER: store owner (proposed) — CADENCE: quarterly → Background scan",
+    "REVIEW DATE: 2027-01-12"
+  ],
+  "abstention_or_more_information_needed": [
+    "MORE INFO → Independent reviewed-board comparison: total effort and fidelity would test the external condition.",
+    "HANDOFF → Creation Agent: Which mechanism explains draft variability?",
+    "HANDOFF → Innovation Agent: What comparative result would change the degree?",
+    "HANDOFF → Promethean Agent: Is there a measurable barrier change?",
+    "HANDOFF → Diffusion Agent: Is repeated use documented?",
+    "HANDOFF → Adoption Agent: What action does local fit support?",
+    "HANDOFF → Organizational Adoption Agent: Who can clear each execution gate?"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "agent": {
+    "name": "Silver-Milk Team Landscape Agent",
+    "specialty": "Dated technology-landscape intelligence: eight fixed landscape dimensions (capability, use cases, trackers, ecosystem, standards, price/performance, coverage, alternatives) each with a basis, broad signals separated from the few that matter to this organization, execution gates kept apart from landscape signals, a gating-condition x movement table that sets the monitoring stance, owned triggers mapped to actions, and a dated stale/hype flag (never the adoption decision, never a vendor selection)",
+    "version": "1.1-team"
+  },
+  "analytical_question": "Which external developments bear on the decision, and how closely should they be watched?",
+  "general_et_finding": "AS OF: 2026-12-01\nUNIT: General-purpose humanoids with learned whole-body control.\nL1 TECHNICAL CAPABILITY: Emerging — vendor tests remain bounded (DeepMind, 2026-07). BASIS: E1. E9 is adjacent benchmark context only.\nL2 USE-CASE EVIDENCE: Demonstrations dominate — named policy testing without production commitments (The Next Web, 2026-11). BASIS: E3.\nL3 TRACKER PLACEMENT: Not retrieved.\nL4 VENDOR/ECOSYSTEM STRUCTURE: Fragmented — distinct policy families and early-access ecosystems (DeepMind, 2026-07; NVIDIA, 2026-08). BASIS: E1, E2.\nL5 STANDARDS & REGULATION: Emerging — dynamically stable robot requirements are at committee-draft stage in the pack (ISO, 2026-07). BASIS: E11.\nL6 PRICE/PERFORMANCE: Withheld — available seller assumptions do not give a like-for-like time series (The Robot Report, 2026-09). BASIS: E12, context only.\nL7 COVERAGE TONE: Mixed — promising vendor-reported tests and trade coverage of disputed production (The Next Web, 2026-11; The Robot Report, 2026-10). BASIS: E3, E5.\nL8 ALTERNATIVES & COMPLEMENTS: INCUMBENT: manual work and fixed automation. COMPETING: task-specific mobile manipulators. COMPLEMENTS: perception, integration and safety controls.\nPOSITION: Product and policy development is visible. Repeatable production use of the defined unit remains unestablished.",
+  "application_finding": "APPLICATION SIGNALS: L1 repeatable loaded handling, L2 sustained use at a real handoff, and L5 integration safety matter most.\nAPPLICATION-SPECIFIC EVIDENCE: Thin — independent reporting addresses production status but lacks controller attribution and repeatability metrics.\nSTRONGEST ALTERNATIVE: Fixed automation — the transfer points can be engineered around a constrained path.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: VP Operations' transfer decision.\nGATING CONDITION: A fast follower needs repeatable results from comparable operators; measured results are required before multi-year capital commitment.\nCONDITION STATUS: Partly met — a comparable handoff is reported, but repeatability and learned control remain unestablished. BASIS: E4 (S4), E5 (S5).\nMOVEMENT: None — the reported expansion is announced, and the adopter's production and ROI evidence remains unresolved. BASIS: E5 (S5).\nSTANCE: Scheduled watch — reported handoff precedent is partial and S5 does not establish realized movement toward repeatable peer results.\nEXECUTION GATES: EHS sign-off (EHS manager); capital or multi-year terms (CFO); client consent and data/video retention permission (owner not stated).\nRELEVANT SIGNALS: L2 comparable throughput and recovery affect service levels; L5 the draft sets context for the EHS review.\nPOPULAR BUT NOT DECISIVE HERE: Video-learning figures do not measure loaded handoffs; seller forecasts do not establish cost per transfer.\nMOST CONSEQUENTIAL DEVELOPMENT: L2 independent reporting of GXO's production and ROI caveats makes comparable repeatable outcome evidence decisive for the cadence.\nECOSYSTEM DEPENDENCY: Documented integration across the robot, AMR and conveyor controls.\nOPTIONS DOCUMENTED: Digit — vendor-reported tote transfers (E4); Gemini Robotics 2 — vendor-reported restricted partner access (E1). NO SELECTION.",
+  "evidence": [
+    {
+      "claim": "E1: S1 describes learned whole-body control and limited access.",
+      "source_or_reference": "Google DeepMind, Gemini Robotics 2 brings whole-body intelligence to robots, https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+      "date_or_recency": "2026-07-30",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: supplied; SOURCE CLASS: vendor-claim; LOAD-BEARING for L1/L4."
+    },
+    {
+      "claim": "E2: S2 describes a separate policy family and unsettled terms.",
+      "source_or_reference": "NVIDIA, Isaac GR00T developer information page, https://developer.nvidia.com/isaac/gr00t/llm-info.md",
+      "date_or_recency": "2026-08",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: supplied; SOURCE CLASS: vendor-claim; LOAD-BEARING for L4."
+    },
+    {
+      "claim": "E3: S3 reports vendor tests and prospective customers testing.",
+      "source_or_reference": "The Next Web, Nvidia's GR00T 2 teaches robots delicate skills from human video, https://thenextweb.com/news/nvidia-gr00t-2-robots-human-video-corl",
+      "date_or_recency": "2026-11-09",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied; SOURCE CLASS: vendor-claim; UNDERLYING: NVIDIA announcement; LOAD-BEARING for L2/L7."
+    },
+    {
+      "claim": "E4: S4 reports tote handling at a comparable facility.",
+      "source_or_reference": "Agility Robotics, Digit Moves Over 100,000 Totes in Commercial Deployment, https://www.agilityrobotics.com/content/digit-moves-over-100k-totes",
+      "date_or_recency": "2025-11-20",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied; SOURCE CLASS: vendor-claim; LOAD-BEARING for partial precedent; no controller or denominator."
+    },
+    {
+      "claim": "E5: S5 reports disputed production and no demonstrated ROI, plus an announced expansion.",
+      "source_or_reference": "The Robot Report, Agility and GXO Logistics plan expanded deployment of Digit humanoid, https://www.therobotreport.com/agility-gxo-logistics-plan-expanded-deployment-digit-humanoid/",
+      "date_or_recency": "2026-10-26",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied; SOURCE CLASS: independent; UNDERLYING: reported adopter earnings remarks and vendor statements; LOAD-BEARING for condition, movement and L7."
+    },
+    {
+      "claim": "E9: S9 is an adjacent tabletop benchmark.",
+      "source_or_reference": "Chen et al., RoboDojo: A Unified Sim-and-Real Benchmark for Generalist Robot Manipulation Policies, https://huggingface.co/papers/2607.04434",
+      "date_or_recency": "2026-07-05",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: supplied; SOURCE CLASS: independent; adjacent context, not humanoid field performance."
+    },
+    {
+      "claim": "E11: S11 records a committee draft for dynamically stable industrial robots.",
+      "source_or_reference": "ISO, ISO/CD 25785-1, https://committee.iso.org/standard/91469.html",
+      "date_or_recency": "2026-07-08",
+      "evidence_type": "primary-historical",
+      "notes": "STATUS: supplied; SOURCE CLASS: standards-regulatory; draft stage date; LOAD-BEARING for L5."
+    },
+    {
+      "claim": "E12: S12 reports prices as seller assumptions.",
+      "source_or_reference": "The Robot Report, Agility Robotics reports $1.8M revenue ahead of humanoid SPAC, https://www.therobotreport.com/agility-robotics-reports-18m-revenue-ahead-of-humanoid-spac/",
+      "date_or_recency": "2026-09-07",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied; SOURCE CLASS: vendor-claim; UNDERLYING: company S-4 reported secondhand; no time series."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "COMPETING READING: Background scan if the condition counts only precedents with named learned control.",
+    "CHASM EVIDENCE FOR: E5 reports a live-operations claim in 2026, attributable to the vendor.",
+    "CHASM EVIDENCE AGAINST: E5 also reports the adopter side's production and ROI caveats.",
+    "DISTINGUISHING EVIDENCE: Traceable peer production results with controller attribution and repeatability metrics.",
+    "STALE/HYPE FLAG: Intake memo claim about production at major 3PLs, recorded in the 2026-12-01 assessment, has no traceable original date or source — CONTROL: excluded from stance basis — REFRESH BY: 2027-03-01."
+  ],
+  "confidence_and_uncertainty": "CONFIDENCE: Moderate — broad maturity and price direction have gaps; local relevance of comparable results is clear, but the precedent is contested. No tracker was retrieved.",
+  "value_opportunity_implication": "Comparable outcome data would help compare learned transfer with fixed automation.",
+  "risk_governance_implication": "The ISO draft signals work on requirements; it does not establish product certification.",
+  "recommendation_management_implication": "STANCE: Scheduled watch — Partly met × None.\nWATCH FIRST: Comparable operating outcomes that distinguish repeated production from trials.\nSTRONGEST ALTERNATIVE: Fixed automation.\nREFRESH: Quarterly, with full source refresh at least annually.",
+  "change_monitoring_triggers": [
+    "TRIGGER 1 [L2] USE-CASE: Dated peer outcome report shows progress toward repeatable staffed-shift handoffs — SOURCE: adopter operating report independently corroborated — OWNER: VP Operations (proposed) — CADENCE: quarterly → Active watch.",
+    "TRIGGER 2 [L2] REVERSAL: Dated retraction removes the only comparable handoff precedent — SOURCE: independent follow-up — OWNER: VP Operations (proposed) — CADENCE: quarterly → Background scan.",
+    "REVIEW DATE: 2027-03-01."
+  ],
+  "abstention_or_more_information_needed": [
+    "MORE INFO → Matched peer station outcomes: separates announced work from repeatable results.",
+    "HANDOFF → Creation Agent: Which architecture interfaces are converging?",
+    "HANDOFF → Innovation Agent: What performance baseline distinguishes novelty?",
+    "HANDOFF → Promethean Agent: What barrier is being reduced?",
+    "HANDOFF → Diffusion Agent: What adoption denominator is available?",
+    "HANDOFF → Adoption Agent: What management action fits this evidence?",
+    "HANDOFF → Organizational Adoption Agent: Which local permissions and capabilities matter?"
+  ]
+}

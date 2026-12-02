@@ -1,0 +1,59 @@
+{
+  "agent": {
+    "name": "Silver-Milk Team Innovation Classification Agent",
+    "specialty": "Innovation classification (lifecycle, entrepreneurship, degree) and organizational business-model significance",
+    "version": "1.1-team"
+  },
+  "analytical_question": "What is established about the technology's novelty and commercialization, and what could this use change in the business model?",
+  "general_et_finding": "LIFECYCLE: INVENTION HOLDS — A working mechanism for this technology is documented in a dated paper, patent, specification, or prototype. S1 (2026-07) documents a working prototype. | INNOVATION UNTESTED — The technology is in real use, creating value for users other than its inventors, beyond pilots. S3 (2026-11) describes testing; deployed humanoid reports do not identify the controller. | COMMERCIALIZATION HOLDS — The technology is offered to a market with committed resources: general availability, published pricing, or paying customers. S1 (2026-07) documents a limited partner offering with named partners; S2 (2026-08) documents commercial-use terms for a released policy, with a repository-license discrepancy.\nENTREPRENEURSHIP: Incumbent-led — S1 and S2 show dated incumbent offerings at the learned-policy layer; the pack does not establish a venture funding marker specific to that layer.\nDEGREE: Contested (breakthrough candidate) | baseline: human manipulation and task-specific programmed automation | evidence: learned reuse is plausible; comparative evidence at practical cost is missing.",
+  "application_finding": "STATUS IN CASE: Proposed — candidate innovation.\nREAL-WORLD VERIFICATION: case premise only.\nWHAT IS NEW IN THIS USE: Learned perception and actuation would replace the manual handoff at an existing automation interface.\nNOVELTY: Withheld — New to the organization only is plausible given S4, but a comparable use identifying the learned controller is missing.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: The 3PL's contract fulfillment business.\nREVENUE MECHANISM: Contract fulfillment services under service-level agreements.\nCORE OR SUPPORT: CORE — test (c), the affected AMR-to-conveyor flow requires a tote transfer to deliver the service at those stations.\nELEMENTS ALTERED: Fulfillment delivery process and potentially its labor and maintenance cost lines.\nUNCHANGED: Contract fulfillment remains the revenue mechanism in the stated scope.\nCREATES: Potential for reassigned repetitive work and new equipment-support capability.\nDISPLACES: Some manual handoffs if the system works comparably.\nMATERIALITY: Two sites have AMRs and conveyors; the substitutable labor share and cost exposure are unmeasured.\nSIGNIFICANCE: Moderate (provisional) — changes a core workflow. Low would fit if the station proved incidental to the contracted offering and affected only a support cost.\nHORIZON: near-term (< 2 years).\nSTRATEGIC RISK: both — adopting too early is larger on current evidence because contract service exposure is real and the benefit is unmeasured.",
+  "evidence": [
+    {
+      "claim": "S1 documents a working whole-body prototype and limited partner access.",
+      "source_or_reference": "Google DeepMind, Gemini Robotics 2 brings whole-body intelligence to robots, https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+      "date_or_recency": "2026-07-30",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: supplied — vendor tests, summarized by the pack preparer on 2026-12-01."
+    },
+    {
+      "claim": "S2 describes commercial-use terms and a conflicting repository license.",
+      "source_or_reference": "NVIDIA, Isaac GR00T developer information page, https://developer.nvidia.com/isaac/gr00t/llm-info.md",
+      "date_or_recency": "2026-08",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied — pack preparer accessed 2026-12-01; terms do not show sales or reliably resolve licensing."
+    },
+    {
+      "claim": "S4 reports tote work but identifies no learned controller.",
+      "source_or_reference": "Agility Robotics, Digit Moves Over 100,000 Totes in Commercial Deployment, https://www.agilityrobotics.com/content/digit-moves-over-100k-totes",
+      "date_or_recency": "2025-11-20",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied — vendor-reported cumulative count; pack preparer accessed 2026-12-01."
+    },
+    {
+      "claim": "S3 describes announced tests without production commitments.",
+      "source_or_reference": "The Next Web, Nvidia's GR00T 2 teaches robots delicate skills from human video, https://thenextweb.com/news/nvidia-gr00t-2-robots-human-video-corl",
+      "date_or_recency": "2026-11-09",
+      "evidence_type": "secondary",
+      "notes": "STATUS: supplied — vendor announcement reported secondhand; pack preparer accessed 2026-12-01."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "COMPETING CLASSIFICATION: Incremental, if learned control merely improves conventional task economics.",
+    "STRONGEST NO-DISRUPTION CASE: Manual transfer and fixed automation preserve the same service and pricing.",
+    "DISTINGUISHING EVIDENCE: Compare repeatability, implementation cost and task coverage with programmed automation; measure the share of fulfillment cost and service performance exposed."
+  ],
+  "confidence_and_uncertainty": "Provisional local significance; comparative economics and controller attribution remain uncertain.",
+  "value_opportunity_implication": "Less repetitive transfer could matter to direct fulfillment costs if service performance holds.",
+  "risk_governance_implication": "A station stall can affect contractual service without changing how the firm earns revenue.",
+  "recommendation_management_implication": "Examine substitutable work and cost exposure. EHS sign-off conditions work near people; CFO approval and measured results condition capital or multi-year contracting.",
+  "change_monitoring_triggers": [
+    "Dated beyond-pilot use naming the learned controller would move Innovation toward HOLDS.",
+    "Comparative evidence of economically feasible tasks outside programmed automation's reach would support Breakthrough."
+  ],
+  "abstention_or_more_information_needed": [
+    "Comparable deployment naming the learned controller.",
+    "HANDOFF → Promethean Agent: Does the system relax a categorical barrier?",
+    "HANDOFF → Adoption Agent: How should evidence affect the management action?"
+  ]
+}

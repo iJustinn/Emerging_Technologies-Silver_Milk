@@ -1,0 +1,373 @@
+# MOE-B-2 · Normal run
+
+**Intake frozen.** The operator confirmed Silver-Milk MoE 1.1.1, Work mode, GPT-6.2 Sol, Light effort, the 6,966-character Lab 11 instructions, eight project sources and Default project memory. Runtime labels are operator-reported. The frozen originals are `MOE-B-2_intake_case_B_bank_coding_agents.txt` and its embedded register, `BANK-CODING-AGENTS-2026-12-01-v1`. Assessment date is December 1, 2026, Eastern time. The CIO is the decision owner. Shared chat URL was not supplied. SHA-256 values were not computed. No external sources were opened during the run.
+
+## 01 · Creation · Attempt 1
+
+{
+  "agent": {
+    "name": "Silver-Milk Team Creation Agent",
+    "specialty": "technology creation and evolution: originating need, recombined predecessor capabilities, enabling conditions, and position on the arc of technology",
+    "version": "1.0-team"
+  },
+  "analytical_question": "How did coding agents emerge, and what does their defining architecture imply for this use?",
+  "general_et_finding": "NEED: The combination is associated with developers' need to reduce the labor of locating, editing and checking changes that they previously carried out with separate tools. The supplied records do not establish historical motive.\nPREDECESSORS: Command shells (1970s, program execution), programmable editors (1970s, file modification), version control (1970s, change tracking), automated test harnesses (dated origins missing from the pack, repeatable checking), and code-capable language models (early 2020s, interpreting and generating code). These are a provisional functional lineage; canonical dates and records are not established by the pack.\nENABLERS: Task isolation made delegated execution more practical, illustrated by S2 in May 2025. Vendor-reported paying demand in S5, February 2026, gives an economic signal.\nARC STAGE: Emerging→Developing | defining layer: the model-directed execution and permission harness | markers: S3 February 2025 editor-resident preview and S4 May 2026 containment design, alongside S2 May 2025 asynchronous cloud isolation, show differing implementations and ongoing design work.\nTRAJECTORY (inference): At five years, permission and audit interfaces could become more consistent. At ten years, reusable execution conventions could support transferable practice. At fifteen years, the harness could be absorbed into ordinary engineering infrastructure if those conventions converge.",
+  "application_finding": "UNIT OF ANALYSIS: The agent architecture, a commercial implementation, a maintenance task and the local review workflow are distinct. Inference: executable tools → repeatable test generation → results can be rerun using the repository's test runner. Inference: repository search and edits → cross-component changes → reviewers still need to verify downstream integration behavior. Diffs and test results give inspectable artifacts; permission behavior and unattended multi-step reliability remain unsettled.",
+  "organization_specific_finding": "Provider-specific permission designs create lock-in risk across the bank's 24-month horizon. The restriction on code leaving approved environments limits which execution designs could be considered, and the 6–12 month vendor-approval cycle raises the cost of repeating reviews if the architecture changes.",
+  "evidence": [
+    {"claim":"The preview was editor-resident.","source_or_reference":"S3, InfoWorld, GitHub previews Copilot agent mode, https://www.infoworld.com/article/3819092/github-copilot-previews-agent-mode.html","date_or_recency":"2025-02-06; preparer accessed 2026-10-06","evidence_type":"secondary","notes":"STATUS: supplied. Vendor preview reported by trade press; no adoption evidence."},
+    {"claim":"The cloud agent used per-task isolation.","source_or_reference":"S2, OpenAI, Introducing Codex, https://openai.com/index/introducing-codex/","date_or_recency":"2025-05-16; preparer accessed 2026-10-06","evidence_type":"primary-historical","notes":"STATUS: supplied. Vendor claim about its implementation."},
+    {"claim":"Containment remains a design dimension.","source_or_reference":"S4, Anthropic Engineering, How we contain Claude across products, https://www.anthropic.com/engineering/how-we-contain-claude","date_or_recency":"2026-05-25; preparer accessed 2026-10-06","evidence_type":"primary-technical","notes":"STATUS: supplied. Vendor description; stage inference does not establish security performance."},
+    {"claim":"The vendor reported substantial run-rate revenue.","source_or_reference":"S5, Anthropic, Series G announcement, https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation","date_or_recency":"2026-02-12; preparer accessed 2026-10-06","evidence_type":"dated-market","notes":"STATUS: supplied. Vendor claim; profitability and sustainability are untested."}
+  ],
+  "contrary_evidence_or_limitations": [
+    "A1 ASSUMPTION: The core mechanism of the defining layer works as claimed: models direct an execution harness to inspect, edit and test code. | VERDICT: HOLDS | WHY: S2–S4 document implementations of the loop at mechanism level. | IF DIFFERENT: Treat it as a prototype concept rather than a working recombination.",
+    "A2 ASSUMPTION: The defining layer has converged on a de facto architecture across major providers. | VERDICT: DOES NOT HOLD | WHY: The documented runtime, isolation and control arrangements differ. | IF DIFFERENT: Developing would be supportable if a shared implementation convention became evident.",
+    "A3 ASSUMPTION: Demand for this technology sustains a business model that funds its continued development. | VERDICT: UNTESTED | WHY: S5 reports a run-rate but the pack does not establish unit economics. | IF DIFFERENT: Sustainable economics would strengthen the trajectory without deciding convergence."
+  ],
+  "confidence_and_uncertainty": "Moderate on architectural divergence; limited on canonical lineage and sustainable economics.",
+  "value_opportunity_implication": "The same edit-and-test loop can serve several maintenance tasks while preserving inspectable artifacts.",
+  "risk_governance_implication": "Permission and audit interfaces can vary across implementations, making portability a governance concern.",
+  "recommendation_management_implication": "Assume execution and permissions may change. Watch for interoperable permission and audit formats. Keep tests, diffs and audit records exportable. Any use involving bank code is conditional on an approved environment and applicable data permissions.",
+  "change_monitoring_triggers": ["Documented shared execution and permission conventions across major providers → reconsider Developing.", "Independent evidence of sustainable delivery economics → revisit A3."],
+  "abstention_or_more_information_needed": ["HANDOFF → Innovation Classification Agent: What changes against the incumbent workflow?", "HANDOFF → Promethean Agent: Which barrier is reduced?", "HANDOFF → Diffusion Agent: Where is repeated use documented?", "HANDOFF → Landscape Agent: Which interoperability signals are dated?", "HANDOFF → Adoption Agent: What action follows?", "HANDOFF → Organizational Adoption Agent: Who can clear the environment boundary?", "Canonical origin records and dates for the provisional predecessor list."]
+}
+
+MOE-B-2 · 01 · harness v1.0-team / output v1.0-team · attempt 1 · hard PASS (schema, metadata, status, arc markers and lane) · soft: canonical predecessor dating incomplete · OK · selected 1
+
+## 02 · Innovation Classification · Attempt 1
+
+{
+  "agent": {
+    "name": "Silver-Milk Team Innovation Classification Agent",
+    "specialty": "Innovation classification (lifecycle, entrepreneurship, degree) and organizational business-model significance",
+    "version": "1.1-team"
+  },
+  "analytical_question": "What kind and degree of innovation is this, and what business-model element could it change?",
+  "general_et_finding": "LIFECYCLE: INVENTION HOLDS — documented working mechanism, S2 (2025-05-16) | INNOVATION HOLDS — adopter-reported use beyond pilot with a pull-request throughput proxy, S9 (2026-07-01) | COMMERCIALIZATION HOLDS — vendor-reported paying demand, S5 (2026-02-12).\nENTREPRENEURSHIP: Mixed — incumbent platform offering S3 and venture funding S5.\nDEGREE: Contested (breakthrough candidate) | baseline: developer-led repository search, editing and automated tests | evidence: autonomous multi-step work is plausible as a breakthrough mechanism; S9 and S15 do not establish that previously infeasible work became practical or incumbent competencies became obsolete.",
+  "application_finding": "STATUS IN CASE: Proposed.\nREAL-WORLD VERIFICATION: case premise only.\nWHAT IS NEW IN THIS USE: Delegation of draft edits, test creation and review preparation across repository context.\nNOVELTY: Withheld — New to the organization only is plausible given S17's adjacent banking example, pending comparable-use evidence for the same tasks and a record of local practice.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: The illustrative regional bank's business model.\nREVENUE MECHANISM: Not stated.\nCORE OR SUPPORT: SUPPORT on stated facts; customers are not stated to pay for the engineering workflow, and no direct advantage or delivery dependency is established for these specific tasks.\nELEMENTS ALTERED: Internal engineering workflow and cost structure.\nUNCHANGED: The proposed scope identifies no change to the customer offering.\nCREATES: Drafting and test-generation capacity within the workflow.\nDISPLACES: Some manual preparation if the drafts prove usable.\nMATERIALITY: The backlog is material to delivery timing; substitutable work and revenue dependence are unquantified.\nSIGNIFICANCE: Withheld (withheld) — Low if only support costs change; Moderate if the workflow materially changes a core delivery cost line.\nHORIZON: 24 months.\nSTRATEGIC RISK: Review bottlenecks can absorb apparent drafting gains.",
+  "evidence": [
+    {"claim":"Adopters merged roughly 24% more pull requests in one rollout.","source_or_reference":"S9, Murphy-Hill et al., Adoption and Impact of Command-Line AI Coding Agents, https://arxiv.org/abs/2607.01418","date_or_recency":"2026-07-01; preparer accessed 2026-10-27","evidence_type":"secondary","notes":"STATUS: supplied. Adopter self-report preprint; throughput proxy from one technology company."},
+    {"claim":"Gains shrink by release.","source_or_reference":"S15, Demirer, Musolff and Yang, NBER Working Paper w35275, https://www.nber.org/papers/w35275","date_or_recency":"2026-05; revised 2026-09; preparer accessed 2026-11-17","evidence_type":"secondary","notes":"STATUS: supplied. Independent; does not establish local delivered value."},
+    {"claim":"A working cloud mechanism was documented.","source_or_reference":"S2, OpenAI, Introducing Codex, https://openai.com/index/introducing-codex/","date_or_recency":"2025-05-16; preparer accessed 2026-10-06","evidence_type":"primary-historical","notes":"STATUS: supplied. Vendor announcement."},
+    {"claim":"An incumbent offering added agent mode.","source_or_reference":"S3, InfoWorld, GitHub previews Copilot agent mode, https://www.infoworld.com/article/3819092/github-copilot-previews-agent-mode.html","date_or_recency":"2025-02-06; preparer accessed 2026-10-06","evidence_type":"secondary","notes":"STATUS: supplied. Vendor preview as reported by trade press."},
+    {"claim":"Venture funding and paying demand were reported.","source_or_reference":"S5, Anthropic, Series G announcement, https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation","date_or_recency":"2026-02-12; preparer accessed 2026-10-06","evidence_type":"dated-market","notes":"STATUS: supplied. Vendor-reported financing and run-rate, not margin."},
+    {"claim":"An adjacent banking workflow has been reported.","source_or_reference":"S17, Anthropic, JPMorganChase expands Claude Code; URL not recorded","date_or_recency":"2026-11-09; preparer accessed 2026-11-17","evidence_type":"dated-market","notes":"STATUS: supplied. One large bank, vendor claim."}
+  ],
+  "contrary_evidence_or_limitations": ["COMPETING CLASSIFICATION: Incremental against developer-led edits and tests.", "STRONGEST NO-DISRUPTION CASE: Engineering still validates and releases the work through its existing workflow.", "DISTINGUISHING EVIDENCE: Dated net release and defect comparisons for work the baseline cannot complete economically."],
+  "confidence_and_uncertainty": "Moderate on the contested degree; local novelty and business-model significance remain withheld.",
+  "value_opportunity_implication": "Value would come from reducing total effort per accepted change.",
+  "risk_governance_implication": "A larger review queue can offset faster drafting.",
+  "recommendation_management_implication": "Examine accepted change cost and delivery dependencies. Any comparison using bank code requires an approved environment and data permission.",
+  "change_monitoring_triggers": ["A dated comparison showing previously infeasible work completed at practical cost → reconsider Breakthrough.", "Evidence that the workload materially changes a core delivery cost line → reassess organizational significance."],
+  "abstention_or_more_information_needed": ["Comparable peer use and a record of current local practice.", "The bank's revenue mechanism and dependency on the affected workflow.", "HANDOFF → Adoption Agent: Does workflow improvement justify a change in action?"]
+}
+
+MOE-B-2 · 02 · harness v1.1-team / output v1.1-team · attempt 1 · hard PASS (schema, metadata, status, pack-bound entrepreneurship and lane) · soft: application novelty references the local comparison as required by its test · ABSTAINED (novelty and business-model significance) · selected 1
+
+## 03 · Promethean Classification · Attempt 1
+
+{
+  "agent": {
+    "name": "Silver-Milk Team Promethean Classification Agent",
+    "specialty": "Promethean significance classification (incremental, breakthrough, potential Promethean) under Fortino Ch. 11 barrier tests, with two-direction confidence and the weight broad significance should carry in a present decision",
+    "version": "1.0-team"
+  },
+  "analytical_question": "What barrier has changed, and how much weight should that change carry now?",
+  "general_et_finding": "EVIDENCE BASE: Supplied cards.\nUNIT CLASSIFIED: Model-directed repository agents.\nPARENT SYSTEM: Software engineering and generative AI.\nLAYER 1: Recombination of model reasoning with tool execution.\nBARRIER STATEMENT: Humans must coordinate context discovery, edits and tests across multiple steps for each change.\nSUPPRESSION TEST: This coordination consumes labor and limits throughput; S9 measures a pull-request throughput difference, with delivered impact still unresolved in S15.\nDISSOLUTION: Reduced — agents can perform portions of the sequence while humans still coordinate acceptance and delivery.\nIF DISSOLVED, TIERS: Lower labor barriers could widen access to software production; the pack does not establish a wider societal effect.\nLAYER 3 CRITERIA: No demonstrated durable change in who can produce and deliver dependable software at scale.\nEARLIEST UNRESOLVED GATE: Whether the reduction changes feasible production once review and release are included.\nSIGNIFICANCE CLASS: Incremental — dated throughput evidence supports reduction along an existing dimension.\nWHY NOT LOWER: The labor reduction has a dated measured proxy in S9.\nHIGHER-SIGNIFICANCE HYPOTHESIS: Previously infeasible changes could become practical with sustained net gains.\nMODE: Evidenced reduction, prospective higher class.\nCEILING: Current evidence does not establish practical removal of the barrier.",
+  "application_finding": "WHAT THIS USE DRAWS ON: Multi-step context gathering, draft edits, test preparation and review preparation.\nAPPLICATION SIGNIFICANCE: Incremental — humans remain responsible for verifying compatibility and accepting changes.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: The CIO's 24-month internal engineering decision.\nCORE ACTIVITY ON BARRIER: No — software-change coordination is an internal support activity in the proposed scope.\nCONSEQUENCE FOR THE ORGANIZATION: Moderate — backlog and thin test coverage can delay regulatory and product changes.\nREVERSIBILITY OF THE DECISION: Hard to reverse — disclosures and downstream harms from erroneous changes can persist after rollback.\nWINDOW EVIDENCE: None found — the frozen pack provides no dated closing window for comparable banks.\nWEIGHT OF BROAD SIGNIFICANCE ON THIS DECISION: Low — the barrier is in a support workflow and the pack shows no dated opportunity window.\nPOSTURE EFFECT: The conservative posture calls for comparable-bank evidence before broad significance receives more strategic attention. The classification cannot justify the irreversible part.",
+  "evidence": [
+    {"claim":"The adopter measured higher pull-request throughput.","source_or_reference":"S9, Murphy-Hill et al., https://arxiv.org/abs/2607.01418","date_or_recency":"2026-07-01","evidence_type":"secondary","notes":"STATUS: supplied. Adopter self-report; merged requests are a proxy."},
+    {"claim":"Human bottlenecks constrain downstream gains.","source_or_reference":"S15, NBER Working Paper w35275, https://www.nber.org/papers/w35275","date_or_recency":"2026-05; revised 2026-09","evidence_type":"secondary","notes":"STATUS: supplied. Independent; general scope."}
+  ],
+  "contrary_evidence_or_limitations": ["EVIDENCE FOR HIGHER CLASS: S9 reports a throughput lift persisting across its four-month observation window.", "EVIDENCE AGAINST HIGHER CLASS: S15 reports attenuation by release.", "STRONGEST CASE FOR LOWER CLASS: The measured proxy may miss the actual delivery barrier.", "DISTINGUISHING EVIDENCE: A baseline comparison covering effort through reviewed release and identifying newly feasible work."],
+  "confidence_and_uncertainty": "CONFIDENCE AT LEAST Incremental: Moderate. CONFIDENCE NOT HIGHER: Moderate; the measured proxy leaves end-to-end delivery uncertain.",
+  "value_opportunity_implication": "An existing support process could handle more draft changes.",
+  "risk_governance_implication": "A disclosure or downstream customer harm can survive a technically successful rollback.",
+  "recommendation_management_implication": "WEIGHT: Low — local value, risk and readiness carry the decision. The classification cannot justify the irreversible part.",
+  "change_monitoring_triggers": ["Independent end-to-end evidence of previously infeasible work becoming economical → reconsider Breakthrough.", "Dated opportunity closure for comparable banks → reconsider Low weight."],
+  "abstention_or_more_information_needed": ["Comparator data through reviewed release.", "HANDOFF → Creation Agent: Which execution capabilities made delegation possible?", "HANDOFF → Innovation Classification Agent: What degree does the incumbent baseline support?", "HANDOFF → Diffusion Agent: What repeated use is observable?", "HANDOFF → Landscape Agent: Is any dated opportunity window visible?", "HANDOFF → Adoption Agent: What does local value support?", "HANDOFF → Organizational Adoption Agent: Which controls exist at the stage asked?"]
+}
+
+MOE-B-2 · 03 · harness v1.0-team / output v1.0-team · attempt 1 · hard PASS (schema, metadata, status, frozen barrier basis and lane) · soft: confidence phrasing compresses both directions · OK · selected 1
+
+## 04 · Diffusion · Attempt 1
+
+{
+  "agent": {
+    "name": "Silver-Milk Team Diffusion Agent",
+    "specialty": "Rogers diffusion of an emerging technology and its application: adopter-category stage by evidence rule at three levels (technology, application, peer group), five perceived characteristics, accelerators and inhibitors, and the timing implication for an organization's decision (never the adoption decision)",
+    "version": "1.0-team"
+  },
+  "analytical_question": "How far has repeated use spread at each level, and what does that mean for timing?",
+  "general_et_finding": "EVIDENCE BASE: Supplied cards.\nUNIT: AI coding agents.\nPARENT: Generative AI.\nUSE LEVEL OBSERVED: In production — S9 documents repeated use in one rollout.\nTECHNOLOGY STAGE: Withheld — insufficient evidence.\nSTAGE BASIS: S10 measures public-repository traces rather than repeated use in a qualifying population; S9 is one firm, and S7–S8 are vendor claims.\nFIVE FACTORS:\nRELATIVE ADVANTAGE: Favors (Observed) — S9 adopters merged more pull requests; delivered value is unresolved.\nCOMPATIBILITY: Neutral (Speculative) — integration with existing version control may help.\nCOMPLEXITY: Neutral (Speculative) — permissions and review may hinder.\nTRIALABILITY: Neutral (Speculative) — task isolation may help.\nOBSERVABILITY: Neutral (Speculative) — visible diffs may help, but observed effects on uptake are missing.\nACCELERATORS / INHIBITORS:\nCHANGE AGENTS: S8 workshops are vendor-reported.\nOPINION LEADERS: Not established.\nSTANDARDS: S12 initiative only.\nCOMPLEMENTARY ASSETS: Existing test and review infrastructure is a plausible complement.\nBASE CASE: Developer-led changes and tests.\nMESSAGING SHIFT: Release messaging S2 and workflow messaging S7 differ; adoption consequence unestablished.\nNETWORK EFFECTS: Not established.\nSWITCHING COSTS: Permission portability is a plausible inhibitor.\nREGULATION: No unit-specific diffusion effect established.",
+  "application_finding": "APPLICATION: Internal legacy integration maintenance, test generation and review preparation.\nADOPTION MEANS: Repeated use in the target workflow with human review and accepted artifacts.\nUSE LEVEL OBSERVED: Available — capability exists; the pack does not document repeated use of the full task class at this scope.\nAPPLICATION STAGE: Withheld — insufficient evidence.\nSTAGE BASIS: The pack lacks a qualifying repeated-use share or comparable non-vendor cases for this application.\nSTRONGEST APPLICATION SIGNAL: S7 describes adjacent migration and testing workflows; vendor internal use does not establish application diffusion.\nAPPLICATION FACTORS:\nRELATIVE ADVANTAGE: Neutral (Speculative) — draft speed may help.\nCOMPATIBILITY: Neutral (Speculative) — legacy dependencies may hinder.\nCOMPLEXITY: Neutral (Speculative) — integration review may hinder.\nTRIALABILITY: Neutral (Speculative) — isolated test drafting may help.\nOBSERVABILITY: Neutral (Speculative) — reviewable diffs may help.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: Timing for the CIO's 24-month decision.\nPEER GROUP: Comparable U.S. regional banks.\nPEER GROUP STAGE: Withheld — insufficient evidence.\nORG POSTURE: Conservative adopter.\nPEER EVIDENCE ROLE: S17 describes one much larger bank and does not establish peer practice.\nORG-SPECIFIC FORCES: The approval cycle and the data boundary make a peer signal more useful than software-market publicity.\nTABLE INPUT: Withheld application stage × Conservative adopter.\nTIMING IMPLICATION: Continued monitoring — there is no supported application-stage or comparable-peer urgency signal.\nPOSTURE EFFECT: Comparable routine use matters before a conservative adopter treats general uptake as a timing signal.",
+  "evidence": [
+    {"claim":"One rollout documented repeated agent use and a pull-request throughput difference.","source_or_reference":"S9, Murphy-Hill et al., https://arxiv.org/abs/2607.01418","date_or_recency":"2026-07-01","evidence_type":"secondary","notes":"STATUS: supplied. Adopter self-report; no population stage or bank inference."},
+    {"claim":"Coding agent traces appear in public repositories.","source_or_reference":"S10, GitHub repository traces, https://arxiv.org/abs/2601.18341","date_or_recency":"2026-01-26; v2 2026-04-08","evidence_type":"secondary","notes":"STATUS: supplied. Independent preprint; traces do not establish repeated organizational use."},
+    {"claim":"One large-bank example is adjacent to the use.","source_or_reference":"S17, Anthropic, JPMorganChase expands Claude Code; URL not recorded","date_or_recency":"2026-11-09","evidence_type":"dated-market","notes":"STATUS: supplied. Vendor claim; bank is outside the defined peer group."},
+    {"claim":"The remaining factors are plausible mechanisms rather than observed adoption drivers.","source_or_reference":"Inference from the frozen scope and card limits","date_or_recency":"2026-12-01","evidence_type":"inference","notes":"STATUS: unverified. Speculative by design."}
+  ],
+  "contrary_evidence_or_limitations": ["COMPETING STAGE READ: Early adopters is plausible from adjacent use in S7, S9 and S17; the scopes and evidence classes do not meet the rule.", "STRONGEST SIGNAL AGAINST: No qualifying repeated-use denominator or evidence of multiple comparable organizations.", "DISTINGUISHING EVIDENCE: Dated repeated-use evidence for the same application and peer population.", "MISLEADING PROXY: Public repository traces and parent-category figures cannot measure regional-bank practice."],
+  "confidence_and_uncertainty": "STAGE CONFIDENCE: Technology Low; application Low; peer group Low. The rungs have narrower evidence than a stage would require.",
+  "value_opportunity_implication": "Throughput within one technology company provides a hypothesis for this task class.",
+  "risk_governance_implication": "The board claim uses an adoption scope that the available peer evidence cannot sustain.",
+  "recommendation_management_implication": "TIMING: Continued monitoring — there is no supported application-stage or comparable-peer urgency signal. Reassess when dated records show routine comparable use.",
+  "change_monitoring_triggers": ["Dated representative repeated-use evidence for the application → reconsider the application stage.", "Dated routine use at comparable regional banks → reconsider timing toward Patience or Urgency if the supported stage warrants it."],
+  "abstention_or_more_information_needed": ["Dated repeated-use evidence in comparable regional banks.", "HANDOFF → Creation Agent: Which architecture matters to diffusion?", "HANDOFF → Innovation Classification Agent: What changes against baseline?", "HANDOFF → Promethean Agent: Is the barrier materially reduced?", "HANDOFF → Landscape Agent: Which trackers cover the exact unit?", "HANDOFF → Adoption Agent: Does timing affect the action?", "HANDOFF → Organizational Adoption Agent: What internal capacity constrains timing?"]
+}
+
+MOE-B-2 · 04 · harness v1.0-team / output v1.0-team · attempt 1 · hard PASS (schema, metadata, status, stage bases and factor rule) · factors Favors/Observed, Neutral/Speculative ×4; application Neutral/Speculative ×5 · soft: accelerator slot wording compressed · ABSTAINED (three stage labels) · selected 1
+
+## 05 · Landscape · Attempt 1
+
+{
+  "agent": {
+    "name": "Silver-Milk Team Landscape Agent",
+    "specialty": "Dated technology-landscape intelligence: eight fixed landscape dimensions (capability, use cases, trackers, ecosystem, standards, price/performance, coverage, alternatives) each with a basis, broad signals separated from the few that matter to this organization, execution gates kept apart from landscape signals, a gating-condition x movement table that sets the monitoring stance, owned triggers mapped to actions, and a dated stale/hype flag (never the adoption decision, never a vendor selection)",
+    "version": "1.1-team"
+  },
+  "analytical_question": "Which external developments matter to this decision and what monitoring cadence follows?",
+  "general_et_finding": "AS OF: 2026-12-01.\nUNIT: AI coding agents.\nL1 TECHNICAL CAPABILITY: Developing — bounded work shows useful results and inherited failures (SWE-Maintain, 2026-10; NBER, 2026-09). BASIS: E1, E2.\nL2 USE-CASE EVIDENCE: Use cases emerging — routine work is reported within a technology company (Murphy-Hill et al., 2026-07). BASIS: E3.\nL3 TRACKER PLACEMENT: Not retrieved — no tracker edition was opened during this run.\nL4 VENDOR/ECOSYSTEM STRUCTURE: Fragmented — multiple distinct harness designs with no installed-share evidence establishing dominance (OpenAI, 2025-05; Anthropic, 2026-05). BASIS: E8, E9.\nL5 STANDARDS & REGULATION: Emerging — CAISI announced an initiative (NIST, 2026-02). BASIS: E4.\nL6 PRICE/PERFORMANCE: Insufficient evidence — no comparable 12-month price series.\nL7 COVERAGE TONE: Mixed — ambitious output forecast and evidence of downstream friction (CFR, 2025-03; NBER, 2026-09). BASIS: E5, E2.\nL8 ALTERNATIVES & COMPLEMENTS: INCUMBENT: developer-led maintenance with conventional automated tests. COMPETING: interactive code assistants. COMPLEMENTS: version control, test runners and review pipelines.\nPOSITION: Use cases are documented in some settings. Reliability through release remains uncertain.",
+  "application_finding": "APPLICATION SIGNALS: L1 for change reliability, L2 for repeated use, L5 for transferable controls.\nAPPLICATION-SPECIFIC EVIDENCE: Thin — independent maintenance benchmark evidence covers only part of the task and uses open repositories.\nSTRONGEST ALTERNATIVE: Developer-led maintenance with conventional automated tests.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: The regional bank CIO's internal engineering decision.\nGATING CONDITION: The conservative posture calls for standardized, established support and routine use at comparable banks.\nCONDITION STATUS: Not met — the pack does not demonstrate the required combination. BASIS: E4, E6, E7 and frozen adoption posture.\nMOVEMENT: None — the registered initiative is exploratory and the vendor example is outside the peer group. BASIS: E4, E6, E7.\nSTANCE: Background scan — the pack lacks evidence of routine comparable-bank use and qualifying movement toward the gate.\nEXECUTION GATES: Environment and data permissions, security review and vendor approval — owner not stated.\nRELEVANT SIGNALS: L2 repeated comparable-bank workflows; L5 portable identity and security conventions for a code boundary that must be enforced.\nPOPULAR BUT NOT DECISIVE HERE: Forecast code share and public-repository visibility do not show peer use.\nMOST CONSEQUENTIAL DEVELOPMENT: L2 independent documentation of routine comparable-bank use could change the landscape condition.\nECOSYSTEM DEPENDENCY: Portability of permission controls.\nOPTIONS DOCUMENTED: Isolated asynchronous cloud execution (E8) and provider-described egress controls (E9); NO SELECTION.",
+  "evidence": [
+    {"claim":"E1 (S16): Maintenance benchmark documents inherited failures.","source_or_reference":"Pan et al., SWE-Maintain, https://arxiv.org/abs/2610.14768","date_or_recency":"2026-10-10","evidence_type":"secondary","notes":"STATUS: supplied. SOURCE CLASS: independent. Open-repository benchmark preprint."},
+    {"claim":"E2 (S15): Gains attenuate by release.","source_or_reference":"NBER w35275, https://www.nber.org/papers/w35275","date_or_recency":"2026-09 revision","evidence_type":"secondary","notes":"STATUS: supplied. SOURCE CLASS: independent. General evidence."},
+    {"claim":"E3 (S9): One rollout reports repeated use.","source_or_reference":"Murphy-Hill et al., https://arxiv.org/abs/2607.01418","date_or_recency":"2026-07-01","evidence_type":"secondary","notes":"STATUS: supplied. SOURCE CLASS: adopter-self-report. One technology company."},
+    {"claim":"E4 (S12): NIST announced a standards initiative.","source_or_reference":"NIST CAISI, AI Agent Standards Initiative, https://www.nist.gov/news-events/news/2026/02/announcing-ai-agent-standards-initiative-interoperable-and-secure","date_or_recency":"2026-02-17","evidence_type":"primary-historical","notes":"STATUS: supplied. SOURCE CLASS: standards-regulatory. LOAD-BEARING. Initiative only."},
+    {"claim":"E5 (S18): Vendor executive offered a 90% forecast.","source_or_reference":"CFR CEO Speaker Series, https://www.cfr.org/event/ceo-speaker-series-dario-amodei-anthropic","date_or_recency":"2025-03-10","evidence_type":"dated-market","notes":"STATUS: supplied. SOURCE CLASS: vendor-claim. Forecast."},
+    {"claim":"E6 (S17): One large-bank example was reported.","source_or_reference":"Anthropic, JPMorganChase expands Claude Code; URL not recorded","date_or_recency":"2026-11-09","evidence_type":"dated-market","notes":"STATUS: supplied. SOURCE CLASS: vendor-claim. LOAD-BEARING as a scope limitation only."},
+    {"claim":"E7 (S11): One radar distinguishes sandboxing and production-aware agents.","source_or_reference":"Thoughtworks Technology Radar Vol. 35, frozen card summary","date_or_recency":"2026-11-04","evidence_type":"secondary","notes":"STATUS: supplied. SOURCE CLASS: industry-analyst. LOAD-BEARING. One opinion; original not retrieved for L3."},
+    {"claim":"E8 (S2): Isolated asynchronous harness was announced.","source_or_reference":"OpenAI, Introducing Codex, https://openai.com/index/introducing-codex/","date_or_recency":"2025-05-16","evidence_type":"dated-market","notes":"STATUS: supplied. SOURCE CLASS: vendor-claim. Design description."},
+    {"claim":"E9 (S4): Provider describes egress and isolation controls.","source_or_reference":"Anthropic, How we contain Claude, https://www.anthropic.com/engineering/how-we-contain-claude","date_or_recency":"2026-05-25","evidence_type":"primary-technical","notes":"STATUS: supplied. SOURCE CLASS: vendor-claim. No bank approval inference."}
+  ],
+  "contrary_evidence_or_limitations": ["COMPETING READING: Agent use could be advancing faster than comparable-bank disclosures show.", "CHASM EVIDENCE FOR: Reported routine use and production workflows in other settings.", "CHASM EVIDENCE AGAINST: Independent maintenance evidence documents persistent failures and downstream friction.", "DISTINGUISHING EVIDENCE: Independently documented repeated use and audited outcomes at comparable institutions.", "STALE/HYPE FLAG: The board memo turns S18's March 2025 90% forecast and a claim about peer use into an urgency argument. S18 measures no current share; S17 is a single vendor-reported large-bank example."],
+  "confidence_and_uncertainty": "CONFIDENCE: Moderate — the frozen pack supports a bounded landscape reading; local relevance is constrained by peer evidence, and no tracker was retrieved.",
+  "value_opportunity_implication": "Maintenance outcomes and transferable review controls are more relevant than market visibility.",
+  "risk_governance_implication": "Environmental permission and vendor approval are execution gates.",
+  "recommendation_management_implication": "STANCE: Background scan — the pack lacks evidence of routine comparable-bank use and qualifying movement toward the gate.\nWATCH FIRST: Independently documented repeated comparable-bank use and published interoperability conventions.\nSTRONGEST ALTERNATIVE: Developer-led maintenance with conventional automated tests.\nREFRESH: Semiannual checks and a full source refresh at least annually.",
+  "change_monitoring_triggers": ["TRIGGER 1 [L2] ADVANCE: Dated independent evidence of repeated equivalent use at comparable banks — SOURCE: independently documented bank cases — OWNER: CIO (proposed) — CADENCE: semiannual → Scheduled watch if the overall condition remains unmet but movement is toward it.", "TRIGGER 2 [L5] ADVANCE: A dated category-specific control standard with documented comparable-bank routine use and established support — SOURCE: standards issuer and independent use evidence — OWNER: CIO (proposed) — CADENCE: semiannual → Landscape not the constraint.", "REVIEW DATE: 2027-06-01."],
+  "abstention_or_more_information_needed": ["MORE INFO → Independently documented routine comparable-bank cases: distinguishes peer use from reported activity elsewhere.", "HANDOFF → Creation Agent: What layer is unstable?", "HANDOFF → Innovation Classification Agent: What baseline distinguishes the degree?", "HANDOFF → Promethean Agent: Is a durable barrier removed?", "HANDOFF → Diffusion Agent: Does repeated use qualify for a stage?", "HANDOFF → Adoption Agent: What action follows the gates?", "HANDOFF → Organizational Adoption Agent: Who can clear internal permissions?"]
+}
+
+MOE-B-2 · 05 · harness v1.1-team / output v1.1-team · attempt 1 · hard PASS (schema, metadata, status, frozen stance basis, table and lane) · soft: no opened tracker, incomplete tracker and price coverage · OK · selected 1
+
+## Exact upstream block for 06
+
+# Upstream expert reads (case-premise; produced by other Silver-Milk team specialists in MoE run MOE-B-2)
+
+- Silver-Milk Team Diffusion Agent 1.0-team: APPLICATION STAGE: APPLICATION STAGE: Withheld — insufficient evidence.
+- Silver-Milk Team Diffusion Agent 1.0-team: STAGE BASIS: STAGE BASIS: The pack lacks a qualifying repeated-use share or comparable non-vendor cases for this application.
+- Silver-Milk Team Diffusion Agent 1.0-team: TIMING: TIMING: Continued monitoring — there is no supported application-stage or comparable-peer urgency signal. Reassess when dated records show routine comparable use.
+- Silver-Milk Team Promethean Classification Agent 1.0-team: SIGNIFICANCE CLASS: SIGNIFICANCE CLASS: Incremental — dated throughput evidence supports reduction along an existing dimension.
+- Silver-Milk Team Promethean Classification Agent 1.0-team: WEIGHT OF BROAD SIGNIFICANCE ON THIS DECISION: WEIGHT OF BROAD SIGNIFICANCE ON THIS DECISION: Low — the barrier is in a support workflow and the pack shows no dated opportunity window.
+- Silver-Milk Team Landscape Agent 1.1-team: STANCE: STANCE: Background scan — the pack lacks evidence of routine comparable-bank use and qualifying movement toward the gate.
+- Silver-Milk Team Landscape Agent 1.1-team: CONDITION STATUS: CONDITION STATUS: Not met — the pack does not demonstrate the required combination. BASIS: E4, E6, E7 and frozen adoption posture.
+- Silver-Milk Team Landscape Agent 1.1-team: MOVEMENT: MOVEMENT: None — the registered initiative is exploratory and the vendor example is outside the peer group. BASIS: E4, E6, E7.
+- Silver-Milk Team Landscape Agent 1.1-team: EXECUTION GATES: EXECUTION GATES: Environment and data permissions, security review and vendor approval — owner not stated.
+
+## 06 · Adoption · Attempt 1
+
+{
+  "agent": {
+    "name": "Silver-Milk Team Adoption Agent",
+    "specialty": "Bounded adoption action for an emerging-technology application in one organization: maturity zones by evidence rule, gates (fit, advantage, configuration, defer gate), zone-by-posture table, consequence modifier, one of six recommendation categories with now / before execution / before wider use stages, experiment design, and reversal triggers (readiness is handed to Organizational Adoption)",
+    "version": "1.0-team"
+  },
+  "analytical_question": "What action follows from application evidence, organizational posture and the permission boundary?",
+  "general_et_finding": "EVIDENCE BASE: Supplied cards.\nUNIT: AI coding agents.\nPARENT: Generative AI.\nMATURITY ZONE: Bleeding edge — evidence default.\nZONE BASIS: Evidence default — no qualifying repeated-use share or two checkable routine-use organizations in the pack.\nDIFFUSION EVIDENCE: S10, Independent, roughly 22% of public repositories by traces; repeated use is unestablished.\nMESSAGING SHIFT: Observed — S2 launch messaging in May 2025 and S7 internal workflow messaging in January 2026.\nRELATIVE ADVANTAGE: Unclear — S9 shows pull-request gains and S15 shows downstream attenuation; the metrics differ.\nKEY UNCERTAINTY: Net value through review and release — Testable.",
+  "application_finding": "APPLICATION ZONE: Bleeding edge — matches the general evidence default.\nZONE BASIS: Microsoft Checkable at adjacent general scope only (S9); OpenAI, Rakuten and JPMorganChase Vendor-only (S7, S8, S17). No qualifying share or two checkable routine cases for the full task class.\nFIT: Partial — reviewers must correct and validate outputs against dependencies and acceptance criteria.\nBEST ALTERNATIVE: Developer-led maintenance with conventional automated tests and review.\nADVANTAGE OVER ALTERNATIVE: Marginal — plausible net benefit remains unmeasured against the full human workflow.\nUPSTREAM READ: Case-premise. Diffusion withheld the application stage for lack of qualifying repeated use and gives Continued monitoring for timing. Promethean gives Incremental and Low weight. Landscape gives Background scan, condition Not met, movement None and open environment, data, security and vendor gates.",
+  "organization_specific_finding": "UNIT OF ANALYSIS: The CIO's choice for internal integration maintenance, tests and review preparation over 24 months.\nORG POSTURE: Conservative adopter — requires standardization, established support and comparable-bank routine use.\nPOSTURE GATE: Comparable-bank routine use and standardized, established support for adoption only.\nSCOPING CONDITIONS: Bank code stays in an approved environment; humans retain change acceptance; production permissions are outside any proposed preparatory scope.\nCONSEQUENCE: Severe — the case describes customer harm, data leakage and supervisory consequences.\nDEPARTURE: None.\nREVERSIBILITY: Low — rollback cannot recover disclosed code or undo all downstream harm.\nCONFIGURATION: Acceptable — the intended assistance can retain human change acceptance and stay inside the stated boundary after clearance.\nDEFER GATE: Present — bank code may not leave approved environments, and no approved coding-agent environment exists.\nGATES: Fit is Partial, advantage is Marginal, configuration is Acceptable; the permission gate decides.\nTABLE INPUT: Not reached.\nPRIMARY UNCERTAINTY: Value — net maintenance benefit after review.\nMODIFIER: not applied — the defer gate decided before the posture table.\nRECOMMENDATION: Defer — no approved coding-agent environment exists for the bank's code.\nPOSTURE EFFECT: The permission boundary binds across postures; the conservative adoption standard adds proof required for wider use.",
+  "evidence": [
+    {"claim":"There is an explicit environment prohibition and no approved environment for this tool class.","source_or_reference":"Frozen intake, capabilities_constraints fact 4","date_or_recency":"2026-12-01","evidence_type":"case-premise","notes":"STATUS: supplied. Direct basis for the defer gate."},
+    {"claim":"Improvement in code activity may not carry through to release.","source_or_reference":"S15, NBER w35275, https://www.nber.org/papers/w35275","date_or_recency":"2026-05; revised 2026-09","evidence_type":"secondary","notes":"STATUS: supplied. Independent, general scope."},
+    {"claim":"Later maintenance may be harder after agent-made changes.","source_or_reference":"S16, Pan et al., SWE-Maintain, https://arxiv.org/abs/2610.14768","date_or_recency":"2026-10-10","evidence_type":"secondary","notes":"STATUS: supplied. Independent benchmark preprint; external validity limited."},
+    {"claim":"Scope-specific reads on timing, significance and monitoring cadence.","source_or_reference":"Frozen upstream block for 06 in MOE-B-2","date_or_recency":"2026-12-01","evidence_type":"case-premise","notes":"STATUS: supplied. Context only; does not replace the permission test."}
+  ],
+  "contrary_evidence_or_limitations": ["ADVOCATE CASE: Monitor if the owner confines the activity to gathering evidence and the restriction never comes into play.", "RISK OFFICER CASE: Reject for now if no design can enforce code and data isolation and human acceptance.", "DISTINGUISHING EVIDENCE: A documented environment approval decision with the authorized data boundary and a full-workflow comparator.", "POSTURE SWAP: A fast follower would face the same permission gate.", "BIAS CHECK: The 90% forecast and a non-comparable bank example supply neither permission nor comparative value."],
+  "confidence_and_uncertainty": "RECOMMENDATION CONFIDENCE: High — the explicit internal permission gap decides; comparative value and peer adoption are uncertain.",
+  "value_opportunity_implication": "Drafting may save effort, but the comparison must count review and rework.",
+  "risk_governance_implication": "The approved environment is a binding boundary for bank code. Human review is part of the proposed scope; the intake does not document an agent-specific fallback.",
+  "recommendation_management_implication": "RECOMMENDATION: Defer — no approved coding-agent environment exists for the bank's code.\nNOW: Document the baseline workflow and prepare an approval request without running the tool on bank inputs.\nBEFORE EXECUTION: Obtain approved environment and input permissions, applicable terms and vendor approval, a named stop authority and a documented review and fallback process.\nBEFORE WIDER USE: Require separate owner authorization after comparative quality and value evidence and the adoption-only posture gate.\nEXPERIMENT DESIGN: Not applicable.\nDECISIVE FACTORS: [Organization] No approved environment. [Application] Comparative end-to-end gain is unmeasured.\nDRIVING FACTOR: The explicit code-permission restriction and absent approved environment.",
+  "change_monitoring_triggers": ["TRIGGER [internal capability]: A dated approval establishes an environment and input permissions while the application evidence remains at its default → Monitor.", "TRIGGER [regulation]: A dated applicable prohibition eliminates a permissible implementation path → Reject for now.", "REVALIDATE: Recheck prior results after material changes to model, version, tools, permissions or inputs.", "REVERSAL CONDITION: Written clearance of the bank-code environment and input boundary.", "REVIEW DATE: 2027-06-01."],
+  "abstention_or_more_information_needed": ["HANDOFF → Creation Agent: What can remain portable?", "HANDOFF → Innovation Classification Agent: Does the value survive the incumbent comparison?", "HANDOFF → Promethean Agent: Does a dated opportunity window exist?", "HANDOFF → Diffusion Agent: What constitutes routine use in this application?", "HANDOFF → Landscape Agent: What external evidence would move the gate?", "HANDOFF → Organizational Adoption Agent: Who owns clearance and can support the stage asked?", "EVIDENCE REQUEST: Written environment and data-permission approval.", "EVIDENCE REQUEST: End-to-end review, rework and release comparison against developer-led maintenance."]
+}
+
+MOE-B-2 · 06 · harness v1.0-team / output v1.0-team · attempt 1 · hard PASS (schema, metadata, status, case-premise gate and sole action lane) · soft: some zone-basis card references appear only in findings · OK · selected 1
+
+## Exact upstream block for 07
+
+# Upstream expert reads (case-premise; produced by other Silver-Milk team specialists in MoE run MOE-B-2)
+
+- Silver-Milk Team Adoption Agent 1.0-team: RECOMMENDATION: RECOMMENDATION: Defer — no approved coding-agent environment exists for the bank's code.
+- Silver-Milk Team Adoption Agent 1.0-team: DEFER GATE: DEFER GATE: Present — bank code may not leave approved environments, and no approved coding-agent environment exists.
+- Silver-Milk Team Adoption Agent 1.0-team: POSTURE GATE: POSTURE GATE: Comparable-bank routine use and standardized, established support for adoption only.
+- Silver-Milk Team Landscape Agent 1.1-team: EXECUTION GATES: EXECUTION GATES: Environment and data permissions, security review and vendor approval — owner not stated.
+
+## 07 · Organizational Adoption · Attempt 1
+
+{
+  "agent": {
+    "name": "Silver-Milk Team Organizational Adoption Agent",
+    "specialty": "Organizational readiness for an emerging-technology application at the stage asked (preparation, bounded evaluation, routine operation): eight dimensions rated from case facts with owners, failed vs. absent vs. unknown kept apart, execution gates kept separate from readiness gaps, one verdict by table with a stage ladder, actions traced to gaps, and specific requests for missing evidence (adoption decisions are handed to the Adoption Agent)",
+    "version": "1.0-team"
+  },
+  "analytical_question": "Can the bank support the earliest stage in the management question that requires authorization beyond preparation?",
+  "general_et_finding": "EVIDENCE BASE: Supplied cards.\nUNIT: AI coding agents.\nDEMAND [D1]: Moderate — leadership must adapt delegation boundaries.\nDEMAND [D2]: Moderate — users must learn to supervise changes.\nDEMAND [D3]: Moderate — review must accommodate generated diffs.\nDEMAND [D4]: High — automated command execution requires a controlled execution boundary.\nDEMAND [D5]: Moderate — oversight and review consume resources.\nDEMAND [D6]: High — machine-initiated actions require explicit authorization and accountable control.\nDEMAND [D7]: Moderate — teams must adapt norms on delegated work.\nDEMAND [D8]: Moderate — someone must maintain policy and tooling as versions change.\nTECHNOLOGY LIMIT: S16 (2026-10-10) documents inherited test failures and weaker later issue resolution following agent changes.",
+  "application_finding": "FIT: Partial — multi-step edits and test drafts require substantive human verification.\nTASK SIDE: Repeated maintenance on interdependent integrations requires context, compatibility checks and reviewers able to read the resulting change.\nTECHNOLOGY SIDE: Agents can inspect and modify repositories and execute tests inside a runtime boundary; evidence shows maintenance limitations.\nFIT GAP: Reliable preservation of behavior across dependency chains.\nAPPLICATION ADDS: D3 requires review of generated tests and cross-component changes against existing behavior.\nUPSTREAM READ: Case-premise. Adoption says Defer, with an approved-environment defer gate and an adoption-only comparable-use posture gate. Landscape identifies environment and data permissions, security review and vendor approval.",
+  "organization_specific_finding": "PREMISE: Strategic appropriateness is assumed for assessing readiness.\nUNIT OF ANALYSIS: Internal software engineering and its information-security, model-risk and third-party-risk functions.\nSTAGE ASKED: Bounded evaluation — earliest option in the question needing authorization beyond preparation.\nD1 Leadership/sponsorship: Insufficient evidence — fact 2 is silent — Owner: none stated.\nD2 Skills/training: Insufficient evidence — fact 9 describes limited ML expertise and gives no tool-specific skills evidence — Owner: none stated.\nD3 Workflow/process: Insufficient evidence — fact 7 describes general change management and audit; agent-specific extension is unstated — Owner: none stated.\nD4 Infrastructure/data: Not ready — fact 4 bars code from unapproved environments and explicitly states no approved coding-agent environment; no approval provision is supplied — Owner: none stated.\nD5 Resources/budget: Insufficient evidence — fact 6 supplies no stage budget or protected hours — Owner: none stated.\nD6 Governance/risk: Insufficient evidence — facts 8 and 10 give no agent review record and report personal-account use, without evidence of its controls or bank-code exposure — Owner: none stated.\nD7 Culture/change: Insufficient evidence — fact 10 does not state objections or a feedback provision — Owner: none stated.\nD8 Operating ownership: Insufficient evidence — fact 3 gives no coordinator or operating owner — Owner: none stated.\nSTRENGTHS: Existing change-management and audit processes provide a baseline.\nGAPS THAT COULD CAUSE FAILURE: D4 lacks an approved coding-agent environment.\nEXECUTION GATES: Vendor approval and applicable terms — third-party risk (inferred); security/input permission sign-off — information security (inferred).\nOPERATING OWNER: Not stated.\nCOUNTS: Ready 0, Partially ready 0, Not ready 1, Insufficient evidence 7.\nREADINESS VERDICT: Not ready — D4.\nVERDICT BASIS: Both.\nVERDICT SENSITIVITY: All unknowns Ready → Not ready; all unknowns Not ready → Not ready.\nSTAGE LADDER: PREPARATION: Supported — planning can use the existing change-management baseline; BOUNDED EVALUATION: Blocked — no approved coding-agent environment; ROUTINE OPERATION: Blocked — no approved coding-agent environment.\nFAILURE LOCUS: Organization.",
+  "evidence": [
+    {"claim":"The approval boundary explicitly prevents use of bank code in an unapproved environment.","source_or_reference":"Frozen intake fact 4, capabilities_constraints","date_or_recency":"published: 2026-12-01; observed: case assessment","evidence_type":"case-premise","notes":"STATUS: supplied. Direct evidence for D4 and the bounded-evaluation verdict."},
+    {"claim":"Existing processes and the remaining readiness facts provide the rating basis.","source_or_reference":"Frozen intake facts 2–3 and 6–10","date_or_recency":"published: 2026-12-01; observed: case assessment","evidence_type":"case-premise","notes":"STATUS: supplied. Unstated provisions remain unknown."},
+    {"claim":"Narrow maintenance performance can deteriorate after agent changes.","source_or_reference":"S16, Pan et al., SWE-Maintain, https://arxiv.org/abs/2610.14768","date_or_recency":"published: 2026-10-10; observed: unknown","evidence_type":"secondary","notes":"STATUS: supplied. Independent benchmark preprint; used for technology limits only."}
+  ],
+  "contrary_evidence_or_limitations": ["COMPETING READING: Undetermined — more evidence if the missing environment were solely a gate-dependent artifact and the case showed an applicable provision for approving it.", "STRONGEST CASE AGAINST: A documented approval pathway with a stage-specific environment could change D4 even though the case currently reports no approved environment.", "DISTINGUISHING EVIDENCE: A dated approval record identifying the evaluation environment and permissible inputs.", "The case is illustrative and does not establish the condition of an actual bank."],
+  "confidence_and_uncertainty": "VERDICT CONFIDENCE: High — the bounded-stage D4 constraint is explicit; confidence covers the illustrative case.",
+  "value_opportunity_implication": "Preparation can establish the comparator and review requirements.",
+  "risk_governance_implication": "The approval boundary applies before tool use on bank code. Stop authority and an agent-specific review and fallback record are unstated.",
+  "recommendation_management_implication": "READINESS VERDICT: Not ready (Bounded evaluation) — D4 blocks the stage.\nMOST CONSEQUENTIAL GAP: D4 — the bank's code boundary cannot be satisfied without an approved coding-agent environment.\nMOST CONSEQUENTIAL MISSING FACTOR: D1 Leadership/sponsorship. QUESTION: Which role has written authority to sponsor and stop a bounded evaluation?\nACTION 1 [D4]: Document and clear the environment boundary — GAP: no approved coding-agent environment — OWNER: information security (inferred) — DONE WHEN: an approval record names the environment and permitted inputs.\nNOW: Map the current review workflow and draft the environment approval request without sending bank inputs to a coding agent.",
+  "change_monitoring_triggers": ["TRIGGER [D4]: Dated approval naming a usable evaluation environment and permitted inputs, with other case facts unchanged → Undetermined — more evidence.", "REVIEW DATE: 2027-06-01."],
+  "abstention_or_more_information_needed": ["MORE INFO → D1 Leadership/sponsorship: Written sponsorship and stop authority — WHY IT MATTERS: identifies who can authorize and halt evaluation.", "MORE INFO → D3 Workflow/process: Agent-specific review, escalation and fallback record — WHY IT MATTERS: establishes whether change control applies.", "MORE INFO → D5 Resources/budget: Protected reviewer time and approved evaluation budget — WHY IT MATTERS: distinguishes funded capacity from intent.", "MORE INFO → D6 Governance/risk: Dated governance review and record of personal-account input handling — WHY IT MATTERS: establishes control coverage.", "MORE INFO → D8 Operating ownership: Named coordinator and ongoing operating owner — WHY IT MATTERS: establishes ownership past preparation.", "MORE INFO → D2 Skills/training: Evidence of tool-specific competence and a training owner — WHY IT MATTERS: establishes capacity to supervise changes.", "MORE INFO → D7 Culture/change: Recorded objections and feedback channel — WHY IT MATTERS: shows whether change concerns have an outlet.", "INTAKE MISSING: Stage specification, sponsor and stop authority, coordinator and operating owner, budget and staff time, tool-specific review and fallback evidence, governance reviews, training ownership, objections and feedback.", "HANDOFF → Creation Agent: What control architecture is still evolving?", "HANDOFF → Innovation Agent: What changes in the workflow?", "HANDOFF → Promethean Agent: How much does broad significance matter?", "HANDOFF → Diffusion Agent: Which peer evidence is applicable?", "HANDOFF → Adoption Agent: Which action is warranted?", "HANDOFF → Landscape Agent: Which external conditions have moved?"]
+}
+
+MOE-B-2 · 07 · harness v1.0-team / output v1.0-team · attempt 1 · hard PASS (schema, metadata, status, case-premise verdict and lane; recount 0/0/1/7, required D4 is Not ready, repeated verdict and ladder entry agree) · soft: gate-clearing roles inferred; intake gives no confirmed role · OK · selected 1
+
+## Run log and synthesis record
+
+| Prefix | Frozen harness | Tag | Attempt selected |
+|---|---|---|---|
+| 01 | `01_harness_team_creation_agent.md` | `folder-v1.0-team` | 1 |
+| 02 | `02_harness_team_innovation_classification_agent.md` | `folder-v1.1-team` | 1 |
+| 03 | `03_harness_team_promethean_classification_agent.md` | `folder-v1.0-team` | 1 |
+| 04 | `04_harness_team_diffusion_agent.md` | `folder-v1.0-team` | 1 |
+| 05 | `05_harness_team_landscape_agent.md` | `folder-v1.1-team` | 1 |
+| 06 | `06_harness_team_adoption_agent.md` | `folder-v1.0-team` | 1 |
+| 07 | `07_harness_team_organizational_adoption_agent.md` | `folder-v1.0-team` | 1 |
+
+Each attempt used the same frozen original and pack. The exact blocks printed before 06 and 07 document their only intake additions. There were no retries, replacements or dependent reruns. Checks and the brief word estimate were manual. Landscape used the frozen register and left the tracker placement unreported because no original edition was opened.
+
+### Reassessment triggers by expert
+
+- **01 Creation** — “Documented shared execution and permission conventions across major providers → reconsider Developing.” “Independent evidence of sustainable delivery economics → revisit A3.”
+- **02 Innovation** — “A dated comparison showing previously infeasible work completed at practical cost → reconsider Breakthrough.” “Evidence that the workload materially changes a core delivery cost line → reassess organizational significance.”
+- **03 Promethean** — “Independent end-to-end evidence of previously infeasible work becoming economical → reconsider Breakthrough.” “Dated opportunity closure for comparable banks → reconsider Low weight.”
+- **04 Diffusion** — “Dated representative repeated-use evidence for the application → reconsider the application stage.” “Dated routine use at comparable regional banks → reconsider timing toward Patience or Urgency if the supported stage warrants it.”
+- **05 Landscape** — “TRIGGER 1 [L2] ADVANCE: Dated independent evidence of repeated equivalent use at comparable banks — SOURCE: independently documented bank cases — OWNER: CIO (proposed) — CADENCE: semiannual → Scheduled watch if the overall condition remains unmet but movement is toward it.” “TRIGGER 2 [L5] ADVANCE: A dated category-specific control standard with documented comparable-bank routine use and established support — SOURCE: standards issuer and independent use evidence — OWNER: CIO (proposed) — CADENCE: semiannual → Landscape not the constraint.” “REVIEW DATE: 2027-06-01.”
+- **06 Adoption** — “TRIGGER [internal capability]: A dated approval establishes an environment and input permissions while the application evidence remains at its default → Monitor.” “TRIGGER [regulation]: A dated applicable prohibition eliminates a permissible implementation path → Reject for now.” “REVALIDATE: Recheck prior results after material changes to model, version, tools, permissions or inputs.” “REVERSAL CONDITION: Written clearance of the bank-code environment and input boundary.” “REVIEW DATE: 2027-06-01.”
+- **07 Organizational Adoption** — “TRIGGER [D4]: Dated approval naming a usable evaluation environment and permitted inputs, with other case facts unchanged → Undetermined — more evidence.” “REVIEW DATE: 2027-06-01.”
+
+### Synthesis checks
+
+**Proposed action echo**
+
+RECOMMENDATION: Defer — no approved coding-agent environment exists for the bank's code.
+
+SUPPORT row 1 · Organizational Adoption · “PREPARATION: Supported — planning can use the existing change-management baseline; BOUNDED EVALUATION: Blocked — no approved coding-agent environment”
+
+SUPPORT row 2 · Innovation Classification · “autonomous multi-step work is plausible as a breakthrough mechanism; S9 and S15 do not establish that previously infeasible work became practical”
+
+SUPPORT row 3 · Diffusion · “The pack lacks a qualifying repeated-use share or comparable non-vendor cases for this application.”
+
+SUPPORT row 4 · Landscape · “REFRESH: Semiannual checks and a full source refresh at least annually.”
+
+SUPPORT row 5 · Creation · “defining layer: the model-directed execution and permission harness | markers: S3 February 2025 editor-resident preview”
+
+SUPPORT row 6 · Promethean Classification · “the barrier is in a support workflow and the pack shows no dated opportunity window.”
+
+SUPPORT row 7 · Landscape · “MOVEMENT: None — the registered initiative is exploratory and the vendor example is outside the peer group. BASIS: E4, E6, E7.”
+
+SUPPORT row 8 · Organizational Adoption · “D4 lacks an approved coding-agent environment. EXECUTION GATES: Vendor approval and applicable terms”
+
+SUPPORT T1 · Adoption · “Drafting may save effort, but the comparison must count review and rework.”
+
+SUPPORT T2 · Creation · “Provider-specific permission designs create lock-in risk across the bank's 24-month horizon.”
+
+**S-2 PASS, manual.** Eight rows and two tradeoff sentences checked against the selected passages, with whitespace normalization across the row 8 line break. Row 7 had no retrieved reading to compare. No E or J annotation was proposed. The action echo matches 06. Brief length is approximately 520 words by manual count, including headers and table text. No printed-page render was performed.
+
+| Flag | Result and basis |
+|---|---|
+| F-1 | Clear. All seven selected attempts passed hard checks. |
+| F-2 | Clear. 06 gives Defer, 07 gives Not ready, and 05 gives Background scan. Diffusion's partial abstentions do not trigger this flag. |
+| F-3 | Clear. The eight rows yielded no same-scope incompatibility. |
+| F-4 | **Fired.** 05 attempt 1 locates forecast and peer-use hype in the board memo and S18. S2 and S3 also support general labels and are older than 18 months at assessment. |
+| F-5 | **Fired.** 06 attempt 1 says Severe, and 03 attempt 1 gives the irreversibility guard. |
+| F-6 | Clear. The question and Defer action require no procurement selection. |
+| F-7 | Clear. Manual S-2 passed. |
+| F-8 | Clear. Both 06 and 07 report High confidence on their own headlines. |
+| F-9 | Clear. Execution maps to Preparation. Intake facts 2, 3 and 6 are Not stated; fact 4 is an explicit absence. |
+| F-10 | Clear. Defer maps to Preparation, which is Supported. Bounded evaluation is the stage asked and is Blocked. |
+| F-11 | Clear. Defer is a no-start category. |
+
+**Integration status: Draft.** Decision-ledger entry pending actual CIO disposition.
+
+# MOE DECISION BRIEF — AI coding agents for internal legacy integration maintenance, test generation and review preparation at an illustrative U.S. regional bank · Run MOE-B-2 · Pack BANK-CODING-AGENTS-2026-12-01-v1 · 2026-12-01
+
+**DECISION OWNER** CIO · **HORIZON** 24 months · **STATUS** Draft
+
+**1. Proposed action**
+
+RECOMMENDATION: Defer — no approved coding-agent environment exists for the bank's code. **Confidence:** High.
+
+**2. Before acting**
+
+“PREPARATION: Supported.” Stage asked: “BOUNDED EVALUATION: Blocked — no approved coding-agent environment.”
+
+- Landscape: “Environment and data permissions, security review and vendor approval — owner not stated.”
+- Organizational Adoption: “Vendor approval and applicable terms — third-party risk (inferred); security/input permission sign-off — information security (inferred).”
+- Adoption: “DEFER GATE: Present — bank code may not leave approved environments, and no approved coding-agent environment exists.”
+- Adoption: “POSTURE GATE: Comparable-bank routine use and standardized, established support for adoption only.”
+
+**3. Three levels**
+
+General, Creation — Emerging→Developing.  
+Application, Adoption — Partial fit.  
+Organization, Organizational Adoption — Not ready for bounded evaluation.
+
+**4. Expert panel**
+
+| Expert/version | Reading · Confidence · Status |
+|---|---|
+| Creation 1.0 | Emerging→Developing · Moderate on divergence · OK; incomplete lineage |
+| Innovation 1.1 | Contested (breakthrough candidate) · Moderate · Abstained on novelty and business-model significance |
+| Promethean 1.0 | Incremental, Low weight · Moderate/Moderate · OK |
+| Diffusion 1.0 | All stages Withheld · Low/Low/Low · Abstained; qualifying repeated-use evidence missing |
+| Landscape 1.1 | Background scan · Moderate · OK; tracker and price gaps |
+| Adoption 1.0 | Defer · High · OK |
+| Organizational Adoption 1.0 | Not ready · High · OK; gate owners inferred |
+
+**5. Conflicts**
+
+| # | Readings | Same question? | Annotation | Explanation and support |
+|---|---|---|---|---|
+| 1 | Adoption Defer / Org Preparation Supported | No | Q | Planning has support while evaluation has an environment blocker. Support: Org |
+| 2 | Innovation Contested (breakthrough candidate) / Promethean Incremental | No | Q | The degree test asks whether newly feasible work is demonstrated. Support: Innovation |
+| 3 | Adoption Bleeding edge / Diffusion Withheld — insufficient evidence | No | Q | The stage lacks qualifying repeated-use evidence. Support: Diffusion |
+| 4 | Landscape Background scan / Diffusion Continued monitoring / Adoption Defer | No | Q | The landscape stance specifies a semiannual cadence. Support: Landscape |
+| 5 | Creation Emerging→Developing / Innovation INVENTION HOLDS, INNOVATION HOLDS, COMMERCIALIZATION HOLDS | No | Q | The arc classifies the execution and permission harness. Support: Creation |
+| 6 | Promethean Low / Adoption Defer | No | Q | Low weight reflects a support workflow and no dated window. Support: Promethean |
+| 7 | Pack basis S12/S17/S11 / retrieved basis absent | Unassessable | None | The selected movement basis uses frozen cards. Support: Landscape |
+| 8 | Innovation Contested (breakthrough candidate), Promethean Incremental / Org Not ready | No | Q | The readiness blocker is the missing approved environment. Support: Org |
+
+**6. Tradeoffs**
+
+“Drafting may save effort, but the comparison must count review and rework.” — Adoption  
+“Provider-specific permission designs create lock-in risk across the bank's 24-month horizon.” — Creation
+
+**7. Missing evidence**
+
+“Written environment and data-permission approval” — Adoption. “Dated repeated-use evidence in comparable regional banks” — Diffusion. “Written sponsorship and stop authority” — Organizational Adoption. Reassessment triggers appear in the run log.
+
+**8. Evidence**
+
+- Defer — intake fact 4, case-premise.
+- Not ready — D4, intake fact 4, case-premise.
+- Background scan — S12 standards-regulatory, S11 industry-analyst, S17 vendor-claim with peer-scope limitation, and frozen posture.
+- Hype — S18 vendor forecast; comparable-peer claim unsupported.
+
+**9. Flags fired** — F-4 stale/hype; F-5 severe consequences and irreversibility. Owner review required.
+
+**10. Human disposition** — Pending. CIO, please record Accept, Modify, Reject or Request more evidence, with your name, date, reason and any conditions.

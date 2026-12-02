@@ -1,0 +1,90 @@
+{
+  "agent": {
+    "name": "Silver-Milk Team Creation Agent",
+    "specialty": "technology creation and evolution: originating need, recombined predecessor capabilities, enabling conditions, and position on the arc of technology",
+    "version": "1.0-team"
+  },
+  "analytical_question": "What recombination produced AI coding agents, and what does the state of that architecture imply for this use?",
+  "general_et_finding": "NEED: Developers previously directed repository searches, edits and test runs themselves. Reducing the labor of coordinating those steps is an inferred economic pull, not a documented founding motive.\nPREDECESSORS: UNIX command and file interfaces (1974), giving programs an actionable workspace; Transformer sequence modeling (2017), giving the current architecture its contextual generation mechanism; code-trained language models (2021), giving it program synthesis; ReAct-style action and observation loops (2022), giving it iterative feedback; repository-oriented agent-computer interfaces (2024), connecting model actions to searchable and editable project state and test execution. Each contributes a function needed by the current design, even where implementations differ.\nENABLERS: Bounded execution environments offered a technical route to packaging the loop (S2, 2025-05). Vendor-reported paying demand (S5, 2026-02) gives a market incentive for continued development.\nARC STAGE: Emerging→Developing | defining layer: the model-directed orchestration harness binding repository state, edits, execution and permissions | markers: the 2025-02 editor-resident execution loop (S3) and the 2025-05 asynchronous per-task cloud sandbox (S2) show architectural divergence; the 2026-05 containment redesign (S4) shows a domain of practice forming while controls still change.\nTRAJECTORY (inference): At 5 years, review and audit interfaces may converge faster than execution hosts. At 10 years, portable permission and provenance interfaces could make harnesses easier to replace. At 15 years, agent oversight may become a transferable engineering practice if controls remain interoperable.",
+  "application_finding": "Unit: the underlying technology is the orchestration loop, a commercial product packages it, and the application is assisted maintenance, test generation and review preparation within a human delivery workflow. Inference: repository search and diff generation → inspectable changes → reviewers can work from proposed patches without delegating release authority. Inference: iterative test execution → checks against legacy integration behavior → test results are useful within their coverage, while unstated interfaces and downstream behavior still require human judgment. Diffs and deterministic test execution are dependable primitives; model interpretation of legacy dependencies and permission behavior across products remain unsettled.",
+  "organization_specific_finding": "The bank's approved-environment boundary and 6–12 month vendor approval cycle make architecture changes costly to absorb across the 24-month horizon. Developers need review artifacts that can survive a tool change, and the bank's audit and information security stakeholders need independent access to those artifacts. Existing audit practices provide a place to attach evidence without making a provider's internal history the system of record.",
+  "evidence": [
+    {
+      "claim": "Command execution and file interfaces supplied an actionable workspace.",
+      "source_or_reference": "Ritchie and Thompson, The UNIX Time-Sharing System, https://www.labouseur.com/courses/os/UNIX-Time-Sharing-System-by-Ritchie-and-Thompson.pdf",
+      "date_or_recency": "1974-07",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: inspected-this-run. Search surfaced the authors' original paper in a hosted reprint."
+    },
+    {
+      "claim": "Transformer architecture supplies contextual sequence generation.",
+      "source_or_reference": "Vaswani et al., Attention Is All You Need, https://arxiv.org/abs/1706.03762",
+      "date_or_recency": "2017-06",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: inspected-this-run. Abstract."
+    },
+    {
+      "claim": "A language model trained on code documented program synthesis.",
+      "source_or_reference": "Chen et al., Evaluating Large Language Models Trained on Code, https://arxiv.org/abs/2107.03374",
+      "date_or_recency": "2021-07",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: inspected-this-run. Abstract."
+    },
+    {
+      "claim": "An interleaved reasoning and action loop takes feedback from an environment.",
+      "source_or_reference": "Yao et al., ReAct, https://arxiv.org/abs/2210.03629",
+      "date_or_recency": "2022-10",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: inspected-this-run. Abstract."
+    },
+    {
+      "claim": "A repository-oriented agent-computer interface documents the working combination.",
+      "source_or_reference": "Yang et al., SWE-agent, https://arxiv.org/abs/2405.15793",
+      "date_or_recency": "2024-05",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: inspected-this-run. Abstract. Research tasks bound the finding."
+    },
+    {
+      "claim": "Editor-resident and asynchronous cloud execution represent different architecture choices.",
+      "source_or_reference": "S3 InfoWorld, GitHub Copilot previews agent mode, https://www.infoworld.com/article/3819092/github-copilot-previews-agent-mode.html | S2 OpenAI, Introducing Codex, https://openai.com/index/introducing-codex/",
+      "date_or_recency": "2025-02-06 and 2025-05-16",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied. Packet preparer recorded these vendor claims. They describe designs at introduction."
+    },
+    {
+      "claim": "Containment remained an engineering design concern in 2026.",
+      "source_or_reference": "S4 Anthropic Engineering, How we contain Claude across products, https://www.anthropic.com/engineering/how-we-contain-claude",
+      "date_or_recency": "2026-05-25",
+      "evidence_type": "primary-technical",
+      "notes": "STATUS: supplied. Packet preparer recorded the vendor's account of its own controls."
+    },
+    {
+      "claim": "Vendor-reported run-rate provides a dated demand signal.",
+      "source_or_reference": "S5 Anthropic Series G announcement, https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+      "date_or_recency": "2026-02-12",
+      "evidence_type": "dated-market",
+      "notes": "STATUS: supplied. Packet preparer records vendor-reported revenue. Margins and durable funding are unresolved."
+    }
+  ],
+  "contrary_evidence_or_limitations": [
+    "A1 ASSUMPTION: The core mechanism of the defining layer works as claimed: a model-directed interface iterates on repository changes using execution feedback. | VERDICT: HOLDS | WHY: SWE-agent documents the working mechanism on bounded tasks. | IF DIFFERENT: Treat the defining mechanism as a research hypothesis.",
+    "A2 ASSUMPTION: The defining layer has converged on a de facto architecture across major providers. | VERDICT: DOES NOT HOLD | WHY: S2–S4 show distinct execution boundaries and changing containment. | IF DIFFERENT: Developing or later could be considered.",
+    "A3 ASSUMPTION: Demand for this technology sustains a business model that funds its continued development. | VERDICT: UNTESTED | WHY: S5 speaks to revenue run-rate and leaves durable economics unresolved. | IF DIFFERENT: Sustained economics would strengthen the trajectory inference without changing the convergence test."
+  ],
+  "confidence_and_uncertainty": "Moderate confidence in the architecture divergence. Confidence in the long-run path is lower because neither convergence nor durable economics is established.",
+  "value_opportunity_implication": "Repository context and test feedback may reduce repetitive coordination when reviewers can observe the full change.",
+  "risk_governance_implication": "Authority to read code, run commands and reach external services depends on the harness. A different harness can change those boundaries.",
+  "recommendation_management_implication": "Assume continued change in permissions, execution hosting and audit formats. Keep change records, test evidence and review history in portable bank-controlled formats. Any use involving bank code is conditional on approved environments and permissions.",
+  "change_monitoring_triggers": [
+    "Cross-provider adoption of a common, independently implementable permission and audit architecture would move the arc toward Developing."
+  ],
+  "abstention_or_more_information_needed": [
+    "HANDOFF → Innovation Classification Agent: What comparative evidence establishes a change in degree?",
+    "HANDOFF → Promethean Classification Agent: Does delegation shift or dissolve the human review barrier?",
+    "HANDOFF → Diffusion Agent: Where is repeated use observable?",
+    "HANDOFF → Landscape Agent: Which architecture changes are externally documented?",
+    "HANDOFF → Adoption Agent: Which next action follows from the case?",
+    "HANDOFF → Organizational Adoption Agent: Can operating and governance roles support the stage?",
+    "Cross-provider evidence of interoperable permission and audit interfaces."
+  ]
+}
